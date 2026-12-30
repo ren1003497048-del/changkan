@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>克里夫·布斯的惊险再冒险：两个作者，一部电影 · 场刊第 008 期</title>
+<meta name="description" content="场刊第 008 期：大卫·芬奇执导、昆汀·塔伦蒂诺编剧、布拉德·皮特主演的《克里夫·布斯的惊险再冒险》专题——文本阐释、好莱坞情结与电影本体三篇影评，工艺拆解与观影指南。">
+<meta name="theme-color" content="#1b1206">
+<meta property="og:type" content="article">
+<meta property="og:title" content="克里夫·布斯的惊险再冒险：两个作者，一部电影 · 场刊第 008 期">
+<meta property="og:description" content="芬奇执导、塔伦蒂诺编剧。一部关于替身的电影，由一位替别人执导的导演拍出来——它究竟是谁的电影？">
+<meta property="og:image" content="https://ren1003497048-del.github.io/changkan/assets/cover-banner-008.jpg">
+<meta property="og:url" content="https://ren1003497048-del.github.io/changkan/008.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* 008 期独立骨架：复古黄色调。色板取自官方海报与片名卡的像素聚类（琥珀／金黄／焦糖／深棕／黑底黄字）。
+   六条排版硬规则：全角标点、无中文斜体、正文行高 ≥1.7（本页正文 1.95）、字距非负、字体栈含 Noto Serif SC／Noto Sans SC、中英间空格。
+   展示级标题（封面主标题、黑带章头）使用像素行高，属标题惯例；散文与卡片文字一律 ≥1.7。 */
+:root{
+  --paper:#f1d78a;
+  --paper-2:#f8e7b0;
+  --cream:#fcf4da;
+  --ink:#2a1a0a;
+  --ink-2:#4a2f10;
+  --muted:#6b4a1c;
+  --black:#1b1206;
+  --yellow:#f0ca52;
+  --gold:#f6af2a;
+  --amber:#c5751a;
+  --rust:#9a5914;
+  --rust-2:#7c4110;
+  --line:rgba(124,65,16,.32);
+  --serif:'Noto Serif SC','Songti SC','SimSun',serif;
+  --sans:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+  --display:'Jost','Noto Sans SC',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--serif);font-size:17px;line-height:1.95;letter-spacing:.02em;
+  overflow-x:hidden;word-break:break-word;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.16;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .08 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:var(--rust-2)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);color:var(--black);padding:8px 14px;font-family:var(--sans);line-height:1.7;z-index:100}
+.skip:focus{left:8px}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;background:var(--black);color:var(--yellow);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.06em;
+  border-bottom:2px solid var(--gold);
+}
+.topbar .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--yellow);font-weight:900;white-space:nowrap}
+.topbar .brand .en{font-family:var(--display);font-weight:600;letter-spacing:.2em;font-size:12px}
+.topbar .links{display:flex;gap:12px;white-space:nowrap}
+.topbar .links a{color:var(--yellow);text-decoration:none;border-bottom:1px solid rgba(240,202,82,.5);white-space:nowrap}
+/* 当前节名与阅读进度线：窄屏没有侧栏目录，靠这两样知道“我在哪、还剩多少” */
+.topbar .now{flex:1 1 auto;min-width:0;text-align:center;font-size:13px;line-height:1.7;letter-spacing:.08em;color:#f1dca0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .2s}
+.topbar .now.show{opacity:1}
+.topbar .progress{position:absolute;left:0;right:0;bottom:-2px;height:3px;background:rgba(240,202,82,.18);overflow:hidden}
+.topbar .progress i{display:block;height:100%;width:100%;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
+@media (max-width:600px){.topbar .brand .en{display:none}.topbar{padding:10px 12px}}
+
+/* 封面 */
+.cover{position:relative;background:var(--black);color:var(--yellow);overflow:hidden;min-height:86vh;display:flex;align-items:flex-end;isolation:isolate}
+.cover-media{
+  position:absolute;inset:-1px;z-index:-2;
+  background:url(assets/cover-banner-008.jpg) 32% 18% / cover no-repeat;
+}
+.cover::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(27,18,6,.62) 0%,rgba(27,18,6,.18) 38%,rgba(27,18,6,.95) 100%),
+    linear-gradient(90deg,rgba(27,18,6,.72) 0%,rgba(27,18,6,0) 72%);
+}
+.cover-inner{width:100%;max-width:760px;margin:0 auto;padding:56px 20px 28px}
+.cover-kicker{margin:0 0 14px;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.12em;color:var(--yellow)}
+.cover-en{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:clamp(14px,2.2vw,20px);letter-spacing:.14em;line-height:1.7;text-transform:uppercase;color:#f6df9a}
+.cover h1{
+  margin:0;font-family:var(--sans);font-weight:900;font-size:clamp(42px,10vw,92px);
+  line-height:104px;letter-spacing:.04em;color:var(--yellow);text-shadow:0 2px 0 rgba(0,0,0,.35);
+}
+@media (max-width:600px){.cover h1{line-height:48px}}
+.cover-tag{margin:14px 0 0;font-family:var(--sans);font-weight:700;font-size:clamp(18px,3.6vw,26px);line-height:1.7;color:#fbe9b0}
+.cover-meta{list-style:none;margin:22px 0 0;padding:14px 0 0;border-top:2px solid var(--gold);display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.04em}
+.cover-slogan{margin:18px 0 0;font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.7;color:var(--gold)}
+.cover-credit{position:absolute;right:14px;bottom:8px;margin:0;font-family:var(--sans);font-size:12px;line-height:1.7;color:rgba(240,202,82,.75)}
+
+/* 版心 */
+.layout{display:block;max-width:760px;margin:0 auto;padding:0 20px 48px}
+@media (min-width:1120px){
+  .layout{display:grid;grid-template-columns:220px minmax(0,720px);gap:56px;max-width:none;justify-content:center;align-items:start;padding-top:40px}
+  .side-toc{display:block!important}
+}
+.side-toc{display:none;position:sticky;top:64px;font-family:var(--sans);font-size:14px;line-height:1.7;background:var(--paper-2);border:3px double var(--rust-2);padding:16px 16px 14px}
+.side-toc strong{display:block;font-weight:900;letter-spacing:.2em;margin-bottom:8px;color:var(--ink-2)}
+.side-toc ol{list-style:none;margin:0;padding:0}
+.side-toc li{margin:2px 0}
+.side-toc a{display:block;text-decoration:none;color:var(--ink);padding:3px 8px;border-left:4px solid transparent}
+.side-toc a.active{border-left-color:var(--amber);background:rgba(197,117,26,.14);font-weight:700}
+.side-toc .no{display:inline-block;width:1.9em;color:var(--rust);font-weight:700}
+
+/* 目录块 */
+.toc{margin:36px 0 8px;background:var(--paper-2);border:3px double var(--rust-2);padding:22px 20px 18px}
+.toc h2{margin:0 0 12px;font-family:var(--sans);font-weight:900;font-size:20px;line-height:1.7;letter-spacing:.3em;color:var(--ink-2)}
+.toc ol{list-style:none;margin:0;padding:0;columns:1;column-gap:32px}
+@media (min-width:640px){.toc ol{columns:2}}
+.toc li{break-inside:avoid;margin:0 0 10px;padding-left:2.6em;text-indent:-2.6em}
+.toc .no{display:inline-block;width:2.6em;text-indent:0;font-family:var(--sans);font-weight:900;color:var(--rust);letter-spacing:.1em}
+.toc a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.toc .sub{display:block;margin:4px 0 0;text-indent:0;font-size:14px;line-height:1.7}
+.toc .sub a{color:var(--rust-2);border-bottom:1px dashed var(--rust-2)}
+
+/* 章头黑带 */
+.sec{padding-top:8px}
+.sec[id],.toc[id],.extra-band[id],.term-entry[id]{scroll-margin-top:64px}
+.sec-head{background:var(--black);color:var(--yellow);margin:40px -20px 26px;padding:26px 20px 24px;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center}
+@media (min-width:1120px){.sec-head{margin-left:0;margin-right:0}}
+.sec-no{grid-row:1 / span 2;font-family:var(--serif);font-weight:700;font-size:56px;line-height:60px;color:var(--gold);letter-spacing:.02em}
+.section-title{margin:0;font-family:var(--sans);font-weight:900;font-size:clamp(22px,4.4vw,32px);line-height:44px;letter-spacing:.03em;color:var(--yellow)}
+.sec-sub{grid-column:2;margin:0;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.08em;color:#f1dca0}
+.sec-lede{font-size:18px;line-height:1.9;font-weight:500;color:var(--ink-2);margin:0 0 1.4em}
+
+/* 正文 */
+.prose p{margin:0 0 1.25em;text-align:justify}
+.prose h3{font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.7;margin:2em 0 .8em;color:var(--ink-2);padding-left:12px;border-left:6px solid var(--amber);letter-spacing:.02em}
+.prose a{text-decoration:underline;text-decoration-color:rgba(124,65,16,.45);text-decoration-thickness:2px;text-underline-offset:4px}
+.prose a:hover{text-decoration-color:var(--rust-2)}
+.prose ul,.prose ol{margin:0 0 1.25em;padding-left:1.6em}
+.prose li{margin:0 0 .5em}
+.prose strong{font-weight:700;color:var(--ink)}
+.note{font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted);margin:1.4em 0;padding:10px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cite-src{font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted);white-space:normal}
+
+/* 引文框 */
+figure.pull{margin:2em 0;padding:18px 20px 16px;background:var(--cream);border-left:6px solid var(--rust);box-shadow:5px 5px 0 rgba(27,18,6,.14);break-inside:avoid}
+figure.pull .text{margin:0;font-size:19px;line-height:1.85;font-weight:500;color:var(--ink)}
+figure.pull figcaption{margin-top:12px;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted)}
+.key-claim{margin:2em 0;padding:20px 8px;border-top:3px solid var(--amber);border-bottom:3px solid var(--amber);break-inside:avoid}
+.key-claim .text{margin:0;text-align:center;font-size:21px;line-height:1.8;font-weight:600;color:var(--ink-2)}
+.key-claim .source{margin:12px 0 0;text-align:center;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted)}
+
+/* 折叠原文 */
+details.orig{margin:0 0 1.6em;border:1px dashed var(--rust);background:rgba(252,244,218,.55)}
+details.orig summary{cursor:pointer;list-style:none;font-family:var(--sans);font-size:14px;line-height:1.7;padding:9px 14px;color:var(--rust-2);letter-spacing:.06em}
+details.orig summary::-webkit-details-marker{display:none}
+details.orig summary::before{content:"▸ ";color:var(--amber)}
+details.orig[open] summary::before{content:"▾ "}
+details.orig .quote{margin:0;padding:6px 14px 14px;font-size:15.5px;line-height:1.8;color:var(--ink-2)}
+
+/* 图 */
+.figure{margin:2em 0;break-inside:avoid}
+.figure img{display:block;width:100%;height:auto;border:6px solid var(--cream);background:var(--black);box-shadow:0 12px 28px rgba(27,18,6,.28)}
+.figure figcaption{margin-top:10px;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted)}
+.figure .cap{color:var(--ink-2);font-weight:500}
+.poster-row{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;margin:1.6em 0}
+@media (max-width:420px){.poster-row{grid-template-columns:120px 1fr}}
+.poster-row img{display:block;width:100%;height:auto;border:5px solid var(--cream);box-shadow:0 10px 24px rgba(27,18,6,.28)}
+.poster-row figcaption{margin-top:8px;font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* 表格 */
+.tbl-wrap{overflow-x:auto;margin:1.6em 0;-webkit-overflow-scrolling:touch}
+table.specs{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px}
+.specs caption{caption-side:top;text-align:left;font-family:var(--sans);font-weight:700;font-size:15px;line-height:1.7;color:var(--ink-2);padding:0 0 8px}
+.specs th,.specs td{padding:9px 10px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+.specs td{line-height:1.6}
+.specs th{font-weight:700;color:var(--ink-2);white-space:nowrap;width:1%;background:rgba(248,231,176,.6)}
+.specs thead th{width:auto;background:transparent;white-space:normal;border-bottom:2px solid var(--rust)}
+.specs tr:last-child td,.specs tr:last-child th{border-bottom:2px solid var(--rust)}
+.specs td small{display:block;font-size:13px;line-height:1.7;color:var(--muted)}
+table.cast td:first-child{font-weight:700;white-space:normal}
+table.cast td:first-child small{font-weight:500}
+@media (max-width:600px){
+  table.cast,table.cast tbody{display:block;width:100%}
+  table.cast thead{display:none}
+  table.cast tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+  table.cast tr:last-child{border-bottom:2px solid var(--rust)}
+  table.cast td{display:block;width:auto;border:0;padding:0;line-height:1.7}
+  table.cast td:nth-child(2){color:var(--ink-2)}
+  table.cast td:last-child{font-size:13.5px;color:var(--muted)}
+}
+
+/* 评分卡 */
+.scores{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:1.4em 0}
+@media (min-width:640px){.scores{grid-template-columns:repeat(5,1fr)}}
+.score-card{background:var(--black);color:var(--yellow);padding:16px 12px 14px;position:relative;border-top:5px solid var(--gold)}
+.score-card::after{content:"";position:absolute;left:10px;right:10px;top:58%;border-top:1px dashed rgba(240,202,82,.45)}
+.score-card .k{font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.7;letter-spacing:.06em}
+.score-card .num{margin:6px 0 10px;font-family:var(--sans);font-weight:900;font-size:40px;line-height:46px;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--yellow)}
+.score-card .num small{font-size:16px;font-weight:500;color:#f1dca0}
+.score-card .desc{font-family:var(--sans);font-size:13px;line-height:1.7;color:#f6e3a6}
+
+/* 影评条目 */
+.critics{display:grid;gap:14px;margin:1.4em 0}
+.critic{background:var(--paper-2);border:1px solid var(--line);border-left:6px solid var(--amber);padding:14px 16px 12px;box-shadow:4px 4px 0 rgba(27,18,6,.1);break-inside:avoid}
+.critic.neg{border-left-color:#3a1d08}
+.critic.mix{border-left-color:var(--rust)}
+.critic .who{font-family:var(--sans);font-weight:700;font-size:15px;line-height:1.7;color:var(--ink)}
+.critic .who .outlet{font-weight:500;color:var(--muted)}
+.stance{display:inline-block;vertical-align:2px;margin-left:8px;padding:1px 8px;font-family:var(--sans);font-size:13px;font-weight:700;line-height:1.7;letter-spacing:.14em;border-radius:2px;background:#9a5914;color:#fff7dc}
+.stance.mix{background:#5c4a12}
+.stance.neg{background:#3a1d08;color:var(--yellow)}
+.critic .zh{margin:8px 0 0;font-size:16.5px;line-height:1.9;text-align:justify}
+.critic .link{margin:10px 0 0;font-family:var(--sans);font-size:14px;line-height:1.7}
+.critic details.orig{margin:8px 0 0;background:rgba(252,244,218,.8)}
+/* 口碑分组：每组先露出几则，其余收进展开项（正反两组同样处理，保持并置） */
+.critics h3{grid-column:1/-1;margin-top:.4em}
+h3 .cnt{font-weight:500;font-size:15px;letter-spacing:.04em;color:var(--muted);margin-left:.6em}
+details.more{grid-column:1/-1;margin:.2em 0 0;border:1px dashed var(--rust-2);background:rgba(252,244,218,.75)}
+details.more>summary{cursor:pointer;padding:11px 16px;font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.7;letter-spacing:.08em;color:var(--rust-2);list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"▶";display:inline-block;width:1.6em;font-size:11px;color:var(--amber);transition:transform .2s}
+details.more[open]>summary::before{transform:rotate(90deg)}
+details.more[open]>summary{border-bottom:1px solid var(--line)}
+details.more .when-open{display:none}
+details.more[open] .when-closed{display:none}
+details.more[open] .when-open{display:inline}
+details.more>.critics{margin:14px 16px 16px}
+
+/* 名词解释（词条） */
+.term-entry{margin:2.6em 0 0;background:var(--cream);border:2px solid var(--black);box-shadow:6px 6px 0 rgba(27,18,6,.16)}
+.term-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:14px 20px 12px;background:var(--black);color:var(--yellow)}
+.term-head .label{font-family:var(--sans);font-weight:700;font-size:13px;line-height:1.7;letter-spacing:.3em;color:var(--gold)}
+.term-head h3{margin:0;font-family:var(--sans);font-weight:900;font-size:26px;line-height:36px;letter-spacing:.06em;color:var(--yellow)}
+.term-head .en{font-family:var(--sans);font-size:14px;line-height:1.7;color:#f1dca0}
+.term-body{padding:18px 20px 14px}
+.term-body p{margin:0 0 1.05em;font-size:16.5px;line-height:1.95;text-align:justify}
+.term-body p:last-child{margin-bottom:0}
+.term-body b{font-family:var(--sans);font-weight:900;color:var(--rust-2);margin-right:.6em}
+.term-list{margin:.2em 0 1.05em;padding:0;list-style:none;columns:1;column-gap:28px;font-size:15.5px;line-height:1.85}
+@media (min-width:640px){.term-list{columns:2}}
+.term-list li{break-inside:avoid;margin:0;padding-left:.9em;text-indent:-.9em}
+.term-list li::before{content:"· ";color:var(--amber)}
+.term-list b{font-weight:900;color:var(--ink-2)}
+.term-note{margin:0;padding:12px 20px 14px;border-top:1px solid var(--line);font-size:14px;line-height:1.85;color:var(--muted)}
+@media (max-width:600px){.term-head{padding:12px 14px 10px}.term-body{padding:14px 14px 12px}.term-note{padding:10px 14px 12px}.term-entry{margin-left:-6px;margin-right:-6px}}
+@media (max-width:600px){.term-head .en{flex-basis:100%}}
+
+/* 号外 */
+.extra-band{margin:48px -20px 0;padding:0 20px 30px;background:#e6bd52;border-top:6px solid var(--black);border-bottom:6px solid var(--black)}
+@media (min-width:1120px){.extra-band{margin-left:0;margin-right:0}}
+.pill{display:inline-block;margin:26px 0 0;padding:4px 14px;background:var(--rust-2);color:var(--yellow);font-family:var(--sans);font-weight:900;font-size:14px;line-height:1.7;letter-spacing:.3em}
+
+/* 来源索引 */
+.src-list{margin:0 0 1.6em;padding:0;list-style:none}
+.src-list li{margin:0 0 .7em;padding-left:1.4em;text-indent:-1.4em;font-size:15.5px;line-height:1.85}
+.src-list li::before{content:"■ ";color:var(--amber);text-indent:0}
+.src-list h3{font-family:var(--sans);font-weight:900;font-size:17px;line-height:1.7;letter-spacing:.12em;color:var(--ink-2);margin:1.8em 0 .8em;padding-bottom:6px;border-bottom:2px solid var(--amber)}
+
+/* 页脚 */
+.footer{background:var(--black);color:var(--yellow);margin-top:40px;padding:36px 20px 28px;border-top:6px solid var(--gold)}
+.footer-inner{max-width:760px;margin:0 auto;display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start}
+@media (max-width:520px){.footer-inner{grid-template-columns:96px 1fr;gap:16px}}
+.footer img{display:block;width:100%;height:auto;background:#fff;padding:8px;border:3px solid var(--gold)}
+.footer p,.footer li{font-family:var(--sans);font-size:14px;line-height:1.7;margin:0 0 .6em}
+.footer ul{margin:0;padding:0;list-style:none}
+.footer a{color:var(--yellow);text-decoration:underline;text-decoration-color:rgba(240,202,82,.5);text-underline-offset:3px}
+.footer .slogan{margin-top:12px;font-family:var(--serif);font-weight:600;font-size:17px;color:var(--gold)}
+/* 窄屏（≤900px）的页内导航：贴底导航条——「顶部」与「下一节」（下一节的节名随位置更新）。
+   此前是右下角的悬浮圆钮，会压住窄栏右下角的正文小字；导航条占满一行，读起来是工具而不是盖在字上的东西。
+   页脚底部留出导航条的高度，滚到页底时口号仍完整可见。宽屏保留圆钮：正文栏居中，圆钮落在右侧空白处。 */
+@media (max-width:900px){.footer{padding-bottom:88px}}
+.pager{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:8px}
+.pager.show{display:flex}
+.pager button{height:44px;border:2px solid var(--gold);background:var(--black);color:var(--yellow);font-family:var(--sans);font-size:14px;line-height:1.7;font-weight:700;letter-spacing:.08em;cursor:pointer;box-shadow:0 6px 18px rgba(27,18,6,.4)}
+.pager button:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.pager .pg-top{flex:0 0 auto;padding:0 16px}
+.pager .pg-next{flex:1 1 auto;min-width:0;padding:0 14px;display:flex;align-items:center;justify-content:center;gap:.6em;white-space:nowrap;overflow:hidden}
+.pager .pg-next b{min-width:0;font-weight:500;color:#f1dca0;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:901px){.pager{display:none!important}}
+@media (max-width:900px){.to-top{display:none!important}}
+
+/* 回顶（宽屏） */
+.to-top{position:fixed;right:16px;bottom:18px;z-index:55;display:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);background:var(--black);color:var(--yellow);font-family:var(--sans);font-size:13px;line-height:1.7;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(27,18,6,.4)}
+.to-top.show{display:block}
+
+/* 打印 */
+@media print{
+  body{background:#fff;font-size:11pt}
+  body::before,.topbar,.side-toc,.to-top,.pager{display:none!important}
+  .cover{min-height:auto;page-break-after:always}
+  .figure,.pull,.key-claim,.critic{page-break-inside:avoid}
+  /* 纸面上没有“展开”：打印与导出 PDF 时放开全部折叠内容，影评卡与英文原文都不丢 */
+  details:not([open])::details-content{content-visibility:visible}
+  details.more{border:0;background:transparent}
+  details.more>summary{display:none}
+  details.more>.critics{margin:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <a class="brand" href="#top"><span>场刊</span><span class="en">THE PROGRAMME · NO.008</span></a>
+  <span class="now" id="now-sec"></span>
+  <nav class="links" aria-label="站内导航"><a href="#toc">目录</a><a href="https://ren1003497048-del.github.io/changkan/archive.html">往期总目</a></nav>
+  <span class="progress" aria-hidden="true"><i id="progress-bar"></i></span>
+</header>
+
+<main id="main">
+<section class="cover" id="top" aria-labelledby="page-title">
+  <div class="cover-media" role="img" aria-label="布拉德·皮特饰演的克里夫·布斯身穿黄色花衬衫，倚在吧台后，身后是墨绿色的幕布。"></div>
+  <div class="cover-inner">
+    <p class="cover-kicker">场刊 · 第 008 期 · 2026 年 12 月</p>
+    <p class="cover-en" lang="en">The Further Mis-Adventures of Cliff Booth</p>
+    <h1 id="page-title">克里夫·布斯<br>的惊险再冒险</h1>
+    <p class="cover-tag">两个作者，一部电影</p>
+    <ul class="cover-meta">
+      <li>导演 大卫·芬奇</li><li>编剧 昆汀·塔伦蒂诺</li><li>主演 布拉德·皮特</li><li>143 分钟 · R 级</li><li>IMAX 11 月 25 日起两周 · Netflix 12 月 23 日起</li>
+    </ul>
+    <p class="cover-slogan">观影之前，先翻场刊</p>
+  </div>
+  <p class="cover-credit">剧照：Netflix</p>
+</section>
+
+<div class="layout">
+<aside class="side-toc" aria-label="侧栏目录">
+  <strong>目录</strong>
+  <ol>
+    <li><a href="#s1"><span class="no">壹</span>影片档案</a></li>
+    <li><a href="#s2"><span class="no">贰</span>口碑速览</a></li>
+    <li><a href="#s3"><span class="no">叁</span>编者前言</a></li>
+    <li><a href="#s4"><span class="no">肆</span>替身的逻辑</a></li>
+    <li><a href="#s5"><span class="no">伍</span>挽歌，不是怀旧</a></li>
+    <li><a href="#s6"><span class="no">陆</span>谁的电影</a></li>
+    <li><a href="#s7"><span class="no">柒</span>技术分析</a></li>
+    <li><a href="#s8"><span class="no">捌</span>观影指南</a></li>
+    <li><a href="#s9"><span class="no">玖</span>号外：平装书英雄</a></li>
+    <li><a href="#s10"><span class="no">尾</span>来源索引</a></li>
+  </ol>
+</aside>
+
+<div class="content">
+
+<nav class="toc" id="toc" aria-label="目录">
+  <h2>目录</h2>
+  <ol>
+    <li><span class="no">壹</span><a href="#s1">影片档案</a></li>
+    <li><span class="no">贰</span><a href="#s2">口碑速览</a></li>
+    <li><span class="no">叁</span><a href="#s3">编者前言：两个作者的电影，一种完整的好时光</a><span class="sub"><a href="#term-hangout">名词解释：闲晃电影（hangout movie）</a></span></li>
+    <li><span class="no">肆</span><a href="#s4">替身的逻辑：从克里夫·布斯的零工清单读《惊险再冒险》</a></li>
+    <li><span class="no">伍</span><a href="#s5">挽歌，不是怀旧：克里夫·布斯与 1977 年 6 月的好莱坞</a></li>
+    <li><span class="no">陆</span><a href="#s6">谁的电影：塔伦蒂诺编剧、芬奇执导之后，作者还剩下什么</a></li>
+    <li><span class="no">柒</span><a href="#s7">技术分析：芬奇如何把 1977 年“做真”</a></li>
+    <li><span class="no">捌</span><a href="#s8">观影指南</a></li>
+    <li><span class="no">玖</span><a href="#s9">号外：平装书英雄——克里夫·布斯如何在电影之外继续冒险</a></li>
+    <li><span class="no">尾</span><a href="#s10">来源索引</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 壹 影片档案 ============ -->
+<section class="sec" id="s1" aria-labelledby="h1">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">壹</div>
+    <h2 class="section-title" id="h1">影片档案</h2>
+    <p class="sec-sub">基本事实与数据。评分与票房的截至日期见各表。</p>
+  </div>
+  <div class="prose">
+    <p>《克里夫·布斯的惊险再冒险》是昆汀·塔伦蒂诺《好莱坞往事》（2019）的续篇，导演筒却交到了大卫·芬奇手里：塔伦蒂诺只写不导，布拉德·皮特继续演那个替身出身的克里夫·布斯。影片 2026 年 11 月 25 日起在北美 IMAX 独家放映两周，12 月 23 日上线 Netflix。下表是看片前后用得上的事实，评分与票房都带截至日期。</p>
+
+    <div class="tbl-wrap">
+    <table class="specs">
+      <caption>影片</caption>
+      <tbody>
+        <tr><th scope="row">片名</th><td>克里夫·布斯的惊险再冒险（The Further Mis-Adventures of Cliff Booth，2026）<small>香港译名《後來，有個奇里夫》，台湾译名《後來，有個克里夫》</small></td></tr>
+        <tr><th scope="row">导演／编剧</th><td>大卫·芬奇（David Fincher）／昆汀·塔伦蒂诺（Quentin Tarantino，兼制片）</td></tr>
+        <tr><th scope="row">主演</th><td>布拉德·皮特、伊丽莎白·德比齐、斯科特·凯恩、叶海亚·阿卜杜勒-迈丁二世、卡拉·古奇诺、彼得·威勒</td></tr>
+        <tr><th scope="row">片长／分级</th><td>143 分钟／美国 R 级</td></tr>
+        <tr><th scope="row">故事时间</th><td>1977 年 6 月，《好莱坞往事》剧情的八年之后</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="poster-row">
+      <img src="assets/poster-008.jpg" width="259" height="384" alt="官方海报：手绘拼贴风格，芥末黄底，布拉德·皮特饰演的克里夫·布斯戴墨镜居于中央，四周环绕其他人物与好莱坞地标。" loading="lazy">
+      <p class="cite-src">官方海报。本页的配色即取自这张海报与片名卡：芥末黄、琥珀橙、焦糖棕与黑底黄字。海报与剧照版权归 Netflix，本刊仅作评论与介绍之引用。</p>
+    </div>
+
+    <div class="tbl-wrap">
+    <table class="specs">
+      <caption>制作与发行</caption>
+      <tbody>
+        <tr><th scope="row">摄影</th><td>埃里克·梅瑟施米特（Erik Messerschmidt）<small>RED V-RAPTOR XL 摄影机，Panavision Ultra Panatar II 变形镜头，画幅 2.39:1</small></td></tr>
+        <tr><th scope="row">剪辑</th><td>柯克·巴克斯特（Kirk Baxter）</td></tr>
+        <tr><th scope="row">艺术指导</th><td>唐纳德·格雷厄姆·伯特（Donald Graham Burt）</td></tr>
+        <tr><th scope="row">配乐／声音</th><td>特伦特·雷泽诺与阿蒂克斯·罗斯（Trent Reznor &amp; Atticus Ross）／任·克莱斯（Ren Klyce）</td></tr>
+        <tr><th scope="row">出品／发行</th><td>Netflix</td></tr>
+        <tr><th scope="row">上映</th><td>2026 年 11 月 16 日洛杉矶首映；11 月 25 日起 IMAX 独家放映两周；12 月 23 日起上线 Netflix</td></tr>
+        <tr><th scope="row">预算</th><td>两说并存：塔伦蒂诺 2025 年 8 月自称“约 2 亿美元”；芬奇 2026 年 11 月称实际成本为 1.2 亿至 1.23 亿美元</td></tr>
+        <tr><th scope="row">票房</th><td>北美 719 万美元（仅 252 家 IMAX 影院，截至 12 月 20 日）；全球 985 万美元（The Numbers，截至 12 月 21 日）</td></tr>
+        <tr><th scope="row">流媒体</th><td>12 月 23 日上线 Netflix；据 FlixPatrol 统计，12 月 26 日居 Netflix 全球电影榜第一，并在 30 个国家登顶（经 Collider 等媒体转引）</td></tr>
+        <tr><th scope="row">荣誉</th><td>美国国家评论协会、美国电影学会 2026 年度十佳影片；评论家选择奖最佳特技设计提名</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>演职员</h3>
+    <div class="tbl-wrap">
+    <table class="specs cast">
+      <thead><tr><th scope="col">演员</th><th scope="col">角色</th><th scope="col">备注</th></tr></thead>
+      <tbody>
+        <tr><td>布拉德·皮特<small>Brad Pitt</small></td><td>克里夫·布斯<small>Cliff Booth</small></td><td>前特技替身，现为放映员、酒保、撞车赛手，兼做替雇主私下摆平麻烦的“清道夫”<wbr>（fixer）</td></tr>
+        <tr><td>伊丽莎白·德比齐<small>Elizabeth Debicki</small></td><td>卡伦·克罗斯比<small>Karen Crosby</small></td><td>经纪人，影评人出身</td></tr>
+        <tr><td>斯科特·凯恩<small>Scott Caan</small></td><td>查理·彼得斯<small>Charlie Peters</small></td><td>电视明星，以亲自完成特技闻名；演员詹姆斯·凯恩之子</td></tr>
+        <tr><td>叶海亚·阿卜杜勒-迈丁二世<small>Yahya Abdul-Mateen II</small></td><td>罗德里克“热棒”哈里森</td><td>前美式橄榄球运动员转演员，片中片《灵魂兄弟死硬派！》的主演</td></tr>
+        <tr><td>卡拉·古奇诺<small>Carla Gugino</small></td><td>托妮·彼得斯<small>Toni Peters</small></td><td>查理之妻，克里夫的旧情人</td></tr>
+        <tr><td>彼得·威勒<small>Peter Weller</small></td><td>格斯·布斯<small>Gus Booth</small></td><td>克里夫之父，当铺老板</td></tr>
+        <tr><td>马特·格鲁夫<small>Matt Groove</small>／JB·塔德纳<small>JB Tadena</small></td><td>埃迪与费尔南多·维尔杜斯科</td><td>来自菲律宾的杀手兄弟</td></tr>
+        <tr><td>科里·福格尔曼尼斯<small>Corey Fogelmanis</small></td><td>乔伊<small>Joey</small></td><td>年轻的男妓</td></tr>
+        <tr><td>卡伦·卡拉古利安<small>Karren Karagulian</small></td><td>弗兰克<small>Frank</small></td><td>皮条客，诨名“鸡鹰”</td></tr>
+        <tr><td>蒂莫西·奥利芬特<small>Timothy Olyphant</small></td><td>詹姆斯·斯泰西<small>James Stacy</small></td><td>饰演真人（已故演员），沿用前作角色</td></tr>
+        <tr><td>尼古拉斯·哈蒙德<small>Nicholas Hammond</small></td><td>山姆·沃纳梅克<small>Sam Wanamaker</small></td><td>饰演真人（已故导演）</td></tr>
+        <tr><td>玛格特·罗比<small>Margot Robbie</small></td><td>莎朗·泰特<small>Sharon Tate</small></td><td>未署名客串，出现在一支红苹果香烟电视广告里</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="cite-src">演职员依据 Netflix 官方物料与公开报道整理。莱昂纳多·迪卡普里奥未出演：据布拉德·皮特的说法，剧本原有三场他的客串，需要特效化妆表现发福，被他婉拒；片中只以“去澳大利亚拍剧集”提及里克·道尔顿。</p>
+
+    <h3>片名小考</h3>
+    <p>影片在制作期间一直叫《克里夫·布斯冒险记》（The Adventures of Cliff Booth）。塔伦蒂诺 2026 年 12 月 9 日在一档播客里说，片名是芬奇“在最后一刻”决定改的；而他的小说沿用原名，因为“封面已经打好样，我们喜欢它在书脊上的样子”，并且小说与电影之间本就有差异。导演改了编剧的片名，小说保留了编剧的原题——这一处小小的分岔，是本期第三篇影评的起点。</p>
+  </div>
+</section>
+
+<!-- ============ 贰 口碑速览 ============ -->
+<section class="sec" id="s2" aria-labelledby="h2">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">贰</div>
+    <h2 class="section-title" id="h2">口碑速览</h2>
+    <p class="sec-sub">正面与保留意见并置，每组先露出几则，其余可展开。每条附出处链接，英文原文折叠可展开。</p>
+  </div>
+  <div class="prose">
+    <div class="scores">
+      <div class="score-card"><div class="k">烂番茄</div><div class="num">78<small>%</small></div><div class="desc">新鲜度：234 篇影评中 182 篇正面；均分 7.10／10。截至 12 月 26 日</div></div>
+      <div class="score-card"><div class="k">Metacritic</div><div class="num">68</div><div class="desc">加权均分：53 家媒体，正 36／混合 15／负 2。截至 12 月 26 日</div></div>
+      <div class="score-card"><div class="k">爆米花指数</div><div class="num">90<small>%</small></div><div class="desc">烂番茄观众评分，500 条以上验证评分，4.3／5。截至 12 月 26 日</div></div>
+      <div class="score-card"><div class="k">IMDb</div><div class="num">7.4<small>／10</small></div><div class="desc">约 2.6 万人评分。截至 12 月 26 日</div></div>
+      <div class="score-card"><div class="k">豆瓣</div><div class="num">7.8<small>／10</small></div><div class="desc">约 6100 人评价。截至 12 月 26 日，经豆瓣片单页转引</div></div>
+    </div>
+    <p class="cite-src">烂番茄的百分比是“正面影评占比”，与 Metacritic 的加权均分不是同一口径，不能互相换算。IMDb 与 Letterboxd 数据经聚合页转引；豆瓣页面无法直接访问，数值取自其片单页显示。</p>
+
+    <p>“影评人喜欢它，但并不热爱它。”影评网站 World of Reel 的乔丹·鲁伊米（Jordan Ruimy）12 月 25 日这样概括英美影评的总体温度。<a href="https://www.worldofreel.com/blog/2026/12/25/cliff-booth-what-did-readers-think-of-fincher-and-tarantinos-film" target="_blank" rel="noopener">原文</a>分化的界线不在影片好不好看，而在两位作者的搭配算不算成功。下面十三则英文影评与四则中文影评按这一界线排列。</p>
+
+    <div class="critics">
+      <h3>正面<span class="cnt">5 则</span></h3>
+      <article class="critic">
+        <p class="who">大卫·鲁尼 David Rooney <span class="outlet">·《好莱坞报道者》，11 月 19 日</span><span class="stance">正面</span></p>
+        <p class="zh">“皮特的金色光环与松弛的魅力、芬奇一丝不苟的导演、塔伦蒂诺剧本里更松散的叙事风格，三者并不总是严丝合缝。但这三人组彼此之间明显的敬重与好感会传染，影片有一种停不下来的好时光气质——即便它比 2019 年的前作更显拖沓、也更单薄。”</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The star's golden glow and loose-limbed charisma, David Fincher's exactingly controlled direction and the shaggier storytelling style of Quentin Tarantino's screenplay are not always the most seamless fit. But the obvious mutual esteem and affection shared by that creative triumvirate is contagious and the movie has a good-time vibe that just won't quit — even if it feels more stretched and less substantive than its 2019 predecessor.</p></details>
+        <p class="link"><a href="https://www.hollywoodreporter.com/movies/movie-reviews/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-1236759005/" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <article class="critic">
+        <p class="who">罗比·柯林 Robbie Collin <span class="outlet">·《每日电讯报》，11 月 19 日，4／5</span><span class="stance">正面</span></p>
+        <p class="zh">“其结果把芬奇的法医式手艺与塔伦蒂诺顽皮的不守规矩结合成一部影片，它能在一刀之间由热转冷，并让你在同一刀里两种温度都感到。”</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The result combines Fincher's forensic craftsmanship and Tarantino's playful unruliness into a film that can switch from hot to cold, and make you feel both, in the space of a cut.</p></details>
+        <p class="link"><a href="https://www.telegraph.co.uk/films/0/the-further-mis-adventures-of-cliff-booth-review-brad-pitt/" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <article class="critic">
+        <p class="who">欧文·格莱伯曼 Owen Gleiberman <span class="outlet">·《综艺》，11 月 19 日</span><span class="stance">正面</span></p>
+        <p class="zh">“作为艺术家，热血而话痨的塔伦蒂诺是酒神式的；严苛克制、血管里结着冰的芬奇是日神式的。《惊险再冒险》是一个令人愉快的矛盾——一部一丝不苟的<a href="#term-hangout">闲晃电影</a>。”</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">As an artist, the hot-blooded, motormouth Tarantino is Dionysian; the rigorously controlled, ice-in-his-veins Fincher is Apollonian. Together, the two merge in a divertingly odd way. "The Further Mis-Adventures" is an enjoyable contradiction — a meticulous hangout movie.</p></details>
+        <p class="link"><a href="https://variety.com/2026/film/reviews/the-further-mis-adventures-of-cliff-booth-review-1235653291/" target="_blank" rel="noopener">原文</a></p>
+      </article>
+
+      <details class="more"><summary><span class="when-closed">展开其余 2 则正面影评</span><span class="when-open">收起其余 2 则正面影评</span></summary>
+      <div class="critics">
+  <article class="critic">
+          <p class="who">艾莉森·威尔莫尔 Alison Willmore <span class="outlet">· Vulture，11 月 25 日</span><span class="stance">正面</span></p>
+          <p class="zh">“它拥抱了这样一个想法：克里夫本身算不上一个‘人’，他是一堆时而自相矛盾、偶尔有毒的男性气质理想的集合，是一个闪着微光的 1977 年海市蜃楼，而且是最本能、最条件反射的那种。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Instead, it embraces the idea that Cliff is less a person than a collection of sometimes contradictory, occasionally toxic ideals of masculinity, a shimmering 1977 mirage in the most lizard-brained, reactive sense.</p></details>
+          <p class="link"><a href="https://www.vulture.com/article/review-the-further-mis-adventures-of-cliff-booth.html" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic">
+          <p class="who">丹·乔林 Dan Jolin <span class="outlet">· Empire，11 月 19 日</span><span class="stance">正面</span></p>
+          <p class="zh">“芬奇给自己定的任务，看来就是老老实实伺候好这份素材。……它也许只是一个汉堡，但确实是个好吃的汉堡。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">But Fincher's self-given brief is, it seems, to simply serve the rich material. … Still, while it may just be a burger, it is a tasty burger.</p></details>
+          <p class="link"><a href="https://www.empireonline.com/movies/reviews/the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">原文</a></p>
+        </article>
+      </div>
+      </details>
+    </div>
+
+    <div class="critics">
+      <h3>保留与负面<span class="cnt">8 则</span></h3>
+      <article class="critic mix">
+        <p class="who">凯瑟琳·惠特利 Catherine Wheatley <span class="outlet">·《视与听》，12 月 7 日</span><span class="stance mix">保留</span></p>
+        <p class="zh">“制作设计无可挑剔，氛围醉人，迪斯科配乐响亮而活泼。……只是偶尔，这种老哥们式的戏仿会滑向有点令人不适的地方，把种族主义、恐同和厌女的套路抛得太随意。”</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The production design is faultless, the atmosphere heady, the disco soundtrack loud and lively. … Just occasionally, the dude-ish pastiche tips into something a little queasier, throwing out racist, homophobic and misogynistic tropes a little too casually.</p></details>
+        <p class="link"><a href="https://www.bfi.org.uk/sight-and-sound/reviews/further-mis-adventures-cliff-booth-david-fincher-quentin-tarantinos-double-act-makes-heady-1970s-hangout-movie" target="_blank" rel="noopener">原文</a></p>
+      </article>
+
+      <article class="critic mix">
+        <p class="who">理查德·布罗迪 Richard Brody <span class="outlet">·《纽约客》，11 月 22 日</span><span class="stance mix">保留</span></p>
+        <p class="zh">“塔伦蒂诺实际上成了自己的节目统筹（showrunner），芬奇则成了一个雇工，于是变成了保罗琳·凯尔 1963 年那篇反作者论檄文《圈子与方块》里描绘的作者讽刺画。”<span class="cite-src">〔编辑部注〕保罗琳·凯尔（Pauline Kael，1919—2001）是美国影评人；《圈子与方块》是她 1963 年批评作者论的文章，出处见页末理论文献。“节目统筹”指美剧中执掌剧集创作方向的人。</span></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">He has effectively become his own showrunner, with Fincher as a hired hand who thus becomes something like the parody of the auteur that Pauline Kael describes in her 1963 anti-auteurist screed "Circles and Squares".</p></details>
+        <p class="link"><a href="https://www.newyorker.com/culture/the-front-row/the-further-mis-adventures-of-cliff-booth-is-tarantino-minus-tarantino" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <article class="critic neg">
+        <p class="who">布莱恩·塔勒里科 Brian Tallerico <span class="outlet">· RogerEbert.com，11 月 19 日，2／4</span><span class="stance neg">负面</span></p>
+        <p class="zh">“它在好几个方向上都失了手，最要命的是它中心处的不协调：一位专写顽皮、古怪、不可预测的叙事的作家，与有史以来最精确的电影人之一，彼此推挤拉扯。……它也是令人震惊地沉闷，有时甚至无聊——两种声音的混搭，始终找不到和声。”</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">It's a misfire in several directions, none more so than the incongruity at its center: a writer who specializes in playful, quirky, unpredictable narratives pushing and pulling against one of the most precise filmmakers of all time. … It's also shockingly leaden and even boring at times, a mash-up of two voices that never find harmony.</p></details>
+        <p class="link"><a href="https://www.rogerebert.com/reviews/the-further-mis-adventures-of-cliff-booth-quentin-tarantino-david-fincher-brad-pitt-movie-review-2026" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <details class="more"><summary><span class="when-closed">展开其余 5 则保留与负面影评</span><span class="when-open">收起其余 5 则保留与负面影评</span></summary>
+      <div class="critics">
+  <article class="critic mix">
+          <p class="who">克拉丽斯·劳夫雷 Clarisse Loughrey <span class="outlet">·《独立报》，11 月 24 日</span><span class="stance mix">保留</span></p>
+          <p class="zh">“一部用激光精度拍摄的松垮闲晃电影，一曲献给七十年代胆识与豪气的挽歌，却几乎不带怀旧；一幅人物肖像，却拿不定主意它究竟怎么看待这个人物。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">It's a baggy hang-out movie shot with laser-precision, an elegy on Seventies nerve and bravado that's largely devoid of nostalgia, and a character portrait that can't decide exactly how it feels about said character.</p></details>
+          <p class="link"><a href="https://www.the-independent.com/arts-entertainment/films/reviews/cliff-booth-review-netflix-date-brad-pitt-b3088053.html" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic mix">
+          <p class="who">艾米·尼科尔森 Amy Nicholson <span class="outlet">·《洛杉矶时报》，11 月 24 日</span><span class="stance mix">保留</span></p>
+          <p class="zh">她的标题是“布拉德·皮特太酷了，酷得对电影本身不利”。关于那句“我不深”，她写道：“续集里的克里夫咧着嘴说，替这个角色免除了进一步的分析。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">'I'm not that deep,' the sequel's Cliff says with a grin, exculpating the character from further analysis.</p></details>
+          <p class="link"><a href="https://www.latimes.com/entertainment-arts/movies/story/2026-11-24/further-mis-adventures-cliff-booth-review-brad-pitt-elizabeth-debicki-david-fincher-quentin-tarantino" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic mix">
+          <p class="who">大卫·菲尔 David Fear <span class="outlet">·《滚石》，11 月 23 日</span><span class="stance mix">保留</span></p>
+          <p class="zh">他的标题说这不是续集，而是“一盘塔伦蒂诺版《侠盗猎车手》的支线任务”。关于导演：“这部片像芬奇的音乐录影带一样，带着受雇之作的味道——尽管就连那些录影带，也满是他的标志性招数和带电的活力。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">This feels as much a work-for-hire as Fincher's music videos, though even those are rife with signature moves and live-wire vitality.</p></details>
+          <p class="link"><a href="https://www.rollingstone.com/tv-movies/tv-movie-reviews/further-misadventures-of-cliff-booth-review-tarantino-pitt-1235653075/" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic neg">
+          <p class="who">尼古拉斯·巴伯 Nicholas Barber <span class="outlet">· BBC 文化，11 月 19 日，3／5</span><span class="stance neg">负面</span></p>
+          <p class="zh">“一个过时的男性幻想，没有深度，也少有新意。”“它对任何不是异性恋白人男性的角色都没表现出多少尊重。”他还指出一个反讽：这部片是流媒体出钱拍的。</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">…an antiquated macho fantasy with no depth and few innovations. … it doesn't show much respect to any characters who aren't straight, white men.</p></details>
+          <p class="link"><a href="https://www.bbc.com/culture/article/20261119-the-further-mis-adventures-of-cliff-booth-review" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic neg">
+          <p class="who">杰克·科伊尔 Jake Coyle <span class="outlet">· 美联社，11 月 19 日，2.5／4</span><span class="stance neg">负面</span></p>
+          <p class="zh">“那段好莱坞的年代氛围不再那么无可挑剔。”“《惊险再冒险》仍在费力寻找一个目的。”</p>
+          <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The period Hollywood vibes aren't quite as immaculate in "The Further Mis-Adventures of Cliff Booth" … But potent as Pitt's uber-cool performance is as Cliff Booth, "The Further Mis-Adventures" struggles to find a purpose.</p></details>
+          <p class="link"><a href="https://apnews.com/article/further-misadventures-of-cliff-booth-movie-review-9d3efdf82c5742162de9bda64fb06361" target="_blank" rel="noopener">原文</a></p>
+        </article>
+      </div>
+      </details>
+    </div>
+
+    <div class="critics">
+      <h3>中文影评<span class="cnt">4 则</span></h3>
+      <article class="critic">
+        <p class="who">陈广隆 <span class="outlet">· 香港电影评论学会《焦点短评》，12 月 11 日</span><span class="stance">正面</span></p>
+        <p class="zh">“所谓电影感，不在情节，而在画面上的这些细节。”他读出片中的汉堡理论既是调侃影评人，“其实也是自嘲”。</p>
+        <p class="link"><a href="http://www.filmcritics.org.hk/node/3720" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <article class="critic mix">
+        <p class="who">何阿岚 <span class="outlet">· 香港电影评论学会《焦点短评》，12 月 11 日</span><span class="stance mix">保留</span></p>
+        <p class="zh">“两股力量互相推拉，令全片在看似轻松的闲晃电影表面下，始终渗透着一股令人坐立难安的冷酷与疏离感。”</p>
+        <p class="link"><a href="http://www.filmcritics.org.hk/node/3720" target="_blank" rel="noopener">原文</a></p>
+      </article>
+      <details class="more"><summary><span class="when-closed">展开其余 2 则中文影评</span><span class="when-open">收起其余 2 则中文影评</span></summary>
+      <div class="critics">
+        <article class="critic mix">
+          <p class="who">张伟雄 <span class="outlet">· 香港电影评论学会《焦点短评》，12 月 11 日</span><span class="stance mix">保留</span></p>
+          <p class="zh">他批评影片有一种“Netflix 心态”：芬奇从前在《七宗罪》《失踪罪》里追求的简约精准蒙太奇已成过去，“每一场皆允许多一两个镜位、多一些剪接”；IMAX 放映反而突显了影片“时空故意慢流的弊端”。</p>
+          <p class="link"><a href="http://www.filmcritics.org.hk/node/3720" target="_blank" rel="noopener">原文</a></p>
+        </article>
+        <article class="critic mix">
+          <p class="who">何兆彬 <span class="outlet">· am730，12 月 11 日</span><span class="stance mix">保留</span></p>
+          <p class="zh">“它太塔伦天奴了，远远不是大卫芬查的最佳作品。”</p>
+          <p class="link"><a href="https://www.am730.com.hk/columns/2014195" target="_blank" rel="noopener">原文</a></p>
+        </article>
+      </div>
+      </details>
+    </div>
+    <p class="cite-src">香港影评引文保留作者原用的港译人名与片名。英文影评的中文均为本刊译文，原文可展开核对。</p>
+  </div>
+</section>
+
+<!-- ============ 叁 编者前言 ============ -->
+<section class="sec" id="s3" aria-labelledby="h3">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">叁</div>
+    <h2 class="section-title" id="h3">两个作者的电影，一种完整的好时光</h2>
+    <p class="sec-sub">编者前言：这是一部怎样的电影，值不值得看</p>
+  </div>
+  <div class="prose">
+    <p>先给判断：《克里夫·布斯的惊险再冒险》值得看，前提是知道自己要看的是什么。它不是《好莱坞往事》（Once Upon a Time… in Hollywood，2019）那种电影。前作在结尾改写了历史，让 1969 年 8 月本该遇害的莎朗·泰特在虚构里活了下来；这部续集不打算再完成一次救赎。它是一部长两个多小时、由布拉德·皮特穿着一件黄色花衬衫撑起来的闲晃电影（hangout movie，情节松散、以陪着人物打发时间为乐的那一类，<a href="#term-hangout">本节末附有名词解释</a>）：一位前特技替身在 1977 年 6 月的洛杉矶打零工、调酒、调情，直到结尾才在一场血腥的收尾里把事情摆平。看它的理由只有一条——和这群人待在一起很愉快。它挨骂的理由，也多半落在这条上：有人觉得光有愉快不够，有人觉得这份愉快只留给片中的白人男人——后一种意见，第二篇影评会正面谈。</p>
+
+    <p>这够不够，是本期要谈的事，而分歧的来源恰好长在这部电影的署名里。剧本出自昆汀·塔伦蒂诺，导演却是大卫·芬奇。塔伦蒂诺写了它，却决定不执导。他 2025 年 8 月在一档播客上解释过原因：<a href="https://deadline.com/2025/08/quentin-tarantino-why-david-fincher-directing-cliff-booth-1236490129/" target="_blank" rel="noopener">“我喜欢这个剧本，但我仍然走在已经走过的路上，这有点让我提不起劲。我的最后一部电影，我必须重新回到不知道自己在做什么的状态，进入未知的领地。”</a>他多年来的公开计划是只执导十部电影，这一部本该是第十部。布拉德·皮特把剧本递给了合作过《七宗罪》与《搏击俱乐部》的芬奇，芬奇读完“被打动了”。于是有了这部片：编剧是前作的导演兼作者，导演是被请来阐释剧本的另一位作者。芬奇在<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">《帝国》杂志的对谈</a>里给自己的定位是“阐释者”，排在他取悦名单第一位的是编剧，其次是演员，再次才是他自己，最后才是制片厂。</p>
+
+    <p>英美影评大体沿这条线分成两派。《每日电讯报》的罗比·柯林看到的是融合：影片能“在一刀之间由热转冷”；《综艺》的欧文·格莱伯曼把它叫作“一部一丝不苟的闲晃电影”。RogerEbert.com 的布莱恩·塔勒里科看到的是失和：“两种声音的混搭，始终找不到和声”；《纽约客》理查德·布罗迪的标题更直接——这是“去掉塔伦蒂诺的塔伦蒂诺”。同一个署名，有人读成二重奏，有人读成一个人和他的影子。</p>
+
+    <p>本刊的判断是：这场署名之争不只是片外的话题，它就是电影的内容。克里夫·布斯的本行是特技替身，一份用自己的身体去承担别人名义下的风险的营生。到了 1977 年他不再做替身，却仍然在替别人处理他们不愿亲手做的事：替被勒索的导演讨回奖座，替一位电视明星应付他醉酒时雇下的杀手，替一家老影院的观众转动放映机。一个关于替身的故事，由一位替原作者执导的导演拍出来——影片的做法和它的题材，是同一个问题。本期的三篇影评由此从三个方向接近它：第一篇读文本，看替身的逻辑怎样贯穿克里夫的每一份零工；第二篇读影史，看它写给好莱坞的这封信是怀旧还是挽歌；第三篇读电影本身，看两位作者、胶片与算法、放映员与流媒体如何在一部片里争地盘。</p>
+
+    <p>实际的建议只有几条。去尽量大的屏幕看，并把声音开到你愿意承受的程度——理由在技术分析里：这部片的声音是按影院混录的，结尾一场戏的歌是从片中的扬声器里“坏”出来的。不要急着等情节：《帝国》杂志的影评说，故事大纲要到第九十分钟才真正启动，此前的时间是留给克里夫、他的父亲和他的调酒勺的。看过《好莱坞往事》会多出一层乐趣，但不是必需，这部片自己会把前情交代清楚。两处提醒：片中有一场灭门戏，《好莱坞报道者》说“即便以塔伦蒂诺的标准，这一场的残忍与丑陋也令人震惊”；影片对女性、少数族裔与同性恋角色的态度，辩护者说它来自 1977 年的平装书，批评者说它把那份遗产照单全收——本刊的看法是两种说法各对了一半，第二篇影评会正面讨论。</p>
+
+    <p>看完之后，可以带着一个问题回来读后面三篇：当一个作者把导演筒交给另一个作者，这部电影里还有什么是只属于一个人的？克里夫大概会耸耸肩，说他不深。但替身的工作本来就不深——他只是替别人摔到了地上。</p>
+  </div>
+
+  <aside class="term-entry" id="term-hangout" aria-labelledby="term-hangout-h">
+    <div class="term-head">
+      <span class="label">名词解释</span>
+      <h3 id="term-hangout-h">闲晃电影</h3>
+      <span class="en">hangout movie，亦作 hangout film</span>
+    </div>
+    <div class="term-body">
+      <p><b>定义</b>一类以“与人物相处”为主要观看报酬的影片。情节在其中退居次位：有故事，但故事往往只是把人聚到一起的借口；篇幅通常宽裕，节奏舒缓，容许大段不推进事件的场面。判别标准不在题材，而在观影经验——头一遍看的是故事，此后每隔几年重看一次，只为回到人物中间。它不是按题材划分的类型，西部片、青春片、犯罪片、喜剧片里都有它的身影。</p>
+
+      <p><b>名称的由来</b>拍法早于名称。导演卡森·伦德（Carson Lund）2025 年谈自己的影片《Eephus》时说：“霍克斯是这方面的大师。那时没人管它们叫闲晃电影。”他说的霍克斯，就是 1959 年拍出《赤胆屠龙》的霍华德·霍克斯（Howard Hawks）。可查的最早用例，据现有两份梳理，是《纽约客》2003 年 10 月刊登的昆汀·塔伦蒂诺特写：作者拉里莎·麦克法夸尔（Larissa MacFarquhar）把“闲晃电影”列为塔伦蒂诺“自造的众多私人类型”之一，并写下定义——“你可以欣赏它的情节与摄影，但它主要的吸引力是人物”。同一篇特写还划了界线：《落水狗》（Reservoir Dogs，1992）与《低俗小说》（Pulp Fiction，1994）都不是；《杰基·布朗》（Jackie Brown，1997）他希望是——到 2019 年他把话说实了：“我一直这么看《杰基·布朗》……它是一部闲晃电影。”此后他还多次补充，流传最广的一版出自 2007 年谈《赤胆屠龙》的场合：“有些电影，你和其中的人物相处太久，以至于他们真的成了你的朋友。这在电影里是很少见的品质……这类电影通常相当长，因为要越过‘电影人物’、真正觉得认识并喜欢这个人，就得花那么长的时间。”</p>
+
+      <p><b>代表作</b>塔伦蒂诺点名的两根支柱，是霍克斯的西部片《赤胆屠龙》与理查德·林克莱特（Richard Linklater）的《年少轻狂》（Dazed and Confused，1993）——在他自选的 1992 至 2009 年最爱影片清单里，他称后者“也许与《赤胆屠龙》并列为史上最伟大的闲晃电影”，2013 年又说它是“一部真正的闲晃电影，你真的认识了片中的整个社群”。同被提及的还有山姆·佩金帕（Sam Peckinpah）的《摩登牛郎》（Junior Bonner，1972）。影评人扩展出的名单，大体按年代分作四段：</p>
+      <ul class="term-list" aria-label="常被列为闲晃电影的影片">
+        <li><b>1960 至 1970 年代</b>《逍遥骑士》（Easy Rider，1969）、《美国风情画》（American Graffiti，1973）</li>
+        <li><b>1980 年代</b>《早餐俱乐部》（The Breakfast Club，1985）、《为所应为》（Do the Right Thing，1989）</li>
+        <li><b>1990 年代</b>《都市浪人》（Slacker，1991）、《年少轻狂》、《疯狂店员》（Clerks，1994）、《爱在黎明破晓前》（Before Sunrise，1995）、《谋杀绿脚趾》（The Big Lebowski，1998）</li>
+        <li><b>2010 年代以后</b>《少年时代》（Boyhood，2014）、《各有少年时》（2016）、《好莱坞往事》（Once Upon a Time… in Hollywood，2019）、《甘草披萨》（Licorice Pizza，2021）</li>
+      </ul>
+      <p>这份片目取自 2026 年一篇同行评审论文对网络影评与片单的统计；论者同时指出，这类影片几乎全是美国电影。</p>
+
+      <p><b>发展</b>大致分四段。第一段是经典好莱坞时期的职业手法：霍克斯等导演在类型片内部给人物留出闲处的余地。《赤胆屠龙》名义上是警长押着囚犯抵挡劫狱的西部片，重头戏却是几个人困守牢房时唱歌、打牌、斗嘴。</p>
+
+      <p>第二段是 1970 年代：《风流医生俏护士》把野战医院里的插科打诨放在战争之上，《美国风情画》把一夜游荡拍成整部影片。它们日后都被追认为闲晃电影的典范，当时却没有人这样称呼它们。</p>
+
+      <p>第三段是 1990 年代的美国独立电影：《都市浪人》几乎没有情节，只靠人物在奥斯汀街头接力闲谈；《年少轻狂》《疯狂店员》以低成本、群像和对白立身，片名里的 slacker 成了一代人的代称。它们如今是最常被列进闲晃片单的一批影片。1997 年，塔伦蒂诺把这种趣味带进了大厂制作：他后来多次说明，自己就是照着对《赤胆屠龙》的感觉拍《杰基·布朗》的——头一遍把故事看完，此后“每隔两三年”回去一次，“和杰基喝白葡萄酒，和奥德尔喝螺丝起子，和梅兰妮、路易斯抽水烟”。</p>
+
+      <p>第四段是 2010 年代以后：《少年时代》《各有少年时》《好莱坞往事》与保罗·托马斯·安德森（Paul Thomas Anderson）的《甘草披萨》等片相继出现，hangout movie 成了影评与片单里的通行标签，也开始进入学术视野——2020 年北卡罗来纳大学教堂山分校一篇研究“慢电影”的荣誉论文指出，这个术语在大众话语里人人耳熟，却从没有人认真界定它的特征与边界；伦德给出的界定更具体：“以牺牲情节推进为代价、优先表现人物互动的电影。”</p>
+
+      <p><b>争议</b>围绕三点。其一，它是类型、美学还是观影经验：片厂从不以此标售影片，多数论者认为它更接近一种“感觉”或形态，而非严格意义上的类型。其二，它与“人物驱动”的界线：有人物不等于闲晃，判据在于是否容许“事件之间的空隙”成为主要内容。其三，它是褒是贬：辩护者说它经得起重看，批评者说它是松散的托词——放到本期影片上，两种说法都有人说过：《综艺》的欧文·格莱伯曼称它“一丝不苟”，Moviefone 的唐·凯（Don Kaye）却说“这是一部闲晃电影，但要陪着闲晃 143 分钟并不容易”。</p>
+
+      <p><b>与本期的关系</b>塔伦蒂诺 2019 年在英国电影学院（BAFTA）的 A Life in Pictures 讲座上说，《好莱坞往事》“在某些方面也是”一部闲晃电影。本期这部由他编剧、芬奇执导的续集，被影评人广泛放进同一条谱系：除了上面那句“一丝不苟”，《视与听》的凯瑟琳·惠特利称之为“令人陶醉的 1970 年代闲晃电影”，RogerEbert.com 的布莱恩·塔勒里科说它“真正努力去做闲晃电影的时候，才是它最好的时候”。塔伦蒂诺本人却不同意把它归入这一类——“我完全不把它当闲晃电影”，他对《帝国》杂志说；在他读来，这个剧本“有埃尔莫尔·伦纳德平装书的味道”。伦纳德是《杰基·布朗》原著的作者，写的是以职业罪犯为主人公的系列通俗小说。两种说法各有道理：影评人描述的是观影经验，编剧强调的是剧本的骨架。第一篇影评从后者入手，读的正是这本平装书里替身的逻辑。</p>
+    </div>
+    <p class="term-note">词条依据：Larissa MacFarquhar，<a href="https://www.newyorker.com/magazine/2003/10/20/the-movie-lover" target="_blank" rel="noopener">The Movie Lover</a>，《纽约客》2003 年 10 月；昆汀·塔伦蒂诺谈《赤胆屠龙》，2007 年（场合据 <a href="https://www.slashfilm.com/1180092/quentin-tarantino-wanted-jackie-brown-to-be-birds-of-a-feather-with-rio-bravo/" target="_blank" rel="noopener">Slashfilm</a>，引文据下述两篇论文所录）；<a href="https://www.bafta.org/media-centre/press-releases/bafta-a-life-in-pictures-quentin-tarantino/" target="_blank" rel="noopener">BAFTA A Life in Pictures</a> 讲座记录，2019 年 11 月；Chris O'Falt，<a href="https://www.indiewire.com/features/interviews/hangout-film-eephus-carson-lund-1235101877/" target="_blank" rel="noopener">Why ‘Eephus’ Is the Perfect Hangout Film</a>，IndieWire，2025 年 3 月；Mehmet Sarı，“Hangout Films as Atmospheric Assemblage: Vibing with Dazed and Confused”，<i lang="en">Akdeniz İletişim</i>，2026 年 3 月；Josh Martin，<i lang="en">Encountering the Worlds of Slow Cinema</i>，荣誉论文，UNC Chapel Hill，2020 年。完整出处见页末来源索引。</p>
+  </aside>
+</section>
+
+<!-- ============ 肆 深度影评一 ============ -->
+<section class="sec" id="s4" aria-labelledby="h4">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">肆</div>
+    <h2 class="section-title" id="h4">替身的逻辑：从克里夫·布斯的零工清单读《惊险再冒险》</h2>
+    <p class="sec-sub">深度影评一 · 文本阐释</p>
+  </div>
+  <div class="prose">
+    <p>影片开头给我们一张零工清单：放映员、酒保、撞车赛手、成人片里的日班演员、替好莱坞权贵私下摆平麻烦的清道夫。这张清单比剧情更能说明它是一部什么电影——每一份工，都是替别人做那件他们不愿或不能亲自做的事。</p>
+
+    <p>多数影评把《惊险再冒险》归入闲晃电影，然后把话题转向它够不够好玩。塔伦蒂诺本人不同意这个归类。<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">他对《帝国》杂志说</a>：“我完全不把它当闲晃电影。《好莱坞往事》是闲晃电影，但你知道你终将抵达西埃洛大道。它有那股力量，所以我不需要太多情节。这个剧本很不一样。对我来说，它有埃尔莫尔·伦纳德平装书的味道。”西埃洛大道是曼森家族杀人案的发生地；伦纳德是《杰基·布朗》原著的作者，他笔下的犯罪故事从不靠谜题取胜，靠的是一群职业歪人各自的小算盘撞在一起。本刊认为“平装书”这个定位比“闲晃”更准确，但还可以再往下读一层：这本平装书的骨架，是替身的逻辑。</p>
+
+    <h3>放映员：第一份工</h3>
+    <p>第一场戏把逻辑摆得很清楚。新比佛利影院，最后一场散场，银幕上放着一部虚构的黑人剥削电影（blaxploitation，七十年代以黑人主角和都市观众为对象的低成本类型片）《灵魂兄弟死硬派！》，克里夫在放映室里跟演员一起念台词，换片盘、送走观众、锁门，动作清脆得像一段独舞。观众看到的是那部 B 级片；让这部 B 级片被看到的，是楼上那个人。香港影评人陈广隆看出了这一场的分量：<a href="http://www.filmcritics.org.hk/node/3720" target="_blank" rel="noopener">“所谓电影感，不在情节，而在画面上的这些细节。”</a></p>
+
+    <p>但这场戏没有停在抒情上。散场后，克里夫在空荡的观众厅里接待两名勒索者：年轻的男妓乔伊从一位导演家里偷走了奥斯卡奖座和一批珠宝，他的搭档、皮条客弗兰克开价五万美元。克里夫把价砍到一万五，谈崩的一瞬开枪打死弗兰克，让乔伊帮他处理尸体，然后放这孩子回了老家。他对失主说事情和平解决，自己吞下了那一万五。调酒师调酒，放映员放映，清道夫清道——他也顺手清了自己一份。</p>
+
+    <h3>明星与替身：杀一头猪</h3>
+    <p>第二份工把逻辑挑明了。电视明星查理·彼得斯以“亲自完成全部特技”闻名，个子又比克里夫矮一截，按理说这辈子用不着替身。他偏偏来找克里夫。塔伦蒂诺用一段旁白把查理的履历从头数了一遍：五十到七十年代的西部剧与战争剧、黑白片段、上《约翰尼·卡森秀》的访谈。查理想要的不是克里夫的身体，而是他的经历——他着迷于克里夫的暴力经历，包括二战里杀过人，他想知道杀一个人是什么感觉。克里夫的建议很实在：去杀一头猪。查理真的杀了，然后被自己吓坏了。这是全片最刻薄的一处文本：明星能亲自完成特技，因为那是模仿危险；他承受不了替身的日常，因为那是真的后果。特技替身替明星摔下马，清道夫替明星杀人，中间隔着的不是胆量，而是谁的名字会被印在海报上。</p>
+
+    <h3>“我不深”：一份自我描述</h3>
+    <p>影片中段，克里夫对经纪人卡伦·克罗斯比说了那句被影评人反复引用的话：“我不深。”艾米·尼科尔森在<a href="https://www.latimes.com/entertainment-arts/movies/story/2026-11-24/further-mis-adventures-cliff-booth-review-brad-pitt-elizabeth-debicki-david-fincher-quentin-tarantino" target="_blank" rel="noopener">《洛杉矶时报》</a>上把它读成开脱——角色替自己免除了进一步的分析。威尔莫尔的读法更宽厚：克里夫“算不上一个‘人’，他是一堆时而自相矛盾、偶尔有毒的男性气质理想的集合”。两种读法都成立，但都停在人物层面。本刊想把它往前推一步：这句话不只是克里夫的自白，也是影片对自己的描述。</p>
+
+    <p>塔伦蒂诺 2026 年 10 月在 AFI 影展的<a href="https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-cliff-booth-revive-character-afi-fest-1236739509/" target="_blank" rel="noopener">映后座谈</a>上说，他喜欢这个角色，因为他有“平装书英雄”的一面——“我可以想象一整个系列的平装书，克里夫·布斯卷进这场冒险或那场冒险”。同一场合他还说：“我挺喜欢它其实没什么故事。我喜欢你就只是和他们待在一起。”平装书系列人物的厚度从来不靠一本写尽，而靠下一本还有他。要求一个系列人物在一部片里“深”，是拿长篇小说的标准去要求一本口袋书。</p>
+
+    <h3>汉堡演说</h3>
+    <p>影片最著名的一段独白属于卡伦。她是经纪人身兼前影评人，自称当年得保罗琳·凯尔提携入行。她给克里夫讲自己的信条：好莱坞电影不是艺术，甚至够不上凯鲁亚克，它们是汉堡；影评人把巨无霸和皇堡比来比去，只是在比较两种快餐。克里夫插话，说他不喜欢凯尔，因为她不喜欢《虎豹小霸王》。连《教父》呢？克里夫问。对，卡伦说，那不过是一部带着艺术气派的黑帮片。格莱伯曼<a href="https://variety.com/2026/film/reviews/the-further-mis-adventures-of-cliff-booth-review-1235653291/" target="_blank" rel="noopener">觉得奇怪</a>的是，影片从头到尾没有反驳这个观点，“几乎像是塔伦蒂诺同意它”。陈广隆读出了另一层：“借‘汉堡理论’调侃影评人，其实也是自嘲。”《帝国》杂志的丹·乔林干脆用它给影片定性：“它也许只是一个汉堡，但确实是个好吃的汉堡。”</p>
+
+    <figure class="figure">
+      <img src="assets/still-official-008f.jpg" width="1200" height="675" alt="克里夫与卡伦坐在撞车赛场边酒吧的木桌旁，两人手里各端一大杯啤酒，背后是喧闹的人群。" loading="lazy">
+      <figcaption><span class="cap">克里夫与卡伦在撞车赛场边的酒吧。</span>剧照：Netflix，版权归 Netflix，本刊仅作评论引用。</figcaption>
+    </figure>
+
+    <p>本刊同意自嘲的读法，但想补一句：这段独白由谁说出、说给谁听，本身就是论证。说的人是影评人出身的经纪人——从评价电影的人变成了经营电影的人；听的人是替身——从替明星挨打的人变成了替明星杀人的人。两个都在给电影工业干活、都不署名的工种，在片中的某次会面里讨论电影算不算艺术，结论是“不算”。这不是向影迷让步，而是替身逻辑的推论：如果电影只是汉堡，做汉堡的手艺就不必被当作艺术来敬仰，手艺人自己也就不必深。</p>
+
+    <h3>父与子：替身的观众</h3>
+    <p>替身也有自己的观众。克里夫和父亲格斯同住在玛丽安德尔湾的一套公寓里，格斯开当铺，嘴碎，两个人窝在沙发上看老战争片，聊上世纪五十年代的硬汉演员拉尔夫·米克。剪辑师巴克斯特告诉 Netflix 的<a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth" target="_blank" rel="noopener">幕后特稿</a>，这是他最喜欢的部分：“你就是有这么一小片生活，他们看着电视、吃着零食，彼此的存在——它给克里夫带来一种甜味，一个维度。”格斯有一句台词被 IndieWire 的埃利希<a href="https://www.indiewire.com/criticism/movies/further-misadventures-of-cliff-booth-movie-review-netflix-1235229234/" target="_blank" rel="noopener">拎出来</a>做了文章：“在好莱坞，要紧的只有两样：保质期，和货架上的位置。”明星操心的是这两样，替身不操心——替身没有货架。这是影片给克里夫的全部温柔所在：对一个没有名字的人来说，有人记得你爱看什么，就够了。</p>
+
+    <figure class="figure">
+      <img src="assets/still-official-008c.jpg" width="1200" height="499" alt="克里夫俯身在客厅的桌边，父亲格斯坐在沙发前的小桌旁用餐，两人中间是一台电视，墙上挂着画框。" loading="lazy">
+      <figcaption><span class="cap">克里夫与父亲格斯在家中。</span>剧照：Netflix，版权归 Netflix，本刊仅作评论引用。</figcaption>
+    </figure>
+
+    <h3>燃烧的酒吧：替身走进银幕</h3>
+    <p>结尾，克里夫独自在一家空酒吧里对付维尔杜斯科兄弟。他调酒，讲自己在二战时到菲律宾、同游击队并肩打仗的往事，让两个菲律宾人放松警惕，然后先下手。他中了枪，右手食指被打断，被人点了火，还是把两个都杀了。段落之间升起字幕卡——影片用黑底黄字标出地点与时间——时，他坐在燃烧的地板上，念的是《灵魂兄弟死硬派！》里那句他放映过无数遍、早已背熟的台词：“This don't mean shit to me!”——“这对我什么都不是。”开场那个在放映室里替观众放 B 级片的人，在结尾把自己放进了那部 B 级片。</p>
+
+    <p>片名由此也多出一层读法。英语里“death by misadventure”是验尸官的裁定用语，意为“意外致死”，指没有犯罪意图、也看不出明显过失的死亡。这是本刊的解读：对死在克里夫手里的人，这部片是一连串“意外致死”；对克里夫自己，它是一次走偏了的冒险。塔伦蒂诺 2026 年 10 月在 <a href="https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-cliff-booth-revive-character-afi-fest-1236739509/" target="_blank" rel="noopener">AFI 影展座谈</a>上用的正是这个词——“想出一个不一样的冒险，让他陷入一场 misadventure，我想看看会怎样”。这个词的法定含义与片中实际发生的事相距甚远：克里夫先下手、开了枪，每一条人命都算得上故意。反差正是题目的笑点所在——用验尸官的冷静口吻，去称呼一场蓄意的火并。</p>
+
+    <p>一份全是替别人承担的零工清单，最后留下的问题是：克里夫·布斯自己要什么？影片给了一个不含蓄的答案——卡伦。他们从酒吧到撞车赛场，泥浆溅了满身，吻过之后卡伦提议去她家，克里夫说不急。《滚石》的大卫·菲尔<a href="https://www.rollingstone.com/tv-movies/tv-movie-reviews/further-misadventures-of-cliff-booth-review-tarantino-pitt-1235653075/" target="_blank" rel="noopener">认为</a>这条线是全片最动人的地方：“自从马克斯·切里追求杰基·布朗以来，塔伦蒂诺还没有这样毫不掩饰、也这样有效地浪漫过。”替身替所有人承担了后果之后，第一次有人想替他承担一点，而他选择不急。<span class="cite-src">〔编辑部注〕马克斯·切里与杰基·布朗是塔伦蒂诺《杰基·布朗》（1997）里的一对恋人。</span>这部片深不深，也许就取决于你觉得“不急”算不算一种深度。</p>
+  </div>
+</section>
+
+<!-- ============ 伍 深度影评二 ============ -->
+<section class="sec" id="s5" aria-labelledby="h5">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">伍</div>
+    <h2 class="section-title" id="h5">挽歌，不是怀旧：克里夫·布斯与 1977 年 6 月的好莱坞</h2>
+    <p class="sec-sub">深度影评二 · 好莱坞情结</p>
+  </div>
+  <div class="prose">
+    <p>两个年份，两次告别。《好莱坞往事》停在 1969 年。琼·狄迪恩在《白色专辑》里写道，六十年代“在 1969 年 8 月 9 日戛然而止”，止于西埃洛大道凶案的消息传开的那一刻（<a href="https://doi.org/10.1353/flm.2023.a915283" target="_blank" rel="noopener">转引自彼得·丘莫，2023</a>）。续集把时间推到 1977 年 6 月。格莱伯曼点出了这个月份的分量：“它就发生在《星球大战》改变了电影宇宙的原力之后。”前作哀悼的是一个年代，本刊认为本片哀悼的是一种电影。</p>
+
+    <h3>两个终点</h3>
+    <p>前作的方式是修复。学者史蒂文·科汉把这类拍好莱坞自身的影片称为“后台电影”（backstudio picture），而塔伦蒂诺那一部特殊在于，它不仅让真人与虚构人物同场，还给真实事件编了另一种结局：莎朗·泰特活了下来（<a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003461647-38/upon-time%E2%80%A6-steven-cohan" target="_blank" rel="noopener">科汉，2025</a>）。丘莫则注意到，塔伦蒂诺 2021 年把前作改写成小说时，几乎删去了整个第三幕——那一幕正是救赎发生的地方。换言之，小说拿掉了修复。八年后的电影续集也不再有修复：一个前替身在一家折扣影院里给人放映 B 级片，靠替人清道挣外快。</p>
+
+    <h3>怀旧电影，还是别的什么</h3>
+    <p>到这里，一个现成的批判框架会跳出来说话。弗雷德里克·詹姆逊在《后现代主义，或晚期资本主义的文化逻辑》里论述过“怀旧电影”（nostalgia film）：这类影片并不真的再现历史内容，而是“通过风格的暗示去接近‘过去’，用影像的光泽传达‘过去性’”，结果是“美学风格的历史取代了‘真实’的历史”（1991 年英文版<a href="https://sites.duke.edu/criticaltheory/files/2020/01/Jameson-1984-Postmodernism-or-The-Cultural-Logic-of-Late-Capitalism-New-Left-Review-146-Jul-Aug-1984.pdf" target="_blank" rel="noopener">第 18–20 页</a>，链接为该文 1984 年的期刊版）。他举的例子之一是《唐人街》——而据 <a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth" target="_blank" rel="noopener">Netflix 幕后特稿</a>，本片的变形宽银幕正是要呼应芬奇钟爱的《克鲁特》与《唐人街》。按这个框架，《惊险再冒险》是教科书式的怀旧电影：四十余首年代歌曲、照原样复原的店面招牌、每到一个地方就打出“贝弗利山，好莱坞以西 4.3 英里”的字幕。格莱伯曼的观察是：它“把好莱坞当作宇宙的核心”。</p>
+
+    <p>但有几样东西对不上。劳夫雷说它“几乎不带怀旧”；选景经理迪林的说法是：<a href="https://variety.com/2026/film/news/cliff-booth-location-guide-tarantino-new-beverly-cinema-1236982174/" target="_blank" rel="noopener">“反主流文化正在结束，我们到了七十年代的尽头。更粗粝，不再是特艺彩色。”</a>前作的 1969 年阳光刺眼，本片的 1977 年是烟褐色和脏黄。更关键的是镜头对着谁。</p>
+
+    <figure class="pull blockquote">
+      <p class="text">“克里夫是一个工人阶级英雄——我认为他是英雄，别人可以叫他反英雄。他代表好莱坞的工人阶级那一面。他有过好日子也有过坏日子，但他仍然站在工人阶级这一边。整个行业里有一大群人活在那一面。克里夫代表他们。”</p>
+      <figcaption class="source">昆汀·塔伦蒂诺，<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">《帝国》杂志对谈</a>，2026 年 12 月号</figcaption>
+    </figure>
+    <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Cliff is a working-class hero — I think he's a hero, others could call him an anti-hero. He represents the working-class side of Hollywood. He's had his salad days and he's had bad days, but he's still on the working-class side. There's an entire industry of people who live on that side. Cliff represents them.</p></details>
+
+    <p>威尔莫尔的表述是：<a href="https://www.vulture.com/article/review-the-further-mis-adventures-of-cliff-booth.html" target="_blank" rel="noopener">在好莱坞，真正把事情办成的人围着明星转</a>，克里夫是这类人的极致，“一个本地的超级英雄，不需要秘密身份”。把镜头从明星移向围着明星转的人，这不是怀旧。怀旧思念的是聚光灯下的过去；这部片思念的是聚光灯外面的人。</p>
+
+    <h3>特技替身的悖论</h3>
+    <p>学者雅各布·H·史密斯 2004 年在《电影与视频杂志》上给这种处境起了名字。他<a href="https://jstor.org/stable/20688462" target="_blank" rel="noopener">引用</a>特技演员组织“无限特技”网站的话：成功制造出幻觉，观众就会相信动作是明星本人完成的——“他们越成功，就越无名。他们是电影真正的无脸英雄。”史密斯称之为“特技替身的悖论”：特技工作的成功建立在抹除特技演员之上；这种抹除如此彻底，连电影研究也基本忽略了它。他还指出，七十年代末有一批影片让替身走到了台前——《大瓦尔多·佩珀》（1975）、《胡珀》（1978）、《特技演员》（1980，三部片名均为暂译）——断骨残躯的替身英雄在那些片里充当了越战之后男性气质危机的转渡人物。</p>
+
+    <p>克里夫·布斯是这个循环迟到了近半个世纪的回声，而且倒了个个儿。他不再是主角的影子，他就是主角；可他做的事，仍然是那些无名的活。史密斯讨论的替身英雄靠受伤的身体换取被看见，克里夫的身体也已经坏了——跛着腿，关节作痛，年近五十——但他换来的不是被看见，而是继续不被看见：在放映室里，在吧台后，在别人名字的阴影里。</p>
+
+    <figure class="figure">
+      <img src="assets/still-official-008d.jpg" width="1200" height="675" alt="克里夫戴着墨镜坐在汽车驾驶座上，座椅几乎放平，侧脸对着镜头，车窗外是模糊的绿色街景。" loading="lazy">
+      <figcaption><span class="cap">克里夫驾着他的 1973 年款福特野马 Mach 1 穿行洛杉矶。</span>片中每到一处，字幕都标出此地距离好莱坞几英里。剧照：Netflix，版权归 Netflix，本刊仅作评论引用。</figcaption>
+    </figure>
+
+    <h3>挽歌的物质：正在消失的房子</h3>
+    <p>挽歌需要物件。《综艺》杂志 12 月 23 日的取景指南读起来像一张濒危建筑清单。片中新比佛利影院的观众厅，实景在加迪纳影院——为了符合年代，木工做了近 800 个仿木扶手，替换带杯架的扶手；门厅和外景借用刚刚关门、转手给克里斯滕·斯图尔特的高地剧院；放映室搭在棚里，设备由 93 岁的查尔斯·马萨布置，他的放映员工会卡是 3 号。克里夫调酒的提基酒吧（tiki bar，南洋海岛风格的鸡尾酒吧），实景是玛丽安德尔湾的仓库餐厅，业主同意在店里真挖一个泥摔跤池。结尾血战的露西埃尔阿多贝咖啡馆 1964 年开业、2019 年歇业，店主之女帕蒂·卡萨多在 2026 年 2 月去世前帮剧组回忆了店里的样子。</p>
+
+    <p>还有一个刺眼的事实：塔伦蒂诺本人在现实中买下并保全了新比佛利影院，影片却没有在那里拍——他说这是一块“痛处”，选景经理解释说那条街已经不再是 1977 年的样子。一部关于 35 毫米放映员的挽歌，由流媒体出资，在复原出来的影院里拍摄。巴伯点破了这层反讽。</p>
+
+    <h3>反方：这不是挽歌，是倒退</h3>
+    <p>必须把另一种声音放在同样显眼的位置。巴伯在 BBC 给出三星，他的判断是“一个过时的男性幻想，没有深度，也少有新意”，并且“对任何不是异性恋白人男性的角色都没表现出多少尊重”。《视与听》的惠特利写道，影片“只是偶尔”把种族主义、恐同与厌女的套路“抛得太随意”。具体的刺点不难找：片头那部戏中戏里，黑人角色的长篇台词是皮条客的生意经；两位菲律宾裔杀手被写成只会杀戮的野兽；最刺眼的是克里夫的二战经历——他靠讲述在菲律宾与游击队并肩作战的往事骗取两个菲律宾人的信任，然后把他们杀死。前作里他打赢了李小龙，已经让许多观众不满；这一集把这处伤口撕得更大。</p>
+
+    <p>芬奇的辩护是美学上的：<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">“我永远不想对人物怀有轻蔑。”</a>塔伦蒂诺的辩护是类型上的：平装书英雄的世界本来就是这个样子，干净了就不是平装书了。本刊认为两种辩护各对了一半。说它们对，是因为影片确实没有站在人物之上训诫他们——这是它与许多“问题意识先行”的片子不同的地方，也是它令人放松的原因。说它们只对了一半，是因为拒绝训诫不等于可以免于辨认：当片头的黑人角色开口就是皮条客经，当两位亚洲杀手连一句母语都没有，影片的“不深”就成了一道方便的门帘。挽歌与怀旧的一个区别，在于挽歌知道自己的对象已经死了，而且说得出它是怎么死的。这部片说得出好莱坞的哪一部分死了——替身、放映员、B 级片——却对另一部分人的死保持沉默。</p>
+
+    <p>格莱伯曼用一句话说中了这部片知道却不说破的东西：“你能感觉到某种‘接下来呢？’的无所事事悬在烟雾弥漫的空气里。唯一感觉不到它的人是克里夫，他活在永恒的现在。”一封写给已经死去之物的情书，是挽歌，还是否认？答案取决于读信的人，愿不愿意替寄信人说出他没有说的那句。</p>
+  </div>
+</section>
+
+<!-- ============ 陆 深度影评三 ============ -->
+<section class="sec" id="s6" aria-labelledby="h6">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">陆</div>
+    <h2 class="section-title" id="h6">谁的电影：塔伦蒂诺编剧、芬奇执导之后，作者还剩下什么</h2>
+    <p class="sec-sub">深度影评三 · 电影本体</p>
+  </div>
+  <div class="prose">
+    <p>1962 年，美国影评人安德鲁·萨里斯给“作者论”写下三条前提：导演的技术能力、可辨识的个性，以及从“导演的个性与素材之间的张力”中析出的内在意义。1963 年，保罗琳·凯尔在<a href="https://tvcrit.org/EO/Kael%20Circles%20and%20Squares%201210726.pdf" target="_blank" rel="noopener">《圈子与方块》</a>里逐条反驳，并把她的对手描述成一个人：“签一份长期合同，拿到什么剧本都拍，把风格的碎块塞进情节的缝隙里以表达自己。”六十多年后，《惊险再冒险》给这场旧争论添了一份新案卷：这一回，素材的作者和把它拍出来的人，都是作者。</p>
+
+    <h3>一份署名里的两个人</h3>
+    <p>事实先摆清楚。塔伦蒂诺写完剧本，决定不执导，理由前面说过：他要把“未知的领地”留给自己的第十部电影。皮特把剧本带到芬奇面前——两人合作过《七宗罪》《搏击俱乐部》和《本杰明·巴顿奇事》，用芬奇接受 <a href="https://www.the-independent.com/arts-entertainment/films/features/david-fincher-interview-cliff-booth-netflix-brad-pitt-b3096355.html" target="_blank" rel="noopener">《独立报》访谈</a>时的话说，“我们有一种默契。我们来自同一锅文化汤”。芬奇读到的初稿有 230 页，“基本上是两部电影”；他删掉了约 60 页，又说“光是删掉的那 60 页就告诉了我们很多那个时代的事”。塔伦蒂诺的说法则是：“我写的场景没有一个不在片里。”两句话并不矛盾：芬奇删的是篇幅，他自己叫“压缩”；塔伦蒂诺数的是场面。真正的裂缝在片名上。塔伦蒂诺 12 月 9 日在<a href="https://www.youtube.com/watch?v=nBENQF1CQtU" target="_blank" rel="noopener">一档播客</a>里说，影片原名《克里夫·布斯冒险记》，是芬奇“在最后一刻”决定加上“Further Mis-”的；而塔伦蒂诺自己的小说沿用了原名。导演改了编剧的题目，阐释者走到了作者前面一步。</p>
+
+    <h3>融合，还是一个人和他的影子</h3>
+    <p>影评人沿着这条裂缝站成了两排，口碑速览里已经列过。柯林看到“在一刀之间由热转冷”；格莱伯曼用希腊神话里的酒神与日神作比，得出“一部一丝不苟的闲晃电影”；塔勒里科说“两种声音的混搭，始终找不到和声”，还补了一刀：“看一个人跳舞，却听不见身后音乐的节奏。埃尔莫尔·伦纳德会觉得无聊。”布罗迪的读法最刻薄也最有意思：塔伦蒂诺不执导，等于发表了一份“对导演艺术的放弃宣言”，而芬奇“成了一个雇工”——凯尔讽刺画的当代版。</p>
+
+    <figure class="pull blockquote">
+      <p class="text">“我把自己看作一个阐释者。在任何一次电影体验里，我最想讨好的第一个人是编剧。然后是演员。然后是我自己……再然后才是制片厂。”</p>
+      <figcaption class="source">大卫·芬奇，<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">《帝国》杂志对谈</a>，2026 年 12 月号</figcaption>
+    </figure>
+    <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">I think of myself as an interpreter. The number one person I want to make happy in any cinematic experience is the writer. Then the actors. Then me… and then the studio.</p></details>
+
+    <p>本刊觉得两边都有道理，因为它们描述的是同一件事的两面。芬奇确实没有试图成为塔伦蒂诺。<a href="https://www.empireonline.com/movies/reviews/the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">Empire 的影评</a>指出，他给了皮特和台词充分的空间，“只是明智地让昆汀的人物自己去干自己的事”；《滚石》的菲尔把这读成“受雇之作”，Empire 的乔林把这读成“伺候素材”。同一个事实，一个叫失职，一个叫尽职。下判断之前，得先回答凯尔的问题：一个导演拿到别人的好剧本，把风格塞进缝隙——这算作者，还是算匠人？</p>
+
+    <h3>影像：做出来的颗粒</h3>
+    <p>这部片给这个问题准备了一个出人意料的答案，答案写在它的工艺里。本片用 RED 的 8K 数字摄影机拍摄，这在芬奇不是新闻——他不热衷于用胶片拍摄。但摄影指导梅瑟施米特对<a href="https://definitionmagazine.com/features/dop-erik-messerschmidt-on-shooting-the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">《定义》杂志</a>说，成片走了一道额外的工序：先转印到胶片上，再扫描回数字。目的是把胶片上“令人向往”的东西带回来：“颗粒、片门抖动和色彩响应，都是我们欣赏并且想保留的。”那篇报道的小标题说得更直接：数字采集，模拟灵魂。</p>
+
+    <p>这不是芬奇第一次做这件事。萨姆·迪克森 2016 年在澳大利亚电影学刊 Senses of Cinema 上<a href="https://www.sensesofcinema.com/2016/feature-articles/zodiac/" target="_blank" rel="noopener">分析过《十二宫》</a>（2007）：那部片用高清数字拍摄，再把数字影像印回 35 毫米胶片放映。迪克森读出的是一种焦虑——“对胶片索引性在数字电影中被抹除的焦虑”。索引性指影像作为被摄物的物理痕迹而存在的属性；数字影像没有这层痕迹，却竭力掩盖这一点。法国理论家巴赞（André Bazin）在《摄影影像的本体论》里把电影的力量归因于摄影的客观性：影像由被摄物自动生成，不经过人手，所以它是实在的印记（据 1967 年格雷英译本，第 9–16 页）。</p>
+
+    <p>芬奇的胶片回环是对这一信条的致敬，也是它的反面：颗粒还在，但它不再是“被摄物留下的痕迹”，而是一道被制造出来的年代感。詹姆逊说怀旧电影“用影像的光泽传达过去性”——这部片的颗粒，就是那种光泽最讲究的形态。</p>
+
+    <h3>声音与表演：同一句“做真”，两条路</h3>
+    <p>声音部门的做法是另一条路。声音设计任·克莱斯告诉 <a href="https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/" target="_blank" rel="noopener">IndieWire</a>，为了让车里的电台听起来像 1977 年的破收音机，他买下了 ACDelco 的收音机喇叭和一台调幅发射机：歌曲从无损音源进入发射机，以调幅波段播出，再由一台老式收录机接收，麦克风对着喇叭录下来。“想法是把一切都真录下来，而不是靠数字插件去假装那点嘶哑。”芬奇给剧组的原则是“让它真实”，克莱斯把它概括为奥尔特曼式的纪录片透视——像导演罗伯特·奥尔特曼那样让话筒跟着镜头走、允许对话重叠：镜头远，麦克风就远；镜头近，人就清楚。</p>
+
+    <p>同一部片，同一句“做真”，在表演上走向了相反的方向。芬奇 11 月 25 日在 The Big Picture 播客上说，本片的自动对白替换（ADR，后期重录台词以替换现场声）只占约 5%；主持人以为听出了补录的一场戏，他说<a href="https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/" target="_blank" rel="noopener">“那全是 AI，我们用 AI 清理了那些音轨”</a>。他接着解释工作方式：如果一条表演的眼睛最好、另一条耳朵最好，就把另一条的声音拿来先接上，“然后看我们能不能切走，或者不得不的话，用 AI 给那个东西重新对口型”。他的比喻是：“我们不是在大理石上凿，我们捏的是橡皮泥。”</p>
+
+    <p>《每日电讯报》的访谈里他说得更具体：AI 用来让发套像真发一样飘动、微调演员的视线；全员做了身体扫描，克里夫和查理在海滩上行走的那条追踪镜头，两位演员都没有到场，剧组先拍空景，再把他们的步态合成进去；斯科特·凯恩在职业回顾蒙太奇里被减龄到 24 岁。他划了一条线：“没有任何滑块能让我改变表演。行为是神圣的。”争议正落在这条线上——既然承认重排过口型，“行为”与“表演”的边界由谁来定？CineD 的妮诺·莱特纳指出，网上流传的“其余全是 AI”是误传，原话只涉及一场戏的音轨清理；威尔莫尔则坦言，看到卡伦在《寻找顾巴先生》首映礼上的那段照片蒙太奇时，“事后我想知道它是不是借助 AI 做的”。</p>
+
+    <figure class="figure">
+      <img src="assets/still-official-008b.jpg" width="1200" height="675" alt="两位男子在夕阳下的沙滩上边走边谈，一人穿深色夹克与牛仔裤，一人穿白西装，远处是海岸线与山丘。" loading="lazy">
+      <figcaption><span class="cap">克里夫与查理在海滩上。</span>芬奇对《每日电讯报》说，拍摄这条镜头时两位演员都没有到场，剧组先拍空景，再以身体扫描捕捉的步态把他们合成进去。剧照：Netflix，版权归 Netflix，本刊仅作评论引用。</figcaption>
+    </figure>
+
+    <p>布鲁诺·德康 2014 年在加拿大电影杂志《24 images》上<a href="https://id.erudit.org/iderudit/71886ac" target="_blank" rel="noopener">梳理过“芬奇方法”</a>：他的表演向来是在后期合成的——一句台词拼自许多条，一个全景镜头用看不见的分屏取每位演员最好的反应，连环境声都重新铺过，好“解释”人物的一次犹豫。德康的关键词是“可读性”：每个字、每个手势都要修到观众毫无疑虑。照这个看法，AI 没有改变芬奇的电影本体，只是把剪刀磨得更细了。真正变了的是“真实”的位置。照本刊的概括：克莱斯的收音机只认“录下来的”，芬奇的口型则认“看起来像的”。两种本体论在同一部片里并行不悖。这里的“深”是做法上的深，不是人物心里的深——克里夫那句“我不深”说的是后者。一部台词不肯深究的电影，可以在做法上较真到这个地步。</p>
+
+    <h3>放映员与流媒体</h3>
+    <p>本体之争的最后一环是这部片怎么被看见。影片的主角是放映员；芬奇本人读高中时就在一家二轮影院做非工会放映员，用他 <a href="https://www.indiewire.com/features/general/david-fincher-reveals-his-life-in-pictures-from-fighting-studios-to-multiple-takes-190930/" target="_blank" rel="noopener">2014 年在英国电影学院讲座上</a>的说法，他进影院工作是因为“想看电影，想一遍又一遍地真正看它们”——结果是《爵士春秋》看了两百遍。片中那间放映室搭在棚里，设备出自一位真正的老放映员之手。而影片的发行方式是：IMAX 独家两周，然后上 Netflix。Regal 和 Cinemark 两条大院线因为窗口期太短拒绝放映，只有 AMC 破例；Box Office Mojo 的数字是，感恩节档五天 410 万美元，从 252 家影院得来；EntTelligence 的估算更冷：感恩节档期里只有约 20 万人走进影院。巴伯说这是“由一家流媒体出资”的影片，反讽就在这里。张伟雄更进一步，把它叫作“Netflix 心态”：每一场都允许多一两个镜位、多一些剪接，去服务串流生态下不一样的时空感。</p>
+
+    <figure class="figure">
+      <img src="assets/still-official-008a.jpg" width="1200" height="675" alt="片场照：搭起的放映室里挤满工作人员，克里夫的扮演者坐在放映机旁，周围是胶片盘、灯架与摄影机。" loading="lazy">
+      <figcaption><span class="cap">放映室一场戏的拍摄现场。</span>这间放映室搭在摄影棚里，设备由 93 岁的老放映员查尔斯·马萨布置。剧照：Nikolai Loveikis／Netflix，据 Netflix 幕后特稿；版权归 Netflix，本刊仅作评论引用。</figcaption>
+    </figure>
+
+    <p>芬奇自己的两句话可以并排放着看。一句是对<a href="https://www.the-independent.com/arts-entertainment/films/features/david-fincher-interview-cliff-booth-netflix-brad-pitt-b3096355.html" target="_blank" rel="noopener">《独立报》</a>说的：“布拉德·皮特是来为我服务的，而我是来为一个文本服务的。我不是来服务季度财报的。”另一句出自同一篇访谈：答应 IMAX 发行时“只觉得在大银幕上看会挺酷”，没意识到这会“砍掉我六个星期的后期时间”。一个作者在为一部关于“替别人承担”的电影辩护，用的词是“服务”——作者论里最难听的那个词，在他嘴里是尊严。</p>
+
+    <h3>收束：谁在替谁挨打</h3>
+    <p>所以，这是谁的电影？本刊的回答是：形式上是芬奇的——每一个镜头都服帖，每一首歌都从该在的扬声器里响起；灵魂上是塔伦蒂诺的——每一句台词的节奏都认得出它的主人。而它的主题恰好是：一个人的身体替另一个人的名字承受风险。克里夫·布斯是塔伦蒂诺的角色、芬奇的影像、皮特的身体。三个作者像三个替身，彼此替对方承担了对方不愿亲手做的事：塔伦蒂诺不愿重走旧路，芬奇不愿被叫作枪手，皮特舍不得这个他拿过奥斯卡的角色就此打住。</p>
+
+    <p>凯尔在 1963 年嘲笑的那位导演——拿到什么剧本都拍，把风格塞进缝隙——在这部片里拿到了一部好剧本，并且把风格塞得几乎没有痕迹。那他还是讽刺画吗？如果一位导演的最高成就是让编剧听起来像编剧自己，作者论的三条前提里，哪一条还在？影片没有回答。它只是让克里夫在燃烧的地板上，念了一句别人的台词。</p>
+  </div>
+</section>
+
+<!-- ============ 柒 技术分析 ============ -->
+<section class="sec" id="s7" aria-labelledby="h7">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">柒</div>
+    <h2 class="section-title" id="h7">技术分析：芬奇如何把 1977 年“做真”</h2>
+    <p class="sec-sub">摄影 · 美术与取景 · 剪辑 · 配乐 · 声音</p>
+  </div>
+  <div class="prose">
+    <p>第三篇影评讨论的是工艺背后的两种“真实”。这一节把工艺本身拆开，逐项说明它们各自做了什么。主要依据是 Netflix 幕后特稿、行业媒体对摄影与声音部门的采访，以及两位作者在《帝国》杂志的对谈。</p>
+
+    <h3>摄影：数字采集，模拟灵魂</h3>
+    <p>本片用 RED 的 V-RAPTOR XL 拍摄，8K 传感器以 17:9 的画幅全幅取用；每个机位常开两台，有时三台。镜头选 Panavision 的 Ultra Panatar II 变形镜头，压缩比 1.3 倍，比常规的 2 倍变形镜头温和，最终得到 2.39:1 的宽银幕影像，并给后期的稳定与重新构图留出余量。变形宽银幕在芬奇的作品里是少见的选择，据梅瑟施米特说，两人为它在前期讨论了很久，而它一旦定下，就改变了构图、选镜和调度的全部方式。它带来的视觉参照是七十年代的两部黑色电影，《克鲁特》（1971）与《唐人街》（1974）。梅瑟施米特把这道工序的理由说成一句话：“胶片有一些审美特质是令人向往的，而且明确属于六七十年代。”</p>
+
+    <h3>美术与取景：四个地方拼成一家影院</h3>
+    <p>艺术指导唐纳德·格雷厄姆·伯特参照的不是电影，而是照片：乔尔·迈耶罗维茨与斯蒂芬·肖尔的街头摄影、埃德·鲁沙拍的圣莫尼卡大道、马特·斯威尼在七十年代末拍的好莱坞街景。他的话是：“我主要在看质感，看那时的城市长什么样。”片中的新比佛利影院由四处拼成——高地剧院的门厅与外景街面、加迪纳影院的观众厅，以及棚里搭的放映室；克里夫的公寓内景搭在好莱坞的 RSH 摄影棚，布景师帕斯卡连衣柜抽屉里都放好了克里夫的 T 恤和短裤，尽管观众永远看不到。网球俱乐部一场戏借用拉加拿大弗林特里奇乡村俱乐部，反打镜头里的海景由视效补成马里布。第二篇影评已列出几处取景的身世，这里只补一句总纲：这座 1977 年的洛杉矶，一半是还活着的房子，一半是照着照片重做的。</p>
+
+    <h3>剪辑：三人镜头，别太用力</h3>
+    <p>柯克·巴克斯特与芬奇合作了二十年，开拍前两人一起看了不少七十年代的片子，其中就有《马拉松人》（1976）。据 <a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth" target="_blank" rel="noopener">Netflix 幕后特稿</a>，巴克斯特从中带走的原则是“找机会把故事讲得简单些：坐在三人镜头里，别把分镜切得太碎”。他还说出了本片与芬奇其他影片的差别：芬奇的电影通常像一组积木，每一块都把观众往故事的方向推而不让人察觉；这部片不一样——“有些场景除了让你享受一段时间里的一个地方，并不通向任何方向。这是很独特的东西。”成片 143 分钟；而芬奇交出的初剪组装版只有 2 小时 18 分钟——塔伦蒂诺本以为会有四个半小时，据芬奇在 <a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">《帝国》杂志的对谈</a>里回忆，他听完惊问“你干了什么”。片中频繁出现的地点字幕，是剪辑之外另一个结构手段：每个段落都被钉在好莱坞以西几英里的坐标系上。</p>
+
+    <h3>配乐：先有歌，后有喇叭</h3>
+    <p>原计划没有原创配乐，只用年代歌曲。2026 年春天，芬奇给特伦特·雷泽诺打电话，说“这里也许有洛杉矶黑色电影的位置，我想象一把哈蒙弱音器小号，有点侦探味的东西”（哈蒙弱音器是小号上的一种铜制塞入式弱音器，爵士乐与侦探片配乐的标志音色）。两人先做了几段稀疏的小样——小号与颤音琴的模拟编曲——放进片子里，发现皮特的人物变了：“没那么爱开玩笑了，不那么依赖魅力了，他显得更有瑕疵、更饱经风霜。”职业乐手的精录版反而失去了小样的空洞感，雷泽诺形容那是一种“雨夜街道”的质地；反复重录之后，他们找回的是同一句话：“基本要求是，它得让人觉得‘事情没有像我希望的那样发展’。或者，‘我在努力撑住，但裂缝正在露出来。’它应该像一个夜里独自回家的人。”</p>
+
+    <p>片中歌曲四十余首。电光交响乐团的《Tightrope》出现两次——结尾大战与片尾之前；片尾字幕响起的是博兹·斯卡格斯的《Lowdown》。</p>
+
+    <h3>声音：一台调幅发射机</h3>
+    <p>声音设计任·克莱斯为电台音色建了一条真实的链路：无损音源进入一台调幅发射机，以调幅波段播出，老式收录机调到那个频率，再由麦克风对着喇叭录下来。灵感来自芬奇对父亲车里那台 ACDelco 收音机的记忆——“某种特定的坏音质”。开场的《灵魂兄弟死硬派！》以单声道起，只有中间声道出声，带爆点杂音；当观众意识到自己是在一家影院里和片中观众一起看电影，混响与环绕声才把空间填满。克莱斯把这种方法概括为纪录片式的透视：远景里话筒不可能贴近，所以皮特的声音更远；切近，声音就更清楚。</p>
+
+    <p>结尾大战那首《Tightrope》，芬奇的要求是让它“扩散”（metastasize，这个词的本义是病灶的转移）——歌曲再次经过电台链路，被剪得结巴、崩解、失真；底下垫着雷泽诺与罗斯按同一速度写的一段配乐，有合唱声，有从天花板那边传来的、像噼啪爆裂一样的怪声。克莱斯称之为“秘密配方”。</p>
+    <p class="cite-src">以上工艺细节出自 <a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth" target="_blank" rel="noopener">Netflix 幕后特稿</a>（内夫·皮尔斯，12 月 4 日）、<a href="https://definitionmagazine.com/features/dop-erik-messerschmidt-on-shooting-the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">《定义》杂志对梅瑟施米特的采访</a>（12 月 10 日）、<a href="https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/" target="_blank" rel="noopener">IndieWire 对克莱斯的采访</a>（12 月 9 日）与<a href="https://variety.com/2026/film/news/cliff-booth-location-guide-tarantino-new-beverly-cinema-1236982174/" target="_blank" rel="noopener">《综艺》的取景指南</a>（12 月 23 日）。</p>
+  </div>
+</section>
+
+<!-- ============ 捌 观影指南 ============ -->
+<section class="sec" id="s8" aria-labelledby="h8">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">捌</div>
+    <h2 class="section-title" id="h8">观影指南</h2>
+    <p class="sec-sub">怎么看、看之前准备什么、留意什么</p>
+  </div>
+  <div class="prose">
+    <div class="tbl-wrap">
+    <table class="specs">
+      <thead><tr><th scope="col">项目</th><th scope="col">建议</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">在哪里看</th><td>IMAX 两周独家放映已于 12 月初结束。此后唯一合法渠道是 Netflix（2026 年 12 月 23 日上线）。中国大陆未引进院线，也无正版流媒体。</td></tr>
+        <tr><th scope="row">屏幕</th><td>越大越好。2.39:1 的变形宽银幕影像在手机上会损失构图；用支持 HDR 的电视能更接近片中的低照度影调。</td></tr>
+        <tr><th scope="row">声音</th><td>这部片的声音按影院混录，结尾一场戏靠的是从片中扬声器里“坏”出来的歌。有条件接音响或戴耳机；深夜调小音量会损失大半。</td></tr>
+        <tr><th scope="row">节奏</th><td>不要等情节。《帝国》杂志的影评说故事大纲到第九十分钟才真正启动；此前的时间用于和人物混熟。</td></tr>
+        <tr><th scope="row">观前准备</th><td>看过《好莱坞往事》会多一层乐趣（片中有对前作的回呼，包括一场李小龙之战的旧话重提），但不是必需；本片自己会交代前情。塔伦蒂诺 2021 年的小说与 2026 年 12 月的新书是可选的延伸。</td></tr>
+        <tr><th scope="row">两处提醒</th><td>一场灭门戏的残忍程度被多家影评专门点名；影片对女性、少数族裔与同性恋角色的态度沿袭七十年代的平装书尺度，辩护与批评各执一端，详见影评二。</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>适合谁：愿意花两个多小时和一群体面又不太体面的人待在一起的观众；喜欢看演员演戏甚于看情节推进的观众；对“谁拍的不重要、拍成了什么样才重要”这句话有意见的观众——本片会让你重新想一遍这句话。</p>
+    <p>不适合谁：想看一个紧凑犯罪故事的观众；期待《好莱坞往事》式结尾救赎的观众；对塔伦蒂诺式的暴力与言语冒犯容忍度低的观众，建议先看口碑速览里的负面意见再决定。</p>
+  </div>
+</section>
+
+<!-- ============ 玖 号外 ============ -->
+<div class="extra-band" id="s9">
+<section class="sec" aria-labelledby="h9">
+  <span class="pill">号外</span>
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">玖</div>
+    <h2 class="section-title" id="h9">平装书英雄：克里夫·布斯如何在电影之外继续冒险</h2>
+    <p class="sec-sub">正刊之外的独立长文：一个电影人物的两种媒介</p>
+  </div>
+  <div class="prose">
+    <p>塔伦蒂诺 2026 年 10 月在 AFI 影展上的那句话，前面引过一半：“我可以想象一整个系列的平装书，克里夫·布斯卷进这场冒险或那场冒险。”另一半是日期：他的小说《克里夫·布斯冒险记》12 月 8 日由哈珀柯林斯出版，256 页，比电影上线 Netflix 早十五天。一个电影人物，在同一个月里活在两种媒介上；而且小说的书名，正是电影被改掉之前的原名。这篇文章要谈的是这两件事之间的通道：平装书。</p>
+
+    <h3>四个平装书英雄</h3>
+    <p>塔伦蒂诺说的“平装书英雄”有具体所指。《视与听》的惠特利替读者点了名：唐·彭德尔顿笔下的马克·博兰——1969 年开始连载的“刽子手”系列，越战狙击手回国后独自向黑帮开战；唐纳德·E·韦斯特莱克以理查德·斯塔克之名写的帕克——一个只求把活干完的职业罪犯；还有埃尔莫尔·伦纳德。芬奇在<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">《帝国》的对谈</a>里补了第四个：约翰·D·麦克唐纳的特拉维斯·麦吉，21 本小说里的佛罗里达“打捞顾问”。“我想过改编特拉维斯·麦吉，”芬奇说，“但这部片可以是我的特拉维斯·麦吉改编。”塔伦蒂诺接过话头：这正印证了他那个平装书的想法。</p>
+
+    <p>这些人物的共同点，是他们的厚度来自系列而不是单本。马克·博兰不让读者追问他的内心，帕克也一样；每一本书只是把他放进一个新的麻烦，看他怎么用同一套本事对付过去。把这个结构搬上银幕，得到的就是《惊险再冒险》的形状：九十分钟的零工、酒保、调情，然后一个麻烦，然后一场解决。格莱伯曼把它叫作“QT 电视”（QT 是昆汀·塔伦蒂诺的昵称）：“第一部在结构基因里就像一部被抬高的电视剧的塔伦蒂诺电影。”《视与听》想到的是《洛克福德档案》那样的每周一案的侦探剧。两位影评人的语气都带着惋惜，但按平装书的读法，这正是类型该有的样子。</p>
+
+    <h3>一个没有第十部的导演</h3>
+    <p>更大的问题是塔伦蒂诺本人。他多年来的公开计划是只执导十部电影，然后把导演筒放下；这部片的剧本一度就是那第十部。放弃它的理由，前文已经引过：不想重走旧路。但在 AFI 影展上他还说了另一句：<a href="https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-cliff-booth-revive-character-afi-fest-1236739509/" target="_blank" rel="noopener">“随着年纪渐长，做一个文人更是我的事——剧本、书、戏剧，除了诗什么都行。”</a>这句话解释了为什么他把《惊险再冒险》交出去，却把《克里夫·布斯冒险记》留了下来。出版商的<a href="https://www.businesswire.com/news/home/20260915996701/en/Quentin-Tarantino-to-Release-Second-Novel-THE-ADVENTURES-OF-CLIFF-BOOTH-This-December" target="_blank" rel="noopener">公告</a>说，这本书是“对电影《克里夫·布斯的惊险再冒险》的新一次小说化”，与电影同设于 1977 年的好莱坞；而塔伦蒂诺本人的说法更微妙：小说与电影之间有差异，所以片名上那点小改动“正好合适”。</p>
+
+    <p>他并不是第一次这么做。2021 年他把《好莱坞往事》写成了小说，几乎删去电影的第三幕；研究者丘莫认为，电影给出的是“电影本身可以救赎现实悲剧”的宏大愿景，小说则把人物放进前景，写他们如何与好莱坞体制相处。塔伦蒂诺当时解释过自己对这一类型的感情：七十年代的电影小说化作品是“我长大过程中读的第一批成人读物”，他“至今对这个类型怀有深厚的感情”。瓦伦西亚大学的卡尔梅·特龙奇在<a href="https://reunido.uniovi.es/index.php/jaclr/article/view/22950" target="_blank" rel="noopener">论文</a>里引的就是这段话。</p>
+
+    <h3>电影小说化：一个被看不起的类型</h3>
+    <p>电影小说化在文学里没有地位，在电影业里只是衍生品，但塔伦蒂诺两次选择它，而且不觉得屈就——<a href="https://www.youtube.com/watch?v=nBENQF1CQtU" target="_blank" rel="noopener">“我很自豪自己干的是电影小说化这一行。那是我作为小说作者的本行。”</a>从作者论的角度看，这是一次耐人寻味的交换：他放弃了对一部电影的导演权，却用小说的形式保住了同一个故事的叙述权。电影是芬奇的“进一步的冒险”，小说是塔伦蒂诺的“冒险记”；读者手上的两个文本，像两本并排放着的平装书。</p>
+
+    <p>本刊没有读到这部小说，不对两者的差异作判断。能确定的只有书目：哈珀（HarperCollins 旗下）出版，2026 年 12 月 8 日，256 页，英国版由 Weidenfeld &amp; Nicolson 同步推出。</p>
+
+    <h3>替别人拍片的人</h3>
+    <p>回到芬奇。他接受这个项目时说的<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">第一个词</a>是“被打动了”；《独立报》问他为什么，他绕到了另一个方向：“我感兴趣的从来不只是按我的方式来。如果你雇我讲故事，那我当然想听编剧的。”这句话与他在播客里对 AI 的坦白、与他在同一篇访谈里“工业化诗歌”的说法，拼出一个与塔伦蒂诺相反的作者形象：一个不把自我投射在素材上、而把自我放在服务里的作者。塔伦蒂诺说芬奇处理素材“像西德尼·吕美特”——那位以排练和对演员的忠诚著称的纽约导演。</p>
+
+    <p>平装书英雄从不问自己的书是不是艺术，他只问下一本什么时候出。塔伦蒂诺已经暗示他可能不再坚持“十部”之约；芬奇在播客里说，“说真的，我能想象这是我的最后一部电影——不是因为我讨厌它，也不是因为人们不懂它……而是，我 64 岁了”。两位作者都在路口。一个决定把故事交给别人拍，一个承认替别人拍可能是自己的收尾。克里夫·布斯大概会说：这不关我的事。然后去调下一杯酒。</p>
+  </div>
+</section>
+</div>
+
+<!-- ============ 来源索引 ============ -->
+<section class="sec" id="s10" aria-labelledby="h10">
+  <div class="sec-head">
+    <div class="sec-no" aria-hidden="true">尾</div>
+    <h2 class="section-title" id="h10">来源索引</h2>
+    <p class="sec-sub">影评引述 · 数据 · 参考文章与访谈 · 名词解释 · 理论文献 · 图片</p>
+  </div>
+  <div class="prose">
+    <h3 class="src-h">影评引述</h3>
+    <ul class="src-list">
+      <li>David Rooney，“The Further Mis-Adventures of Cliff Booth Review”，《好莱坞报道者》（The Hollywood Reporter），2026-11-19。<a href="https://www.hollywoodreporter.com/movies/movie-reviews/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-1236759005/" target="_blank" rel="noopener">链接</a></li>
+      <li>Robbie Collin，《每日电讯报》（The Telegraph），2026-11-19。<a href="https://www.telegraph.co.uk/films/0/the-further-mis-adventures-of-cliff-booth-review-brad-pitt/" target="_blank" rel="noopener">链接</a></li>
+      <li>Owen Gleiberman，《综艺》（Variety），2026-11-19。<a href="https://variety.com/2026/film/reviews/the-further-mis-adventures-of-cliff-booth-review-1235653291/" target="_blank" rel="noopener">链接</a></li>
+      <li>Alison Willmore，Vulture，2026-11-25。<a href="https://www.vulture.com/article/review-the-further-mis-adventures-of-cliff-booth.html" target="_blank" rel="noopener">链接</a></li>
+      <li>Dan Jolin，Empire，2026-11-19。<a href="https://www.empireonline.com/movies/reviews/the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">链接</a></li>
+      <li>Catherine Wheatley，《视与听》（Sight and Sound），2026-12-07。<a href="https://www.bfi.org.uk/sight-and-sound/reviews/further-mis-adventures-cliff-booth-david-fincher-quentin-tarantinos-double-act-makes-heady-1970s-hangout-movie" target="_blank" rel="noopener">链接</a></li>
+      <li>Clarisse Loughrey，《独立报》（The Independent），2026-11-24。<a href="https://www.the-independent.com/arts-entertainment/films/reviews/cliff-booth-review-netflix-date-brad-pitt-b3088053.html" target="_blank" rel="noopener">链接</a></li>
+      <li>Richard Brody，《纽约客》（The New Yorker），2026-11-22。<a href="https://www.newyorker.com/culture/the-front-row/the-further-mis-adventures-of-cliff-booth-is-tarantino-minus-tarantino" target="_blank" rel="noopener">链接</a></li>
+      <li>Amy Nicholson，《洛杉矶时报》（Los Angeles Times），2026-11-24。<a href="https://www.latimes.com/entertainment-arts/movies/story/2026-11-24/further-mis-adventures-cliff-booth-review-brad-pitt-elizabeth-debicki-david-fincher-quentin-tarantino" target="_blank" rel="noopener">链接</a></li>
+      <li>David Fear，《滚石》（Rolling Stone），2026-11-23。<a href="https://www.rollingstone.com/tv-movies/tv-movie-reviews/further-misadventures-of-cliff-booth-review-tarantino-pitt-1235653075/" target="_blank" rel="noopener">链接</a></li>
+      <li>Brian Tallerico，RogerEbert.com，2026-11-19。<a href="https://www.rogerebert.com/reviews/the-further-mis-adventures-of-cliff-booth-quentin-tarantino-david-fincher-brad-pitt-movie-review-2026" target="_blank" rel="noopener">链接</a></li>
+      <li>Nicholas Barber，BBC Culture，2026-11-19。<a href="https://www.bbc.com/culture/article/20261119-the-further-mis-adventures-of-cliff-booth-review" target="_blank" rel="noopener">链接</a></li>
+      <li>Jake Coyle，美联社（AP），2026-11-19。<a href="https://apnews.com/article/further-misadventures-of-cliff-booth-movie-review-9d3efdf82c5742162de9bda64fb06361" target="_blank" rel="noopener">链接</a></li>
+      <li>David Ehrlich，IndieWire，2026-11-19。<a href="https://www.indiewire.com/criticism/movies/further-misadventures-of-cliff-booth-movie-review-netflix-1235229234/" target="_blank" rel="noopener">链接</a></li>
+      <li>陈广隆、何阿岚、张伟雄，《〈后来，有个奇里夫〉焦点短评》，香港电影评论学会，2026-12-11。<a href="http://www.filmcritics.org.hk/node/3720" target="_blank" rel="noopener">链接</a></li>
+      <li>何兆彬，am730，2026-12-11。<a href="https://www.am730.com.hk/columns/2014195" target="_blank" rel="noopener">链接</a></li>
+      <li>Jordan Ruimy，World of Reel，2026-12-25。<a href="https://www.worldofreel.com/blog/2026/12/25/cliff-booth-what-did-readers-think-of-fincher-and-tarantinos-film" target="_blank" rel="noopener">链接</a></li>
+    </ul>
+
+    <h3 class="src-h">数据</h3>
+    <ul class="src-list">
+      <li>烂番茄新鲜度与爆米花指数，Rotten Tomatoes，截至 2026-12-26。<a href="https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth" target="_blank" rel="noopener">链接</a></li>
+      <li>Metascore 与用户分，Metacritic，截至 2026-12-26。<a href="https://www.metacritic.com/movie/the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">链接</a></li>
+      <li>IMDb、Letterboxd 评分，经聚合页 Slecta 转引，截至 2026-12-26。<a href="https://slecta.com/movies/1457866-the-further-mis-adventures-of-cliff-booth" target="_blank" rel="noopener">链接</a></li>
+      <li>豆瓣评分，经豆瓣片单“2026 豆瓣电影热映更新”转引，截至 2026-12-26；豆瓣条目页无法直接访问。<a href="https://www.douban.com/doulist/163260465/" target="_blank" rel="noopener">链接</a></li>
+      <li>北美票房逐日数据，Box Office Mojo，截至 2026-12-20。<a href="https://www.boxofficemojo.com/title/tt36408401/" target="_blank" rel="noopener">链接</a></li>
+      <li>全球票房（含国际），The Numbers，截至 2026-12-21。<a href="https://www.thenumbers.com/movie/Further-Mis-Adventures-of-Cliff-Booth-The-(2026)" target="_blank" rel="noopener">链接</a></li>
+      <li>观影人次估算（EntTelligence），Deadline，2026-12-01。<a href="https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/" target="_blank" rel="noopener">链接</a></li>
+      <li>流媒体排名（据 FlixPatrol），Collider 与 Men's Journal，2026-12-27。<a href="https://collider.com/quentin-tarantino-further-mis-adventures-of-cliff-booth-netflix-streaming-success-december-2026/" target="_blank" rel="noopener">链接</a> · <a href="https://www.mensjournal.com/entertainment/brad-pitt-new-movie-no-1-netflix-world-cliff-booth" target="_blank" rel="noopener">链接</a></li>
+      <li>美国国家评论协会年度十佳，IndieWire，2026-12-02；美国电影学会年度十佳，Variety，2026-12-03；评论家选择奖提名，2026-12-04。<a href="https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/" target="_blank" rel="noopener">链接</a> · <a href="https://variety.com/2026/film/news/afi-top-10-i-play-rocky-cliff-booth-furious-cupertino-1236964727/" target="_blank" rel="noopener">链接</a> · <a href="https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/" target="_blank" rel="noopener">链接</a></li>
+    </ul>
+
+    <h3 class="src-h">参考文章与访谈</h3>
+    <ul class="src-list">
+      <li>Nev Pierce，影片工艺特稿（美术、服装、配乐、声音），Netflix Tudum，2026-12-04。<a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth" target="_blank" rel="noopener">链接</a></li>
+      <li>Erik Messerschmidt 谈摄影，Definition Magazine，2026-12-10。<a href="https://definitionmagazine.com/features/dop-erik-messerschmidt-on-shooting-the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">链接</a></li>
+      <li>Ren Klyce 谈声音，IndieWire，2026-12-09。<a href="https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/" target="_blank" rel="noopener">链接</a></li>
+      <li>Pat Saperstein，取景指南，Variety，2026-12-23。<a href="https://variety.com/2026/film/news/cliff-booth-location-guide-tarantino-new-beverly-cinema-1236982174/" target="_blank" rel="noopener">链接</a></li>
+      <li>Nev Pierce，塔伦蒂诺与芬奇对谈，Empire（2026 年 12 月号），2026-11-03。<a href="https://www.empireonline.com/movies/features/quentin-tarantino-david-fincher-further-mis-adventures-of-cliff-booth-interview-exclusive/" target="_blank" rel="noopener">链接</a></li>
+      <li>Kirsten Chuba，塔伦蒂诺 AFI 影展座谈报道，The Hollywood Reporter，2026-10-24。<a href="https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-cliff-booth-revive-character-afi-fest-1236739509/" target="_blank" rel="noopener">链接</a></li>
+      <li>Glenn Garner，塔伦蒂诺谈为何由芬奇执导，Deadline，2025-08-16。<a href="https://deadline.com/2025/08/quentin-tarantino-why-david-fincher-directing-cliff-booth-1236490129/" target="_blank" rel="noopener">链接</a></li>
+      <li>Adam White，芬奇访谈，The Independent，2026-12-06。<a href="https://www.the-independent.com/arts-entertainment/films/features/david-fincher-interview-cliff-booth-netflix-brad-pitt-b3096355.html" target="_blank" rel="noopener">链接</a></li>
+      <li>Mark Salisbury，芬奇 BAFTA A Life in Pictures 讲座报道（自述高中时做放映员），IndieWire，2014-09-20。<a href="https://www.indiewire.com/features/general/david-fincher-reveals-his-life-in-pictures-from-fighting-studios-to-multiple-takes-190930/" target="_blank" rel="noopener">链接</a></li>
+      <li>Sean Fennessey 主持，芬奇做客 The Big Picture 播客，The Ringer，2026-11-25。<a href="https://www.theringer.com/podcasts/the-big-picture/2026/11/25/the-further-mis-adventures-of-cliff-booth-is-a-fascinating-fincher-and-tarantino-cocktail-with-david-fincher" target="_blank" rel="noopener">链接</a></li>
+      <li>Nino Leitner，芬奇解释 AI 用法（含对《每日电讯报》访谈的引述），CineD，2026-11-29。<a href="https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/" target="_blank" rel="noopener">链接</a></li>
+      <li>Andrew Pulver，芬奇为 AI 用法辩护，《卫报》，2026-12-01。<a href="https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth" target="_blank" rel="noopener">链接</a></li>
+      <li>Jarrod Jones，芬奇谈“可能是最后一部电影”，AV Club，2026-11-27。<a href="https://www.avclub.com/david-fincher-career-comments-cliff-booth-ai-use" target="_blank" rel="noopener">链接</a></li>
+      <li>小说出版公告，Business Wire，2026-09-15；出版社书目页。<a href="https://www.businesswire.com/news/home/20260915996701/en/Quentin-Tarantino-to-Release-Second-Novel-THE-ADVENTURES-OF-CLIFF-BOOTH-This-December" target="_blank" rel="noopener">链接</a> · <a href="https://www.harpercollins.com/products/the-adventures-of-cliff-booth-quentin-tarantino" target="_blank" rel="noopener">链接</a></li>
+      <li>Conrad 主持，塔伦蒂诺谈新小说，The Flynn Effect 播客，2026-12-09（引文据机器转写稿，仅取短语）。<a href="https://www.youtube.com/watch?v=nBENQF1CQtU" target="_blank" rel="noopener">链接</a></li>
+    </ul>
+
+    <h3 class="src-h">名词解释（闲晃电影）</h3>
+    <ul class="src-list">
+      <li>Larissa MacFarquhar，“The Movie Lover”，The New Yorker，2003-10-13（纸刊 10 月 20 日一期；“hangout movies”可查的最早用例）。<a href="https://www.newyorker.com/magazine/2003/10/20/the-movie-lover" target="_blank" rel="noopener">链接</a></li>
+      <li>Shae Sennett，“Quentin Tarantino Wanted Jackie Brown To Be Birds Of A Feather With Rio Bravo”，Slashfilm，2023-01-26（记为 2007 年戛纳问答；本页所引长句另见下列两篇论文所录）。<a href="https://www.slashfilm.com/1180092/quentin-tarantino-wanted-jackie-brown-to-be-birds-of-a-feather-with-rio-bravo/" target="_blank" rel="noopener">链接</a></li>
+      <li>“BAFTA A Life in Pictures: Quentin Tarantino”，讲座记录，2019-11-14。<a href="https://www.bafta.org/media-centre/press-releases/bafta-a-life-in-pictures-quentin-tarantino/" target="_blank" rel="noopener">链接</a></li>
+      <li>昆汀·塔伦蒂诺自选 1992 至 2009 年最爱影片（视频，含对《年少轻狂》的评语），YouTube。<a href="https://www.youtube.com/watch?v=Zv0WlHbBhdc" target="_blank" rel="noopener">链接</a></li>
+      <li>“Quentin Tarantino pays tribute to ‘Dazed and Confused’ at the Texas Film Hall of Fame Awards”，Entertainment Weekly，2013-03-08。<a href="https://ew.com/article/2013/03/08/quentin-tarantino-dazed-and-confused-texas-film-hall-of-fame/" target="_blank" rel="noopener">链接</a></li>
+      <li>Chris O'Falt，“Why ‘Eephus’ Is the Perfect Hangout Film”，IndieWire，2025-03-07（含卡森·伦德的界定）。<a href="https://www.indiewire.com/features/interviews/hangout-film-eephus-carson-lund-1235101877/" target="_blank" rel="noopener">链接</a></li>
+      <li>Josh Martin，“Encountering the Worlds of Slow Cinema: Spectatorship, Duration, and Nostalgia”，荣誉论文，UNC Chapel Hill，2020 年。<a href="https://cdr.lib.unc.edu/downloads/pc289q57s" target="_blank" rel="noopener">链接</a></li>
+      <li>Mehmet Sarı，“Hangout Films as Atmospheric Assemblage: Vibing with Dazed and Confused”，<i lang="en">Akdeniz İletişim</i> 第 51 期，2026 年 3 月，第 63–81 页。<a href="https://doi.org/10.31123/akil.1789962" target="_blank" rel="noopener">链接</a></li>
+      <li>Zackary Silberman，“An Ode to Hangout Movies: Irreverent and Important”，Hollywood Insider，2021-05-02（“是美学而非类型”之说，经前项论文转引）。<a href="https://www.hollywoodinsider.com/ode-to-hangout-movies/" target="_blank" rel="noopener">链接</a></li>
+      <li>Chris Walters，“Slacker: Freedom's Just Another Word for Nothing to Do”，Criterion Collection，2004-09-13。<a href="https://www.criterion.com/current/posts/1059-slacker-freedom-s-just-another-word-for-nothing-to-do" target="_blank" rel="noopener">链接</a></li>
+      <li>Don Kaye，Moviefone 影评，2026-11-19（词条所引“陪着闲晃 143 分钟”）。<a href="https://www.moviefone.com/news/movie-review-the-further-mis-adventures-of-cliff-booth/" target="_blank" rel="noopener">链接</a></li>
+    </ul>
+
+    <h3 class="src-h">理论文献</h3>
+    <ul class="src-list">
+      <li>Andrew Sarris，“Notes on the Auteur Theory in 1962”，<i lang="en">Film Culture</i> 第 27 期（1962／63 年冬），第 1–8 页。</li>
+      <li>Pauline Kael，“Circles and Squares”，<i lang="en">Film Quarterly</i> 第 16 卷第 3 期（1963 年春），第 12–26 页；本刊所引在第 17 页。<a href="https://tvcrit.org/EO/Kael%20Circles%20and%20Squares%201210726.pdf" target="_blank" rel="noopener">链接</a></li>
+      <li>Fredric Jameson，<i lang="en">Postmodernism, or, The Cultural Logic of Late Capitalism</i>，Duke University Press，1991 年，第 18–20 页。</li>
+      <li>Jacob H. Smith，“Seeing Double: Stunt Performance and Masculinity”，<i lang="en">Journal of Film and Video</i>，2004 年。<a href="https://jstor.org/stable/20688462" target="_blank" rel="noopener">链接</a></li>
+      <li>Sam Dickson，“Zodiac and the Ends of Cinema”，<i lang="en">Senses of Cinema</i>，2016 年 3 月。<a href="https://www.sensesofcinema.com/2016/feature-articles/zodiac/" target="_blank" rel="noopener">链接</a></li>
+      <li>Bruno Dequen，“Performance et montage : la méthode Fincher”，<i lang="en">24 images</i> 第 167 期（2014 年 6–7 月），第 21 页。<a href="https://id.erudit.org/iderudit/71886ac" target="_blank" rel="noopener">链接</a></li>
+      <li>Peter N. Chumo II，“Looking Back at 1969: Quentin Tarantino's Two Versions of Once Upon a Time…in Hollywood”，<i lang="en">Film &amp; History</i>，2023 年。<a href="https://doi.org/10.1353/flm.2023.a915283" target="_blank" rel="noopener">链接</a></li>
+      <li>Steven Cohan，“Once Upon a Time…”，载 <i lang="en">Movies about Hollywood as Film History</i>，Routledge，2025 年，第 38 章。<a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003461647-38/upon-time%E2%80%A6-steven-cohan" target="_blank" rel="noopener">链接</a></li>
+      <li>Carme Tronch Valls，“An Analysis of Quentin Tarantino's Once Upon a Time in... Hollywood”，<i lang="en">Journal of Artistic Creation and Literary Research</i>，2023 年。<a href="https://reunido.uniovi.es/index.php/jaclr/article/view/22950" target="_blank" rel="noopener">链接</a></li>
+      <li>André Bazin，“The Ontology of the Photographic Image”，载 <i lang="en">What Is Cinema?</i> 第 1 卷，University of California Press，1967 年，第 9–16 页（Hugh Gray 英译本）。</li>
+      <li>未取得或未通读的材料：塔伦蒂诺小说《克里夫·布斯冒险记》（The Adventures of Cliff Booth）原书，本刊未读，只引出版社公告；《每日电讯报》芬奇访谈位于付费墙之后，仅经 CineD 与《卫报》转引；Jacob H. Smith、Peter N. Chumo II、Steven Cohan、Carme Tronch Valls 四篇论文只核到摘要或摘录，未通读全文；萨里斯与巴赞两篇经典文献据通行版本引用；2007 年塔伦蒂诺谈《赤胆屠龙》的原始视频未直接核到，引文据 Martin 与 Sarı 两篇论文所录；两段播客（The Flynn Effect 与芬奇做客 The Big Picture）据转写稿，仅取短语。</li>
+    </ul>
+
+    <h3 class="src-h">图片</h3>
+    <ul class="src-list">
+      <li>封面剧照、克里夫与卡伦、克里夫与格斯、车内、海滩、酒吧剧照：Netflix 官方物料，版权归 Netflix，本刊仅作评论与介绍之引用。</li>
+      <li>放映室片场照：摄影 Nikolai Loveikis，Netflix 官方物料，据 Netflix 幕后特稿；版权归 Netflix。</li>
+      <li>官方海报：Netflix；本页所据为公开流传的低分辨率版本。</li>
+    </ul>
+    <p class="cite-src">评分、票房与流媒体数据均标注截至日期；Netflix 官方周榜（2026 年 12 月 21 日至 27 日）截至本页发稿尚未公布。英文影评的中译均为本刊所译，原文可在各条目下展开核对。</p>
+  </div>
+</section>
+
+</div>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <img src="assets/qr-008.png" width="370" height="370" alt="本期页面二维码，手机扫码直达">
+    <div>
+      <p>场刊 · 第 008 期 ·《克里夫·布斯的惊险再冒险》：两个作者，一部电影</p>
+      <ul>
+        <li><a href="https://ren1003497048-del.github.io/changkan/archive.html">往期总目</a></li>
+        <li><a href="https://ren1003497048-del.github.io/changkan/007.html">上一期：007《人生切割术》第一季</a></li>
+      </ul>
+      <p>文中剧照与海报版权归 Netflix，本刊仅作评论与介绍之引用。英文影评的中译为本刊所译。</p>
+      <p class="slogan">观影之前，先翻场刊</p>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">顶部</button>
+<nav class="pager" aria-label="页内导航">
+  <button class="pg-top" type="button">顶部</button>
+  <button class="pg-next" type="button"><span class="pg-lab">下一节</span><b id="next-sec"></b></button>
+</nav>
+
+<script>
+(function(){
+  var btn=document.querySelector('.to-top');
+  var pager=document.querySelector('.pager'), pgTop=document.querySelector('.pg-top'), pgNext=document.querySelector('.pg-next'), pgLab=document.querySelector('.pg-next .pg-lab'), pgName=document.getElementById('next-sec');
+  var toc=document.getElementById('toc');
+  var calm=function(){ return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; };
+  var behavior=function(){ return calm()?'auto':'smooth'; };
+  // 把某个元素放到置顶栏下方
+  function jump(el){
+    if(!el){ return; }
+    var t=document.querySelector('.topbar');
+    window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-(t?t.offsetHeight:0)-8,behavior:behavior()});
+  }
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side-toc a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var now=document.getElementById('now-sec');
+  var bar=document.getElementById('progress-bar');
+  var names={s1:'壹 · 影片档案',s2:'贰 · 口碑速览',s3:'叁 · 编者前言',s4:'肆 · 影评一',s5:'伍 · 影评二',s6:'陆 · 影评三',s7:'柒 · 技术分析',s8:'捌 · 观影指南',s9:'玖 · 号外',s10:'尾 · 来源索引'};
+  var ticking=false;
+  // 当前节：节头已越过视口四分之一高度线的最后一节。节名、目录高亮与进度线都按这一条线判定，
+  // 只此一处规则，避免两套判定在节头附近互相覆盖。
+  function current(){
+    var line=window.scrollY+window.innerHeight*0.25, found=-1;
+    for(var i=0;i<secs.length;i++){
+      var s=secs[i];
+      if(s && s.getBoundingClientRect().top+window.scrollY<=line){ found=i; }
+    }
+    return found;
+  }
+  function paint(){
+    ticking=false;
+    if(btn){ btn.classList.toggle('show', window.scrollY>600); }
+    if(bar){
+      var max=document.documentElement.scrollHeight-window.innerHeight;
+      bar.style.transform='scaleX('+(max>0?Math.min(1,window.scrollY/max):0)+')';
+    }
+    var i=current();
+    links.forEach(function(a,k){ a.classList.toggle('active', k===i); });
+    if(now){
+      var key=i>-1?secs[i].id:'';
+      if(names[key]){ now.textContent=names[key]; now.classList.add('show'); }
+      else { now.classList.remove('show'); }
+    }
+    if(pager){ pager.classList.toggle('show', window.scrollY>600); }
+    if(pgNext){
+      // 下一节：最后一节之后改为回到目录
+      var nx=(i>-1&&i+1<secs.length)?secs[i+1]:null;
+      pgNext.setAttribute('data-target', nx?nx.id:(toc?'toc':''));
+      pgLab.textContent=nx?'下一节':'回到';
+      pgName.textContent=nx?(names[nx.id]||''):'目录';
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking=true; window.requestAnimationFrame(paint); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if(btn){ btn.addEventListener('click',function(){ window.scrollTo({top:0,behavior:behavior()}); }); }
+  if(pgTop){ pgTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:behavior()}); }); }
+  if(pgNext){ pgNext.addEventListener('click',function(){ jump(document.getElementById(pgNext.getAttribute('data-target'))); }); }
+  // 浏览器打印时放开全部折叠内容，印完恢复原状；导出 PDF 走的是 @media print 里的规则
+  window.addEventListener('beforeprint',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('details'),function(d){ d.setAttribute('data-open-before-print',d.open?'1':'0'); d.open=true; });
+  });
+  window.addEventListener('afterprint',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('details[data-open-before-print]'),function(d){ d.open=d.getAttribute('data-open-before-print')==='1'; d.removeAttribute('data-open-before-print'); });
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
