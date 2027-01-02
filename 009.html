@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《沙丘3》的摄影、建筑、胶片与配乐 · 场刊第 009 期</title>
+<meta name="description" content="场刊第 009 期美学专题：丹尼斯·维伦纽瓦《沙丘3》的摄影、建筑、胶片与配乐，维伦纽瓦《视与听》访谈节译，英美与港台影评的好评与保留意见。">
+<meta name="theme-color" content="#1c1512">
+<meta property="og:type" content="article">
+<meta property="og:title" content="《沙丘3》的摄影、建筑、胶片与配乐 · 场刊第 009 期">
+<meta property="og:description" content="《沙丘3》为什么把沙漠拍成灰色，为什么用四种胶片，季默为什么要一支一万年后的乐团。">
+<meta property="og:image" content="https://ren1003497048-del.github.io/changkan/assets/cover-banner-009.jpg">
+<meta property="og:url" content="https://ren1003497048-del.github.io/changkan/009.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@500;700;900&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* 009 期独立骨架：电影期刊杂志风格。色板取自官方剧照的像素量化——骨白（保罗灰光里的天）、沙色（艾莉亚崖顶的沙）、
+   赭与金（维伦纽瓦脚下的丘）、玄武黑与石灰（王座厅的黑石）、灰烬（石焚器之后的空气）；点缀色取弗雷曼人的“伊巴之眼蓝”，全页不超过三处。
+   六条排版硬规则：全角标点、无中文斜体、正文行高 ≥1.7（本页正文 1.95）、字距非负、字体栈含 Noto Serif SC／Noto Sans SC、中英间空格。
+   展示级标题（封面主标题、章号）使用像素行高，属标题惯例；散文、图注与卡片文字一律 ≥1.7。 */
+:root{
+  --bone:#efe8dc; --paper:#f8f3ea; --sand:#dcc2a6; --sand-2:#cdb08f; --sand-3:#e9dccb;
+  --ochre:#b9814e; --gold:#f0b465; --umber:#553c31; --brown:#644638; --rust:#7a3f22;
+  --basalt:#1c1512; --basalt-2:#2a1d1b; --stone:#403737; --stone-2:#5a4c4a;
+  --ash:#c4beb8; --ash-2:#85796f; --ink:#1c1512; --ink-2:#3b2f28; --muted:#6b625a;
+  --line:rgba(100,70,56,.28); --line-dark:rgba(220,194,166,.22);
+  --eye:#4f7fb3;
+  --serif:'Noto Serif SC','Songti SC','SimSun',serif;
+  --sans:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+  --display:'Playfair Display','Noto Serif SC',serif;
+  --mono:'JetBrains Mono','Noto Sans SC',monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--bone);color:var(--ink);
+  font-family:var(--serif);font-size:17px;line-height:1.95;letter-spacing:.02em;
+  overflow-x:hidden;word-break:break-word;
+}
+/* 纸纹：极淡的沙粒噪点，只落在浅色页上 */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.10;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .40 0 0 0 0 .28 0 0 0 0 .18 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:var(--rust)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--sand);color:var(--basalt);padding:8px 14px;font-family:var(--sans);line-height:1.7;z-index:100}
+.skip:focus{left:8px}
+
+/* ───── 置顶栏（刊头条） ───── */
+.topbar{
+  position:sticky;top:0;z-index:50;background:rgba(28,21,18,.96);color:var(--bone);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.06em;
+  border-bottom:1px solid rgba(220,194,166,.25);
+}
+.topbar .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--bone);font-weight:700;white-space:nowrap}
+.topbar .brand .zh{font-family:var(--serif);font-size:18px;letter-spacing:.28em}
+.topbar .brand .en{font-family:var(--display);font-style:italic;font-size:13px;letter-spacing:.08em;color:var(--sand)}
+.topbar .links{display:flex;gap:14px;white-space:nowrap}
+.topbar .links a{color:var(--sand);text-decoration:none;border-bottom:1px solid rgba(220,194,166,.5);white-space:nowrap}
+/* 当前节名与阅读进度线：窄屏没有侧栏目录，靠这两样知道“我在哪、还剩多少” */
+.topbar .now{flex:1 1 auto;min-width:0;text-align:center;font-size:13px;line-height:1.7;letter-spacing:.1em;color:var(--sand-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .2s}
+.topbar .now.show{opacity:1}
+.topbar .progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:rgba(220,194,166,.15);overflow:hidden}
+.topbar .progress i{display:block;height:100%;width:100%;background:var(--ochre);transform:scaleX(0);transform-origin:0 50%}
+@media (max-width:600px){.topbar .brand .en{display:none}.topbar{padding:10px 12px}}
+
+/* ───── 封面（刊头式） ───── */
+.cover{position:relative;background:var(--basalt);color:var(--bone);overflow:hidden;min-height:96vh;display:flex;flex-direction:column;isolation:isolate}
+.cover-media{position:absolute;inset:-1px;z-index:-2;background:url(assets/cover-banner-009.jpg) 50% 30% / cover no-repeat}
+.cover::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(28,21,18,.78) 0%,rgba(28,21,18,.12) 34%,rgba(28,21,18,.55) 62%,rgba(28,21,18,.96) 100%),
+    linear-gradient(90deg,rgba(28,21,18,.35) 0%,rgba(28,21,18,0) 60%);
+}
+.masthead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 18px;padding:18px 20px 14px;border-bottom:1px solid var(--line-dark)}
+.masthead .zh{font-family:var(--serif);font-weight:700;font-size:30px;letter-spacing:.32em;color:var(--bone)}
+.masthead .en{font-family:var(--display);font-style:italic;font-size:16px;letter-spacing:.1em;color:var(--sand);margin-left:10px}
+.masthead .meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:.14em;color:var(--sand-2)}
+.masthead .meta b{font-weight:500;color:var(--gold)}
+.cover-body{width:100%;max-width:860px;margin:auto;padding:48px 20px 24px}
+.cover-en{margin:0 0 6px;font-family:var(--display);font-weight:500;font-size:clamp(18px,2.6vw,26px);letter-spacing:.14em;line-height:40px;text-transform:uppercase;color:var(--sand)}
+.cover h1{
+  margin:0;font-family:var(--sans);font-weight:900;font-size:clamp(72px,17vw,168px);
+  line-height:176px;letter-spacing:.06em;color:var(--bone);text-shadow:0 2px 0 rgba(0,0,0,.4);
+}
+@media (max-width:600px){.cover h1{line-height:82px}}
+.cover-tag{margin:18px 0 0;font-family:var(--serif);font-weight:600;font-size:clamp(20px,3.4vw,28px);line-height:1.7;color:var(--sand)}
+.cover-lines{list-style:none;margin:26px 0 0;padding:14px 0 0;border-top:1px solid var(--line-dark);display:grid;grid-template-columns:1fr;gap:6px 28px}
+@media (min-width:640px){.cover-lines{grid-template-columns:1fr 1fr}}
+.cover-lines li{font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--bone)}
+.cover-lines .no{display:inline-block;width:1.9em;font-family:var(--serif);font-weight:700;color:var(--ochre)}
+.cover-meta{list-style:none;margin:22px 0 0;padding:14px 0 0;border-top:1px solid var(--line-dark);display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--sans);font-size:14px;line-height:1.7;letter-spacing:.04em;color:var(--sand-2)}
+.cover-slogan{margin:18px 0 0;font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.7;color:var(--gold)}
+.cover-credit{margin:0;padding:8px 20px 10px;font-family:var(--mono);font-size:12px;line-height:1.7;color:rgba(220,194,166,.75);text-align:right}
+
+/* ───── 版心 ───── */
+.layout{display:block;max-width:760px;margin:0 auto;padding:0 20px 48px}
+@media (min-width:1120px){
+  .layout{display:grid;grid-template-columns:220px minmax(0,860px);gap:56px;max-width:none;justify-content:center;align-items:start;padding-top:40px}
+  .side-toc{display:block!important}
+}
+.side-toc{display:none;position:sticky;top:64px;font-family:var(--sans);font-size:14px;line-height:1.7;background:transparent;border-top:2px solid var(--basalt);padding:14px 0 0}
+.side-toc strong{display:block;font-weight:900;letter-spacing:.3em;margin-bottom:10px;color:var(--ink)}
+.side-toc ol{list-style:none;margin:0;padding:0}
+.side-toc li{margin:2px 0}
+.side-toc a{display:block;text-decoration:none;color:var(--ink-2);padding:4px 0 4px 10px;border-left:3px solid transparent}
+.side-toc a.active{border-left-color:var(--ochre);background:rgba(185,129,78,.12);font-weight:700;color:var(--ink)}
+.side-toc .no{display:inline-block;width:1.9em;color:var(--rust);font-weight:700}
+
+/* ───── 目录块 ───── */
+.toc{margin:40px 0 8px;background:var(--paper);border:1px solid var(--line);padding:24px 20px 20px}
+.toc h2{margin:0 0 4px;font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.7;letter-spacing:.3em;color:var(--ink)}
+.toc .sub-en{margin:0 0 14px;font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:.2em;color:var(--ash-2)}
+.toc ol{list-style:none;margin:0;padding:0;columns:1;column-gap:36px}
+@media (min-width:640px){.toc ol{columns:2}}
+.toc li{break-inside:avoid;margin:0 0 12px;padding-left:2.4em;text-indent:-2.4em}
+.toc .no{display:inline-block;width:2.4em;text-indent:0;font-family:var(--serif);font-weight:700;color:var(--ochre);letter-spacing:.1em}
+.toc a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.toc .sub{display:block;margin:4px 0 0;text-indent:0;font-size:14px;line-height:1.7;color:var(--muted)}
+.toc .sub a{color:var(--rust);border-bottom:1px dashed var(--rust)}
+
+/* ───── 章头（石碑黑带） ───── */
+.sec{padding-top:8px}
+.sec[id],.toc[id],.ink[id]{scroll-margin-top:64px}
+.chap{position:relative;background:var(--basalt);color:var(--bone);margin:56px -20px 0;padding:34px 20px 30px;overflow:hidden;isolation:isolate}
+@media (min-width:1120px){.chap{margin-left:0;margin-right:0}}
+@media (min-width:640px){.chap{padding:40px 32px 34px}}
+/* 眼的弧：取自王座厅的拱顶，只作装饰 */
+.chap::before,.chap::after{content:"";position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(240,180,101,.22);pointer-events:none}
+.chap::before{width:520px;height:520px;right:-200px;top:-380px}
+.chap::after{width:520px;height:520px;right:-260px;top:-440px;border-color:rgba(220,194,166,.12)}
+.chap .kick{margin:0 0 10px;font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.chap .row{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:start}
+.chap .no{grid-row:1 / span 2;font-family:var(--serif);font-weight:700;font-size:clamp(64px,11vw,118px);line-height:118px;color:var(--ochre);letter-spacing:.02em}
+@media (max-width:600px){.chap .no{line-height:64px}}
+/* 章头标题在宽屏按语义断点手工折行（<br class="wb">），窄屏隐藏该换行、恢复自然折行。
+   不用 text-wrap:balance——它把两行折成等长，会把“静默”这类双字词拆在行首行尾。 */
+@media (max-width:959px){.chap h2 .wb{display:none}}
+.chap h2{margin:0;font-family:var(--sans);font-weight:900;font-size:clamp(22px,4.2vw,38px);line-height:52px;letter-spacing:.02em;color:var(--bone)}
+@media (max-width:600px){.chap h2{line-height:32px}}
+.chap .deck{grid-column:2;margin:6px 0 0;font-family:var(--serif);font-size:clamp(15.5px,1.6vw,19px);line-height:1.85;color:var(--sand);max-width:40em}
+@media (max-width:600px){.chap .row{grid-template-columns:1fr}.chap .deck{grid-column:1}}
+.lede{font-size:18px;line-height:1.9;font-weight:500;color:var(--ink-2);margin:0 0 1.4em}
+
+/* ───── 正文 ───── */
+.prose{padding-top:22px}
+.prose p{margin:0 0 1.25em;text-align:justify}
+/* 窄屏取消两端对齐：行短且拉丁人名不可断，justify 会把字距拉得过开 */
+@media (max-width:480px){
+  .prose p,.critic .zh,.qa .a{text-align:left}
+}
+.prose h3{font-family:var(--sans);font-weight:700;font-size:19px;line-height:1.7;margin:1.8em 0 .7em;color:var(--ink-2);letter-spacing:.04em;break-after:avoid}
+.prose h3::before{content:"";display:inline-block;width:.9em;height:2px;background:var(--ochre);vertical-align:.3em;margin-right:.5em}
+.prose a{text-decoration:underline;text-decoration-color:rgba(122,63,34,.45);text-decoration-thickness:2px;text-underline-offset:4px}
+.prose a:hover{text-decoration-color:var(--rust)}
+.prose ul,.prose ol{margin:0 0 1.25em;padding-left:1.6em}
+.prose li{margin:0 0 .5em}
+.prose strong{font-weight:700;color:var(--ink)}
+/* 杂志式双栏：宽屏两栏，图、引文块与折叠原文跨栏 */
+@media (min-width:960px){
+  .cols{column-count:2;column-gap:2.8em}
+  .cols>p{orphans:3;widows:3}
+  .cols .span{column-span:all}
+}
+@media (max-width:959px){.cols .span{display:block}}
+.lead::first-letter{font-family:var(--display);font-weight:600;font-size:3.6em;float:left;line-height:62px;padding:6px 10px 0 0;color:var(--rust)}
+.note{font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted);margin:1.4em 0;padding:10px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cite-src{font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted);white-space:normal}
+.eyebrow{font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:.2em;text-transform:uppercase;color:var(--ash-2);margin:0 0 .6em}
+.eye{color:var(--eye)}
+.figure .cap .eye{color:#2f5f93} /* 浅底上用更深的蓝，保证小字对比度 */
+
+/* ───── 引文块（沙色底，赭色顶线） ───── */
+figure.pull{margin:2em 0;padding:20px 22px 18px;background:var(--sand-3);border-top:3px solid var(--ochre);break-inside:avoid}
+figure.pull .text{margin:0;font-size:19px;line-height:1.85;font-weight:600;color:var(--basalt)}
+figure.pull figcaption{margin-top:12px;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--umber)}
+figure.pull figcaption b{font-weight:700;color:var(--basalt)}
+.key-claim{margin:2em 0;padding:20px 8px;border-top:2px solid var(--basalt);border-bottom:2px solid var(--basalt);break-inside:avoid}
+.key-claim .text{margin:0;text-align:center;font-size:21px;line-height:1.8;font-weight:600;color:var(--ink-2)}
+.key-claim .source{margin:12px 0 0;text-align:center;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted)}
+
+/* ───── 折叠原文 ───── */
+details.orig{margin:0 0 1.6em;border:1px dashed var(--rust);background:rgba(248,243,234,.7)}
+details.orig summary{cursor:pointer;list-style:none;font-family:var(--sans);font-size:14px;line-height:1.7;padding:9px 14px;color:var(--rust);letter-spacing:.06em}
+details.orig summary::-webkit-details-marker{display:none}
+details.orig summary::before{content:"▸ ";color:var(--ochre)}
+details.orig[open] summary::before{content:"▾ "}
+details.orig .quote{margin:0;padding:6px 14px 14px;font-size:15.5px;line-height:1.8;color:var(--ink-2);white-space:normal}
+figure.pull details.orig{margin:12px 0 0;background:rgba(255,255,255,.5)}
+
+/* ───── 图 ───── */
+.figure{margin:2.2em 0;break-inside:avoid}
+.figure img{display:block;width:100%;height:auto;background:var(--basalt)}
+.figure figcaption{margin-top:10px;padding:8px 0 10px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-family:var(--sans);font-size:14px;line-height:1.7;color:var(--muted)}
+.figure .no{font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:.12em;color:var(--rust);padding-top:2px}
+.figure .cap{color:var(--ink-2);font-weight:500}
+.figure .credit{grid-column:2;font-family:var(--mono);font-size:12px;line-height:1.7;color:var(--ash-2)}
+/* 宽图与章头等宽：版心 860px 内已无余量可借，负边距会让图越过章头右缘 */
+.figure.wide{margin-left:0;margin-right:0}
+/* 两张片场照并排 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:639px){.duo{grid-template-columns:1fr}}
+.duo .figure{margin:0}
+.poster-row{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:start;margin:1.6em 0}
+@media (max-width:420px){.poster-row{grid-template-columns:120px 1fr}}
+.poster-row img{display:block;width:100%;height:auto;box-shadow:0 12px 28px rgba(28,21,18,.3)}
+.poster-row figcaption{margin-top:8px;font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* ───── 表格 ───── */
+.tbl-wrap{overflow-x:auto;margin:1.6em 0;-webkit-overflow-scrolling:touch}
+table.specs{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px}
+.specs caption{caption-side:top;text-align:left;font-family:var(--sans);font-weight:700;font-size:15px;line-height:1.7;color:var(--ink-2);padding:0 0 8px}
+.specs th,.specs td{padding:9px 10px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+.specs td{line-height:1.6}
+.specs th{font-weight:700;color:var(--ink-2);white-space:nowrap;width:1%;background:rgba(220,194,166,.28)}
+.specs thead th{width:auto;background:transparent;white-space:normal;border-bottom:2px solid var(--basalt)}
+.specs tr:last-child td,.specs tr:last-child th{border-bottom:2px solid var(--basalt)}
+.specs td small{display:block;font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* ───── 数据条（期刊判断导语用） ───── */
+.meter{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:1.4em 0}
+@media (min-width:640px){.meter{grid-template-columns:repeat(4,1fr)}}
+.meter div{background:var(--paper);padding:14px 12px 12px}
+.meter .k{font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.7;letter-spacing:.06em;color:var(--ink-2)}
+.meter .num{margin:4px 0 8px;font-family:var(--display);font-weight:600;font-size:38px;line-height:42px;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--basalt)}
+.meter .num small{font-family:var(--sans);font-size:15px;font-weight:500;color:var(--umber)}
+.meter .desc{font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--muted)}
+
+/* ───── 影评条目（审读簿） ───── */
+.critics{display:grid;gap:16px;margin:1.4em 0}
+.critic{background:var(--paper);border-top:2px solid var(--basalt);padding:14px 16px 12px;break-inside:avoid}
+.critic.mix{border-top-color:var(--stone-2)}
+.critic.neg{border-top-color:var(--rust)}
+.critic .who{margin:0;font-family:var(--sans);font-weight:700;font-size:15px;line-height:1.7;color:var(--ink)}
+.critic .outlet{display:block;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:.04em;color:var(--umber)}
+.critic .who .when{font-weight:500;color:var(--muted)}
+.stance{display:inline-block;vertical-align:2px;margin-left:8px;padding:1px 8px;font-family:var(--sans);font-size:13px;font-weight:700;line-height:1.7;letter-spacing:.14em;border-radius:2px;background:var(--ochre);color:#fff}
+.stance.mix{background:var(--stone-2)}
+.stance.neg{background:var(--rust)}
+.critic .zh{margin:8px 0 0;font-size:16.5px;line-height:1.9;text-align:justify}
+.critic .link{margin:10px 0 0;font-family:var(--sans);font-size:14px;line-height:1.7}
+.critic details.orig{margin:8px 0 0;background:rgba(220,194,166,.25)}
+.critics h3{grid-column:1/-1;margin-top:.4em}
+h3 .cnt{font-weight:500;font-size:15px;letter-spacing:.04em;color:var(--muted);margin-left:.6em}
+details.more{grid-column:1/-1;margin:.2em 0 0;border:1px dashed var(--rust);background:rgba(248,243,234,.9)}
+details.more>summary{cursor:pointer;padding:11px 16px;font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.7;letter-spacing:.08em;color:var(--rust);list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"▶";display:inline-block;width:1.6em;font-size:11px;color:var(--ochre);transition:transform .2s}
+details.more[open]>summary::before{transform:rotate(90deg)}
+details.more[open]>summary{border-bottom:1px solid var(--line)}
+details.more .when-open{display:none}
+details.more[open] .when-closed{display:none}
+details.more[open] .when-open{display:inline}
+details.more>.critics{margin:14px 16px 16px}
+
+/* ───── 墨页（访谈） ───── */
+.ink{background:var(--basalt);color:var(--bone);margin:56px -20px 0;padding:34px 20px 36px;isolation:isolate}
+@media (min-width:1120px){.ink{margin-left:0;margin-right:0}}
+@media (min-width:640px){.ink{padding:40px 32px 40px}}
+.ink .chap{margin:-34px -20px 26px;background:transparent;padding:0 0 18px;border-bottom:1px solid rgba(220,194,166,.3)}
+@media (min-width:640px){.ink .chap{margin:-40px -32px 26px}}
+.ink .chap::before,.ink .chap::after{display:none}
+.ink .prose h3{color:var(--sand)}
+.ink .prose p{color:var(--bone)}
+.ink .lede{color:var(--sand)}
+.ink .note{color:var(--sand-2);border-color:var(--line-dark)}
+.ink .cite-src{color:var(--sand-2)}
+.ink figure.pull{background:var(--basalt-2);border-top-color:var(--ochre)}
+.ink figure.pull .text{color:var(--bone)}
+.ink figure.pull figcaption{color:var(--sand-2)}
+.ink figure.pull figcaption b{color:var(--sand)}
+.ink details.orig{border-color:rgba(240,180,101,.6);background:rgba(42,29,27,.6)}
+.ink details.orig summary{color:var(--gold)}
+.ink details.orig .quote{color:var(--ash)}
+.ink figure.pull details.orig{background:rgba(42,29,27,.9)}
+.ink .figure figcaption{color:var(--sand-2);border-top-color:var(--sand);border-bottom-color:var(--line-dark)}
+.ink .figure .cap{color:var(--sand)}
+.ink .figure .credit,.ink .eyebrow{color:rgba(220,194,166,.6)}
+.ink .figure .no{color:var(--gold)}
+.ink .prose a{text-decoration-color:rgba(240,180,101,.5)}
+.qa{margin:0 0 1.4em;break-inside:avoid}
+.qa .q{margin:0 0 .5em;font-family:var(--sans);font-weight:700;font-size:16px;line-height:1.8;color:var(--gold)}
+.qa .q::before{content:"问 ";font-family:var(--serif);font-weight:700;color:var(--ochre)}
+.qa .a{margin:0;text-align:justify}
+/* 说话人前缀只加在紧跟提问（或编辑部注）之后的第一段答话前；同一轮的后续段落不重复，
+   而 q-a-q-a 交替的那一轮，第二段答话前面隔着问，仍会命中 */
+.qa .a::before{content:""}
+.qa .q + .a::before,.qa .note + .a::before{content:"维伦纽瓦 ";font-family:var(--serif);font-weight:700;color:var(--sand)}
+
+/* ───── 来源索引 ───── */
+.src-list{margin:0 0 1.6em;padding:0;list-style:none}
+.src-list li{margin:0 0 .7em;padding-left:1.4em;text-indent:-1.4em;font-size:15.5px;line-height:1.85}
+.src-list li::before{content:"■ ";color:var(--ochre);text-indent:0}
+.src-list h3{font-family:var(--sans);font-weight:900;font-size:17px;line-height:1.7;letter-spacing:.12em;color:var(--ink-2);margin:1.8em 0 .8em;padding-bottom:6px;border-bottom:2px solid var(--ochre)}
+
+/* ───── 页脚（封底） ───── */
+.footer{background:var(--basalt);color:var(--bone);margin-top:40px;padding:36px 20px 28px;border-top:4px solid var(--ochre)}
+.footer-inner{max-width:760px;margin:0 auto;display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start}
+@media (max-width:520px){.footer-inner{grid-template-columns:96px 1fr;gap:16px}}
+.footer img{display:block;width:100%;height:auto;background:#fff;padding:8px}
+.footer p,.footer li{font-family:var(--sans);font-size:14px;line-height:1.7;margin:0 0 .6em}
+.footer ul{margin:0;padding:0;list-style:none}
+.footer a{color:var(--sand);text-decoration:underline;text-decoration-color:rgba(220,194,166,.5);text-underline-offset:3px}
+.footer .slogan{margin-top:12px;font-family:var(--serif);font-weight:600;font-size:17px;color:var(--gold)}
+/* 窄屏（≤900px）的页内导航：贴底导航条——「顶部」与「下一节」（下一节的节名随位置更新）。
+   页脚底部留出导航条的高度，滚到页底时口号仍完整可见。宽屏保留圆钮：正文栏居中，圆钮落在右侧空白处。 */
+@media (max-width:900px){.footer{padding-bottom:88px}}
+.pager{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:8px}
+.pager.show{display:flex}
+.pager button{height:44px;border:1px solid var(--ochre);background:var(--basalt);color:var(--sand);font-family:var(--sans);font-size:14px;line-height:1.7;font-weight:700;letter-spacing:.08em;cursor:pointer;box-shadow:0 6px 18px rgba(28,21,18,.5)}
+.pager button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pager .pg-top{flex:0 0 auto;padding:0 16px}
+.pager .pg-next{flex:1 1 auto;min-width:0;padding:0 14px;display:flex;align-items:center;justify-content:center;gap:.6em;white-space:nowrap;overflow:hidden}
+.pager .pg-next b{min-width:0;font-weight:500;color:var(--sand-2);overflow:hidden;text-overflow:ellipsis}
+@media (min-width:901px){.pager{display:none!important}}
+@media (max-width:900px){.to-top{display:none!important}}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:55;display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--ochre);background:var(--basalt);color:var(--sand);font-family:var(--sans);font-size:13px;line-height:1.7;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(28,21,18,.5)}
+.to-top.show{display:block}
+
+@media print{
+  body{background:#fff;font-size:11pt}
+  body::before,.topbar,.side-toc,.to-top,.pager{display:none!important}
+  .cover{min-height:auto;page-break-after:always}
+  .ink,.chap{background:#fff!important;color:#000!important}
+  .figure,.pull,.key-claim,.critic,.qa{page-break-inside:avoid}
+  /* 纸面上没有“展开”：打印与导出 PDF 时放开全部折叠内容 */
+  details:not([open])::details-content{content-visibility:visible}
+  details.more{border:0;background:transparent}
+  details.more>summary{display:none}
+  details.more>.critics{margin:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <a class="brand" href="#top"><span class="zh">场刊</span><span class="en" lang="en">The Programme · No.009</span></a>
+  <span class="now" id="now-sec"></span>
+  <nav class="links" aria-label="站内导航"><a href="#toc">目录</a><a href="https://ren1003497048-del.github.io/changkan/archive.html">往期总目</a></nav>
+  <span class="progress" aria-hidden="true"><i id="progress-bar"></i></span>
+</header>
+
+<main id="main">
+<!-- ============ 封面 ============ -->
+<section class="cover" id="top" aria-labelledby="page-title">
+  <div class="cover-media" role="img" aria-label="新阿拉肯的倒金字塔前，广场两侧列着队伍与黑色石柱，金字塔顶端站着一个渺小的人。"></div>
+  <header class="masthead">
+    <div><span class="zh">场刊</span><span class="en" lang="en">The Programme</span></div>
+    <div class="meta"><span><b>NO.009</b></span><span>2027 年 1 月</span><span>美学专题 · AESTHETICS</span></div>
+  </header>
+  <div class="cover-body">
+    <p class="cover-en" lang="en">Dune: Part Three</p>
+    <h1 id="page-title">沙丘<span class="eye">3</span></h1>
+    <p class="cover-tag">维伦纽瓦为什么把沙漠拍成灰色：摄影、建筑、胶片与配乐</p>
+    <ol class="cover-lines">
+      <li><span class="no">壹</span>摄影：灰天、数字拍的沙漠、胶片拍的人物</li>
+      <li><span class="no">贰</span>建筑：倒金字塔、王座厅与老兵区</li>
+      <li><span class="no">叁</span>拍摄：四种胶片、画幅、镜头与 LED 墙</li>
+      <li><span class="no">肆</span>配乐与声音：管弦乐团与拿走的爱情主题</li>
+      <li><span class="no">伍</span>维伦纽瓦《视与听》访谈节译</li>
+      <li><span class="no">陆</span>影评：好评与保留各说了什么</li>
+    </ol>
+    <ul class="cover-meta">
+      <li>导演 丹尼斯·维伦纽瓦</li><li>摄影 莱纳斯·桑德格伦</li><li>美术 帕特里斯·维梅特</li><li>配乐 汉斯·季默</li><li>150 分钟</li><li>北美 2026 年 12 月 18 日 · 中国内地 12 月 31 日</li>
+    </ul>
+    <p class="cover-slogan">观影之前，先翻场刊</p>
+  </div>
+  <p class="cover-credit">剧照：华纳兄弟与传奇影业</p>
+</section>
+
+<div class="layout">
+<aside class="side-toc" aria-label="侧栏目录">
+  <strong>目录</strong>
+  <ol>
+    <li><a href="#s0"><span class="no">卷</span>开卷</a></li>
+    <li><a href="#s1"><span class="no">壹</span>摄影</a></li>
+    <li><a href="#s2"><span class="no">贰</span>建筑</a></li>
+    <li><a href="#s3"><span class="no">叁</span>拍摄</a></li>
+    <li><a href="#s4"><span class="no">肆</span>配乐与声音</a></li>
+    <li><a href="#s5"><span class="no">伍</span>维伦纽瓦访谈</a></li>
+    <li><a href="#s6"><span class="no">陆</span>影评</a></li>
+    <li><a href="#s7"><span class="no">柒</span>观影指南</a></li>
+    <li><a href="#s8"><span class="no">尾</span>来源索引</a></li>
+  </ol>
+</aside>
+
+<div class="content">
+
+<nav class="toc" id="toc" aria-label="目录">
+  <h2>目录</h2>
+  <p class="sub-en" lang="en">Contents · Issue 009 · Dune: Part Three</p>
+  <ol>
+    <li><span class="no">卷</span><a href="#s0">《沙丘3》值得怎样看</a></li>
+    <li><span class="no">壹</span><a href="#s1">摄影：灰天、数字拍的沙漠、胶片拍的人物</a></li>
+    <li><span class="no">贰</span><a href="#s2">建筑：倒金字塔、王座厅与老兵区</a></li>
+    <li><span class="no">叁</span><a href="#s3">拍摄：四种胶片、画幅、镜头与 LED 墙</a></li>
+    <li><span class="no">肆</span><a href="#s4">配乐与声音：静默、管弦乐团与被拿走的爱情主题</a></li>
+    <li><span class="no">伍</span><a href="#s5">维伦纽瓦谈风景、建筑与静默：《视与听》访谈节译</a></li>
+    <li><span class="no">陆</span><a href="#s6">影评：好评与保留各说了什么</a></li>
+    <li><span class="no">柒</span><a href="#s7">观影指南：选厅与观前须知</a></li>
+    <li><span class="no">尾</span><a href="#s8">来源索引</a></li>
+  </ol>
+</nav>
+
+<!-- ============ 卷 开卷 ============ -->
+<section class="sec" id="s0" aria-labelledby="h0">
+  <div class="chap">
+    <p class="kick" lang="en">Editor’s Note · 开卷</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">卷</div>
+      <h2 id="h0">《沙丘3》值得怎样看</h2>
+    </div>
+  </div>
+  <div class="prose">
+    <p class="lead">《沙丘3》值得去影院看；有条件的话选 IMAX 厅，理由见柒章。它给人的第一个印象是画面变了。前两部《沙丘》里有落日下沙丘的曲线、巨物破沙而出的场面；到了这一部，沙漠的戏多在灰白的天色下拍，开场下着雨，主人公住在一颗沙漠星球上的黑石头城里。导演丹尼斯·维伦纽瓦（Denis Villeneuve）对英国电影协会《视与听》的采访者说：“我确保我们拥抱的是这片风景的严酷，而不是它的美。”</p>
+
+    <p>影片<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">改编自弗兰克·赫伯特的小说《沙丘救世主》</a>。故事设定在保罗·厄崔迪（Paul Atreides，提莫西·查拉梅 Timothée Chalamet 饰）夺取帝位十七年之后；十七年是多数报道的写法，片头字幕只写“多年以后”，主创在访谈里也说过“二十年后”。此时保罗已经是一位发动过星际圣战的皇帝。<a href="https://www.bfi.org.uk/sight-and-sound/reviews/dune-part-three-denis-villeneuve-brings-his-trilogy-spectacular-close" target="_blank" rel="noopener">拉克赫斯特在《视与听》的影评里</a>提到，片中有人估计他在圣战中杀了六百一十亿人。本刊的理解是：在这个故事里，沙漠是一个被统治的地方，少拍它好看的一面与这个设定相合。这是本刊的读法；导演自己给的理由是日常感与沙漠的严酷，见壹、伍两章。</p>
+
+    <p>制作上有几处变动与画面有关。摄影指导换了人：拍了前两部的格雷格·弗雷泽（Greig Fraser）没有回归，接手的是凭《爱乐之城》获奥斯卡奖的莱纳斯·桑德格伦（Linus Sandgren）；维伦纽瓦<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">对摄影机厂牌 Panavision 说</a>，他想“带一双新的、新鲜的眼睛回到厄拉科斯”。厄拉科斯是故事发生的沙漠星球。大部分场面改用胶片拍摄，沙漠戏仍用数字。配乐家汉斯·季默（Hans Zimmer）第一次为这个系列请来管弦乐团，正片里不再用前两部的爱情主题。胶片与配乐两项的经过，见壹、叁、肆三章。</p>
+
+    <p>影评人的评价分歧明显，多数给正面。烂番茄新鲜度 77%（372 篇，截至 2027 年 1 月 1 日），前两部分别是 83% 与 92%；Metacritic 加权均分 67（61 家：正面 38、混合 20、负面 3）。《纽约客》的贾斯廷·张称它是三部曲里最好的一部，《每日电讯报》的罗比·柯林给了满分；IndieWire 的大卫·埃利希只给 C，《纽约时报》的曼诺拉·达吉斯说影片从未把原著作者弗兰克·赫伯特对英雄的批判与大片的英雄需要调和到一起。影评人各自看重什么，陆章逐则列出。</p>
+
+    <p>壹到肆四章分别讲摄影、建筑、拍摄格式与设备、配乐与声音，每章以主创的说法为据，影评人与观众的看法放在章末或陆章。伍章是维伦纽瓦《视与听》访谈的节译。陆章把英文影评按立场分成好评、保留与否定三组，港台与新加坡的中文影评另列一组。选厅与进场前的准备在柒章。</p>
+  </div>
+</section>
+<!-- ============ 壹 摄影 ============ -->
+<section class="sec" id="s1" aria-labelledby="h1">
+  <div class="chap">
+    <p class="kick" lang="en">Chapter One · Cinematography</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">壹</div>
+      <h2 id="h1">摄影：<br class="wb">灰天、数字拍的沙漠、胶片拍的人物</h2>
+      <p class="deck">影片的第一个镜头在冰岛的暴雨里拍成。沙漠的戏多在灰白的天色下拍，是导演有意为之；沙漠戏用数字、宫殿与街道用胶片，也是他的要求。</p>
+    </div>
+  </div>
+  <div class="prose cols">
+    <p>《沙丘3》的第一个镜头是全片拍下的第一条，在冰岛拍成：维伦纽瓦坐在直升机里，在暴风雪中朝地面俯冲，大雨倾盆。他对《视与听》的采访者回忆了那一刻。</p>
+
+    <div class="span">
+    <figure class="pull">
+      <p class="text">在冰岛。这是影片的第一个镜头，也是我拍的第一个镜头，第一条就成！我们在直升机里，开始在暴风雪中朝地面俯冲，大雨倾盆。忽然光完美了。“就这样开始了！”我想。就在我眼前，电影开始了，就在那次朝地面的高速俯冲里。我如此兴奋。电影之神与我们同在。</p>
+      <figcaption><b>丹尼斯·维伦纽瓦</b>，<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">《视与听》专访</a>，2026 年 12 月 15 日</figcaption>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">In Iceland. It’s the first shot in the movie, and was the first I shot, on the first take! We were in the helicopter and started to dive towards the ground in a snow storm, the rain pouring. Suddenly the light was perfect. “And so it begins!” I thought. Right in front of my eyes the movie was beginning, in that deep high-speed dive towards the ground. I was so excited. The gods of cinema were with us.</p></details>
+    </figure>
+    </div>
+
+    <p>观众在影院里看到的，是黑沙滩上的一场雨。影片以恩费尔星（Enfeil，暂译）的登陆战开场，弗雷曼士兵在这里上岸，其中许多人一辈子没见过海。桑德格伦<a href="https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351/" target="_blank" rel="noopener">对《好莱坞报道者》说过用雨开场的用意</a>：“你以为要进来看一部沙漠电影，突然就到了一颗下着雨的星球。这样的电影也是一场冒险式的科幻惊悚，你要让观众觉得新的事情一直在发生。你得到新的影像，新的世界。”《纽约客》的贾斯廷·张写到这场戏的海岸：奥马哈海滩的海水被血搅浑，而迎接弗雷曼人的海岸“有一种未被破坏的美，让他们惊愕得说不出话来”。</p>
+
+    <div class="span">
+    <figure class="figure wide">
+      <img src="assets/still-official-009d.jpg" width="1200" height="675" alt="两名戴头盔与面罩的弗雷曼士兵站在雨中，身后的同伴举枪瞄准，天色灰暗。" loading="lazy">
+      <figcaption><span class="no">图 1</span><span class="cap">恩费尔：弗雷曼士兵在雨中登陆，头盔与面罩上挂着水。这场约十五分钟的战役没有配乐。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>战役的天色也有来历。恩费尔战役原本设定在“一个灰色、平淡的日子”，某天清晨航拍时，天空正好是电影里的样子。“那成了这个影像的想法，”桑德格伦告诉<a href="https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351/" target="_blank" rel="noopener">《好莱坞报道者》</a>，“它很美，但我们接着想到它应该凄惨。越凄惨越好。但天上仍有一点希望。随着战役推进，太阳应该再升起一点，最后他们在水边迎来日出。”维伦纽瓦<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">对《视与听》的说法</a>更具体：“我们瞄准天空发白或发灰的时刻。我们要让光看起来平淡，有一种日常感，这样科幻才更沉浸。在心理里，在潜意识里，你认出它是一个普通的星期二早晨，它让人觉得熟悉。如果我在完美的阳光下拍，影像会是异国的，日落完美。我正试图远离那个。”</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-official-009e.jpg" width="1200" height="866" alt="前景是一名戴头盔士兵的剪影，他望着灰天下的海，海浪里站着几个黑影。" loading="lazy">
+      <figcaption><span class="no">图 2</span><span class="cap">第一次看见海的弗雷曼士兵。影片以这场登陆战开场。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>夜戏的颜色也经过设计。桑德格伦对 <a href="https://www.goldderby.com/film/2026/dune-part-three-cinematography-linus-sandgren-interview/" target="_blank" rel="noopener">Gold Derby</a> 说，保罗夜里在城里赶路、不能被人发现的一段戏“很像黑色电影”，但“夜通常应是蓝的。我们想，如果用那种环境里最真实的色温会更有意思：布景是赭色、棕色、橙色，沙漠是沙漠的样子，也许空气里的尘埃足够多，四面八方的光污染给出一点棕色调的昏暗顶光。想法是它应该有点像你在水下，像在波罗的海”。原子武器闪光之后，同一场戏变成“灰版本的同一场景”，空气里只剩灰烬：“你有棕色的建筑，但它是剪影般的棕色、浑浊，然后是灰色的浑浊，如此反乌托邦。”</p>
+
+    <p><a href="https://www.deepfocusreview.com/reviews/dune-part-three" target="_blank" rel="noopener">深焦影评网（Deep Focus Review）</a>的布莱恩·埃格特这样描述全片的光：“桑德格伦用浓重的阴影与黑暗捕捉道德的困惑，空气浑浊，也许弥漫着死于艾莉亚十字架之人的灰烬。”引文里的艾莉亚是保罗的妹妹，由安雅·泰勒-乔伊饰演；那些十字架是她设的刑场。</p>
+
+    <p>桑德格伦<a href="https://collider.com/dune-part-3-cinematographer-linus-sandgren-new-imax-lenses-film-stock-interview/" target="_blank" rel="noopener">接受 Collider 采访</a>时被问到：如果能坐在观众旁边暂停影片，向他解释一个镜头是怎样拍成的，会选哪一帧。他答：“如果你在 IMAX 影院看，整个银幕被一块巨石填满，顶上你看见所有这些尸体钉在十字架上，像在各各他，她在其中行走。我觉得这对她的人物很有说明性。她就是这样一个人，相当疯狂。”各各他是《圣经》里耶稣被钉十字架的地方。服装师杰奎琳·韦斯特给这个人物定的调子是白色，“像一位女性版的圣灵”（<a href="https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/" target="_blank" rel="noopener">Variety</a>）；白袍见血的效果，她<a href="https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos" target="_blank" rel="noopener">对 W Magazine 说</a>参照的是《魔女嘉莉》。</p>
+
+    <div class="span">
+    <figure class="figure wide">
+      <img src="assets/still-official-009c.jpg" width="1200" height="675" alt="白衣的艾莉亚站在高崖顶上张开双臂，脚下是巨大的石台，远处平原上是无边无际的人群。" loading="lazy">
+      <figcaption><span class="no">图 3</span><span class="cap">艾莉亚站在崖顶的巨石上，张开双臂，下方是无边的人群。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>胶片与数字怎么分工，维伦纽瓦有明确的要求。本片大部分用胶片拍，沙漠戏主要用数字，<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">这是他坚持的</a>：“每拍一部电影我都会用所有摄影机做一次胶片测试。模拟胶片让沙漠显得太浪漫。我折磨了我的摄影指导莱纳斯·桑德格伦，坚持在沙漠用数字，为了得到锐利、严酷、粗暴。”胶片用在了宫殿和街道的布景上。桑德格伦<a href="https://www.goldderby.com/film/2026/dune-part-three-cinematography-linus-sandgren-interview/" target="_blank" rel="noopener">对 Gold Derby 的解释</a>是颜色：“胶片有助于抽出布景与演员最微妙的颜色，把你放进一个印象派的世界。”维伦纽瓦<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">的解释</a>是亲近感：从数字回到胶片，“一个主要原因是增加与人物的亲近感和亲密感，这是只有胶片摄影机才能做到的。你更多地接触到人物的人性，某种更温暖的东西”。</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-official-009f.jpg" width="1200" height="526" alt="削着光头的保罗正面望向镜头，背景是灰白的天空，脸色与沙同色。" loading="lazy">
+      <figcaption><span class="no">图 4</span><span class="cap">保罗。宫殿与街道的戏用胶片拍摄。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>本刊据此有一个归纳：外景的沙漠用数字拍，棚内的宫殿与街道用胶片拍；主创给的理由，一边是严酷，一边是温暖。这不是维伦纽瓦定下的规则，影片本身就有两处例外。一处是开场的恩费尔战役：这场灰蒙蒙的戏用 IMAX 65 毫米胶片拍前景，天空是一面 LED 墙上播出的冰岛素材（叁）；桑德格伦<a href="https://variety.com/2026/artisans/awards/dune-3-cinematographer-linus-sandgren-opening-battle-scene-1236979354/" target="_blank" rel="noopener">对《综艺》说</a>，要用胶片把“这个灰蒙蒙的清晨”以“尽可能丰富的方式”呈现出来。另一处也在叁章：帐篷里保罗与他的爱人契妮之间的一场戏，切到了数字 IMAX 摄影机。</p>
+
+    <p>影评人对这套处理的评价不一。<a href="https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/" target="_blank" rel="noopener">《综艺》的盖伊·洛奇</a>写道：“连绵的棕褐景象以它们表面上的、可怕的无限挑逗你的大脑，由一位姓氏里恰好有沙的摄影指导莱纳斯·桑德格伦拍出，带着一种抵抗好看的动感扫过。”（原文玩的是他姓氏 Sandgren 里的 sand。）<a href="https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve" target="_blank" rel="noopener">彼得·布拉德肖在《卫报》</a>称这部片是“影院里能经历的最奇特、最悲伤的梦”。</p>
+
+    <p><a href="https://vocus.cc/article/6b228f8bfd89780001bf210c" target="_blank" rel="noopener">方格子（vocus）</a>的影评人子颖持保留意见，给这部电影 67 分，谈视觉的那一节标题是“壮闊不再”：“這次將鏡頭停留在浩瀚沙漠中的時間更少了，《沙丘3》更常去拍陰雨朦朧的泥灘、沙塵瀰漫的住宅區，或是光線幽暗的室內空間。這進而使得電影整體的視覺印象，就比較閉塞、侷限。”<a href="https://www.laineygossip.com/review-dune-part-3-is-a-stunning-visual-spectacle-but-a-frustrating-even-tedious-watch" target="_blank" rel="noopener">Lainey Gossip 的影评人萨拉</a>说全片“以一万种棕色呈现”，“是一种美学选择，但有时确实考验眼球不要对这辉煌感到厌倦”。本刊没有在普通厅和小屏幕上看过本片；照本刊的推断，灰的天色和棕的色调在这类环境下不容易看出是有意安排的。</p>
+  </div>
+</section>
+
+<!-- ============ 贰 建筑 ============ -->
+<section class="sec" id="s2" aria-labelledby="h2">
+  <div class="chap">
+    <p class="kick" lang="en">Chapter Two · Architecture</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">贰</div>
+      <h2 id="h2">建筑：<br class="wb">倒金字塔、王座厅与老兵区</h2>
+      <p class="deck">新阿拉肯建在保罗找到父亲遗骸的地方。倒金字塔、王座厅、皇帝雕像和老兵区的陶屋都出自美术指导帕特里斯·维梅特之手。按维伦纽瓦的设想，这些建筑既要经得住沙漠的环境，也要有俯视民众、压迫民众的力量。</p>
+    </div>
+  </div>
+  <div class="prose cols">
+    <p>《沙丘3》的主要建筑在新阿拉肯，厄拉科斯的首府。皇帝的皇宫建在保罗找到父亲雷托公爵遗骸的地方，压在墓址上；它的主体是一座倒过来的金字塔，尖朝下。<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，金字塔把光引向下方的遗骸，倒置的形状暗示曾经神圣的东西如今像保罗本人一样不稳。美术指导帕特里斯·维梅特（Patrice Vermette，三部曲的美术都出自他手）<a href="https://www.motionpictures.org/2026/12/a-monument-to-power-dune-part-three-production-designer-patrice-vermette-on-rebuilding-arrakis" target="_blank" rel="noopener">对 The Credits 说</a>，雷托圣殿“基本上在倒金字塔的塔尖底下，在地下室里”，“建筑反映的是保罗与他妹妹艾莉亚的性格”。皇宫的设计，维伦纽瓦<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">给美术提的要求</a>是：“帕特里斯受极权建筑启发，我要求他确保它能唤起法西斯、支配与狂热。”</p>
+
+    <p>影片最大的内景是王座厅，搭在布达佩斯的科达制片厂六号棚，六千平方米、二十米高。平面是一个三角形，里面套一圈拱门，最后一道拱向观众倾斜，把圆拉成椭圆。“当你走向王座，它给你一种巨大的眼睛在看着你的感觉，”维梅特说。</p>
+
+    <div class="span">
+    <figure class="pull">
+      <p class="text">我受荷鲁斯之眼与全视之眼的启发。我玩的是那种几何。……宫墙里面，才是保罗·厄崔迪向所有人许诺过的绿色世界，而他从未把它交出来。那些繁茂的花园是给百分之一的人的，甚至不到百分之一，只给他的近卫。他给自己造了一座宇宙植物园。</p>
+      <figcaption><b>帕特里斯·维梅特</b>，<a href="https://www.motionpictures.org/2026/12/a-monument-to-power-dune-part-three-production-designer-patrice-vermette-on-rebuilding-arrakis" target="_blank" rel="noopener">The Credits（美国电影协会）访谈</a>，2026 年 12 月 21 日</figcaption>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">I was inspired by the Eye of Horus and the All-Seeing Eye. I play with that geometry. … Inside the court is the actual green world Paul Atreides promised everybody, but he never delivered it. It’s these lush gardens that are there for the 1%, or not even 1%, for his close guard. He built himself a botanical garden of the universe.</p></details>
+    </figure>
+    </div>
+
+    <div class="span">
+    <figure class="figure wide">
+      <img src="assets/still-official-009a.jpg" width="1200" height="676" alt="从王座厅的阶梯尽头仰望：层层拱顶围成一圈，王座上方悬着一颗星球，像一只睁开的眼睛。" loading="lazy">
+      <figcaption><span class="no">图 5</span><span class="cap">王座厅：从阶梯尽头仰望，拱顶围成一圈，王座上方悬着一颗星球。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>眼睛的形状不止王座厅一处。<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，维梅特在全片的建筑里都嵌入了“上帝之眼”，提醒观众所有人都在被注视：弗雷曼人的废墟被设计成一场海难，倾斜、下沉，对应一个正在溺亡的文化；姐妹会（Bene Gesserit，一个操纵政治与宗教的女子团体）母星上的穹顶取自一簇簇蜘蛛卵，星球上的坑洞是人类细胞。维梅特的解释是：“因为姐妹会做的事就是这个，计划之中的计划，操纵基因。”</p>
+
+    <p>建筑样式的出处，维伦纽瓦<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">列的是</a>“苏联与巴西现代主义，以及粗野主义”。他设想的是“能存续几千年、扛得住风暴的力量的结构，或者有厚石墙挡住沙漠酷热的结构”。他举了家乡的例子：魁北克北部的费尔蒙特“被建成一堵墙，抵挡北面那些疯狂的风。我喜欢这类为保护人而设计的策略。你感到自然如此之大，人像蚂蚁。在《沙丘》里，要进入深空、要在厄拉科斯生存，你需要巨大而极强的机器或建筑”。</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-official-009b.jpg" width="1200" height="675" alt="拱顶中殿里，一个穿白袍的人背对强光而立，两侧是高大的黑色石棺状立物，远处站着一排白衣人。" loading="lazy">
+      <figcaption><span class="no">图 6</span><span class="cap">中殿：白衣的艾莉亚站在光前，两侧是黑色石棺状的立物。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>环境之外，这部片还让建筑显示权力。维伦纽瓦<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">对《视与听》说</a>：“为了《沙丘3》我们认真思考了法西斯建筑，那种俯视民众、压迫民众的结构。我们造了一尊巨大的皇帝雕像俯瞰全城，像老大哥。”保罗在广场上阅兵的那场戏，维梅特说“大体以”1936 年纽伦堡的“光的教堂”为蓝本。</p>
+
+    <div class="span">
+    <figure class="figure wide">
+      <img src="assets/still-official-009i.jpg" width="1200" height="527" alt="幽暗的王座厅里，保罗与艾莉亚并坐在王座上，身后的石墙上亮着一排排几何形的灯。" loading="lazy">
+      <figcaption><span class="no">图 7</span><span class="cap">王座厅里的保罗与艾莉亚。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>老兵区是维梅特在本片最喜欢的布景。那是弗雷曼战士打完圣战回乡后被安置的地方，整座村子是搭出来的。“我想这是我在本片最喜欢的布景，”他说，“我玩的是象征：弗雷曼战士曾住在公社式的社群里。现在，作为‘谢谢你的服役’，皇帝给他们一个预制的、假版本的旧居。他们被从故土连根拔起，放进隔都和预制的陶屋——冲压、烧制而成的房子。拼装起来成了一座迷宫，你不知道自己在哪里。”</p>
+
+    <p>他对设计网站 Designboom 讲得更细：从前弗雷曼人住在从砂岩里凿出的公社洞穴里，在墙上刻他们的历史；现在回来的老兵“身心都受了创伤”，领到的是模块化的房子：“不再是石头，而是陶瓷。这是一个更便宜的版本，一个被改过的版本。墙不再是雕出来的，而是冲压、烘烤出来的……这是一个被从根源、从自己的文化里连根拔起的群体的悲伤图景。”制片人玛丽·帕伦特说，归来的老兵得到的“不是他们被许诺的绿色天堂”。<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，全片唯一的绿色在宫墙之内，是帝国的花园；维梅特仿的是巴西景观设计师罗伯托·布雷·马克斯在里约热内卢的园林的配色与植物搭配。</p>
+
+    <p>这些布景有一部分不是真的石刻。王座厅的浮雕大多用错视画完成：<a href="https://www.motionpictures.org/2026/12/a-monument-to-power-dune-part-three-production-designer-patrice-vermette-on-rebuilding-arrakis" target="_blank" rel="noopener">维梅特对 The Credits 说</a>，王座厅太大，用雕刻的材料包住墙体太贵，墙又远，于是他和布景画师塞尔日·阿尔尚博决定改用错视画，“剧组大多数人从未意识到那不是真雕的、有质感的墙”。视效总监保罗·兰伯特给团队的原则与此一致：“有一种把视效做得太干净的倾向。我们想保留摄影的自然特质，哪怕这意味着亮部失去细节、灰尘遮住人物或载具。”数字元素不得比周围的实拍“曝光更完美或更清晰”。</p>
+
+    <p>几位影评人在肯定这部片时首先提到它的建筑。《每日电讯报》的罗比·柯林写道：“在一系列定场镜头里，维伦纽瓦对建筑之力量的感觉走到前台。一座不可思议的倒金字塔，比成页的解说更高效地唤起一种独裁的、上下颠倒的全盘控制感。”<a href="https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve" target="_blank" rel="noopener">彼得·布拉德肖</a>注意到片中的战机“常常有奇怪的方方正正的花岗岩形态，像会飞的现代主义图书馆”。</p>
+
+    <p>另几位影评人从建筑里读出的是政治含义。<a href="https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026" target="_blank" rel="noopener">RogerEbert.com 的马特·佐勒·塞茨</a>写道：“十字架类型的图案与设计贯穿全片，有些是直白的，有些由建筑中相交的线条或光与影的相遇创造出来。”埃格特说建筑“让人想起纳粹的粗野主义新古典风格”，“保罗的巨像传达了他作为独裁法老的角色”。<a href="https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249" target="_blank" rel="noopener">IndieWire 的大卫·埃利希</a>的看法相反，他认为影片“像吉萨金字塔一样在视觉上夺目而空洞，内部构造同样被埋在巨石之下，封存在无血的庄严里”。</p>
+  </div>
+</section>
+<!-- ============ 叁 拍摄 ============ -->
+<section class="sec" id="s3" aria-labelledby="h3">
+  <div class="chap">
+    <p class="kick" lang="en">Chapter Three · How It Was Shot</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">叁</div>
+      <h2 id="h3">拍摄：<br class="wb">四种胶片、画幅、镜头与 LED 墙</h2>
+      <p class="deck">全片用了四种胶片：16 毫米拍回忆，声底片拍失去视力的主观镜头，两种 65 毫米是其余场面的规格。画幅在 IMAX 厅里展开，在普通厅里是固定的 2.20:1。镜头是为这部片专门造的；开场的战役借一面 LED 墙拍摄，全片不用绿幕。</p>
+    </div>
+  </div>
+  <div class="prose cols">
+    <p>《沙丘3》大部分用胶片拍摄，用的胶片不止一种，各有分工。剪辑师乔·沃克（Joe Walker）从《边境杀手》起剪维伦纽瓦的每一部电影，他对 <a href="https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/" target="_blank" rel="noopener">IndieWire</a> 形容本片交给他的素材：“有十七种摄影机。……有 15 齿孔 65 毫米、5 齿孔、16 毫米。还有一些胶片，是摄影指导莱纳斯·桑德格伦从某个落满灰尘、无人问津的实验室角落挖出来的，用来拍黑白的视点镜头，还有幻影高速摄影机。我们有多个摄制组。我们有一个迷幻单元。”齿孔是胶片片边上走片用的小孔，一格画面占几个齿孔，是标示胶片规格的办法。幻影（Phantom）是专拍高速慢动作的摄影机；“迷幻单元”<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，是专拍太空旅行段落的摄影组。沃克点出名称的有四种胶片：IMAX 15 齿孔 65 毫米、Panavision 5 齿孔 65 毫米、16 毫米，和拍黑白视点镜头的声底片；他的原话是“五种格式”，第五种没有细说。下面按这四种各自的用途来说。</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-set-009b.jpg" width="1200" height="675" alt="片场：桑德格伦站在摄影机后，维伦纽瓦抱着手臂在旁观看。" loading="lazy">
+      <figcaption><span class="no">图 8</span><span class="cap">桑德格伦在摄影机后，维伦纽瓦在旁。本片主要用的摄影机是 Panavision System 65。</span><span class="credit">片场照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>胶片与数字怎么分，沃克对 <a href="https://thefilmstage.com/dune-part-three-editor-joe-walker-on-editing-for-imax-denis-villeneuves-fearlessness-and-seeking-clarity/" target="_blank" rel="noopener">The Film Stage</a> 说得很简单：“大部分用胶片拍。丹尼斯想和前两部一样让沙漠段落保持数字。但在皇宫的布景里，在厄拉科斯的街道上，全是胶片。”主要用的摄影机是 Panavision System 65，拍 5 齿孔的 65 毫米胶片。桑德格伦给<a href="https://variety.com/2026/artisans/awards/dune-3-cinematographer-linus-sandgren-opening-battle-scene-1236979354/" target="_blank" rel="noopener">《综艺》</a>的理由是色彩与体量：“我们也想用 65 毫米、5 齿孔来拍，那是经典的《阿拉伯的劳伦斯》格式，给影院体验一种宏伟感和丰富的色彩。”另一部分段落换到 IMAX 15 齿孔 65 毫米胶片，见下文画幅一节。</p>
+
+    <div class="span">
+    <figure class="figure wide">
+      <img src="assets/still-official-009h.jpg" width="1200" height="675" alt="极近景：契妮与一个人额头相抵，她的眼睛是深蓝色，鼻上挂着导管。" loading="lazy">
+      <figcaption><span class="no">图 9</span><span class="cap">契妮（赞达亚饰）与变脸者斯凯泰尔（罗伯特·帕丁森饰）。变脸者是能改变外貌的一类人。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>维伦纽瓦换回胶片的理由，他<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">在摄影机厂牌 Panavision 的一次访谈里</a>说到两条。一条关于他自己：“说真的，用 Panavision 65 毫米拍《沙丘3》，是我送给自己的大礼物。”另一条关于电影史：“如果我说第一次把眼睛贴到 Panavision 65 毫米摄影机的取景器上时没有深受感动，那我是在撒谎，因为我知道我在与电影史接触。我知道我的英雄们都用过这些摄影机，我也知道，用我全部的能量与创造力去使用它们，是一种特权，也是一份责任……”</p>
+
+    <p>四种胶片里最特别的一种，本来不该进摄影机。片中有一段表现失去视力的主观镜头，是用光学录音的声底片拍的。桑德格伦把现存的胶片测了个遍，最后选中这种本为录音而造的高反差胶片：“它的齿孔和普通胶片一样，所以你能把它装进摄影机，但本不该装，因为它不容易断，会把摄影机弄坏。不过拿来做测试，我觉得可以。”</p>
+
+    <div class="span">
+    <figure class="pull">
+      <p class="text">它反差极高，天然就几乎变成非黑即白，尽管你拍的现实中层次更多。……扫描出来的东西，你可以处理得很柔和，仍得到一张高反差的影像。如果你在后期里加反差，看起来会很不一样。这个看起来其实非常柔和，黑白之间像奶油般平滑。我们自然而然就觉得，它比我们在后期试图做出的效果美得多。</p>
+      <figcaption><b>莱纳斯·桑德格伦</b>，谈用声底片拍失明的视点，<a href="https://collider.com/dune-part-3-cinematographer-linus-sandgren-new-imax-lenses-film-stock-interview/" target="_blank" rel="noopener">Collider 访谈</a>，2026 年 12 月 19 日</figcaption>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The reason we use it is because what happens is that it’s such a high-contrast film stock. … it inherently basically becomes either black or white, even though there is more gradient in the real world that you photograph … Then, what you see in the scan will be you can treat it very softly and still get a high-contrast image. If you add the contrast in post, it would look very different. This looks actually very soft and sort of creamy and smooth between the black and white. Automatically, we just felt it was much more beautiful than if we would have tried to manipulate that in post-production.</p></details>
+    </figure>
+    </div>
+
+    <p>回忆的戏用的是 16 毫米胶片。帐篷里那场发生在过去的戏，维伦纽瓦的用意是“唤起家用电影的感觉，影像的衰减造出一种距离感”；胶片是桑德格伦选的柯达新出的 Verita，“相当鲜艳、高反差，给对过去的怀旧记忆”。调色师马特·沃拉克（Matt Wallach）<a href="https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/" target="_blank" rel="noopener">告诉 IndieWire</a>，维伦纽瓦“真的很想强调时间如何改变记忆，人怎样透过玫瑰色的眼镜、以浪漫化的方式看过去”；把 16 毫米放大到大银幕上，颗粒反而成了优点：“有一个有趣的问题：‘16 毫米放大到 15 齿孔会是什么样？’结果很美。颗粒给影像一种印象派的质感。”</p>
+
+    <p>这几种胶片怎样接在一起，沃克举了一场戏作例子。契妮是前两部里与保罗相爱的弗雷曼女子，由赞达亚（Zendaya）饰演；这场戏发生在帐篷里：“保罗送给契妮一条蓝围巾。它是弗雷曼女子在恋爱的标志；也是他们的伙伴关系破裂的标志，她后来把它丢在了沙漠里。这里有两个小镜头，第一个是 16 毫米拍的，颗粒很粗、很糙，唤起一种情绪和一段遥远的记忆。……然后你直接从它切到某台数字 IMAX 摄影机，那是超细节的、非常清晰。她眼睛的蓝色被莱纳斯和灯光拍得很美。从一个到另一个，是情绪的一部分：你正踏进一段记忆，而它随着推进变得更鲜活、锐利、细致。”维伦纽瓦把这一刀叫作时间旅行：“作为电影人，这是我第一次感到我可以时间旅行！”</p>
+
+    <p>画幅上，全片以 2.20:1 构图，桑德格伦<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">对 Panavision</a> 称之为“经典的 70 毫米、《阿拉伯的劳伦斯》式的史诗构图”：“你可以亲密、贴近，但它在风景镜头里也可以史诗、辽阔，这对一部惊悚片式的电影是很有用的工具。”IMAX 画幅用在动作段落上，按他在同一次访谈里的说法，是用来抓住观众的工具。维伦纽瓦<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">对同一家说</a>，他在筹备时就开始“用 1.43 的格式、IMAX 的格式去想，因为我知道，之后到了沙漠里，会涉及很多的垂直性和很多的巨型感”。只有在 IMAX 影院里，这些段落才向上、向下展开成 1.43:1 或 1.90:1。沃克说了三种厅的差别：“放映时，它会是三种主要画幅：给四十家左右能放映大 IMAX 的影院的 1.43，给其他影院的很美的 1.90，然后是宽银幕的 2.20。”在 1.43 里，剪辑的节奏也要改：“当你从一个人看到另一个人，你的眼睛要移动四十英尺。”一个在 2.20 里显得够长的大远景，到了大银幕上“一瞬间就过去了，因为有太多东西要读”。</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-set-009c.jpg" width="1200" height="800" alt="乔·沃克坐在剪辑室里，身后两台显示器上是剪辑时间线，墙上挂着一只显示演员面部的屏幕。" loading="lazy">
+      <figcaption><span class="no">图 10</span><span class="cap">剪辑师乔·沃克。他说在 IMAX 的 1.43 画幅里，“你的眼睛要移动四十英尺”。</span><span class="credit">片场照：Javier Marcheselli 摄，IndieWire 刊发，版权归摄影者，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>镜头是为这部片专门造的。Atlas 从零做了八枚，IMAX 用四枚，65 毫米用四枚。桑德格伦<a href="https://collider.com/dune-part-3-cinematographer-linus-sandgren-new-imax-lenses-film-stock-interview/" target="_blank" rel="noopener">对 Collider 说</a>，他不想要现代镜头那种干净的眩光：“我想，能不能造出一种更像单层镀膜风格的眩光，那是更老派的风格，五六十年代早期的玻璃都是单层镀膜的，那可能带来更有表现力的外观，同时它们一直到边缘都锐利、不暗角。……所以我们有了一套技术上高性能、同时又带着某种艺术性的独特外观的镜头。这就是目标。”他说，在此之前自己“从没在这么大的规模上做过这么表现主义的电影”。</p>
+
+    <p>恩费尔战役还用上了一面 LED 墙。这场戏在室外搭了一片 100 米见方的场地，一侧是一面 115 米宽、16 米高的防水屏幕，屏幕上播着冰岛拍来的天空，映在水洼和演员湿透的脸上；前景用胶片拍（壹），天空来自屏幕。<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，桑德格伦认为这可能是迄今建成的最大的一个，这场戏约九成是摄影机直接拍成的。</p>
+
+    <p>起初剧组多数人都不看好。调色师沃拉克<a href="https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/" target="_blank" rel="noopener">后来对 IndieWire 说</a>：“我个人从来不是 LED 墙最大的粉丝。早期和丹尼斯测试时，他说，‘我不确定这个行不行。’他是搭建这些惊人布景、要一切尽量真实、尽量实拍的王者，所以我们都很怀疑。”“我们全被这块屏幕震住了。……正是把实拍与虚拟融合起来的能力，让它如此可信。”桑德格伦<a href="https://collider.com/dune-part-3-cinematographer-linus-sandgren-new-imax-lenses-film-stock-interview/" target="_blank" rel="noopener">对 Collider 的说法</a>是，它不过是一块会动的绘景背景，也就是画出来的布景背景：“有了绘景背景，你不能把人物直接放在它前面。你需要一扇窗，或者需要某种遮挡、能造出深度的东西……”</p>
+
+    <p>主创的共识是以实拍为底。视效总监保罗·兰伯特给团队的要求是：“去沙漠给我们真实的尺度、光与大气，可以在上面搭建。”<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，绿幕从一开始就排除在外。桑德格伦的说法是：“丹尼斯、保罗·兰伯特、帕特里斯和我都不喜欢绿幕。它毁掉了这一切的真实感。”</p>
+
+    <p>观众里也有不买账的。<a href="https://www.thepaper.cn/newsDetail_forward_34710958" target="_blank" rel="noopener">澎湃新闻</a>转引新西兰《The Spinoff》请两位首批观众对谈的文章：Emma Gleason 认为画面炫目、世界构建丰富，但“那些闪回镜头太像社交媒体上的短视频了，既尴尬又毫无必要”，她没有说是哪几处；Chris Schulz 主要不满的是故事结构，开头像战争片，中段是大量政治对话，最后又变成大型商业动作片。</p>
+  </div>
+</section>
+
+<!-- ============ 肆 声音 ============ -->
+<section class="sec" id="s4" aria-labelledby="h4">
+  <div class="chap">
+    <p class="kick" lang="en">Chapter Four · Score &amp; Sound</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">肆</div>
+      <h2 id="h4">配乐与声音：<br class="wb">静默、管弦乐团与被拿走的爱情主题</h2>
+      <p class="deck">开场的战役约十五分钟没有配乐，片中有一段九秒的静默。季默第一次为这个系列请来管弦乐团，正片里不再用前两部的爱情主题，也不用英雄音乐。</p>
+    </div>
+  </div>
+  <div class="prose cols">
+    <p><a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，开场的恩费尔战役约十五分钟没有配乐，季默的音乐直到约第十六分钟才进来。同一篇特稿记下，广播主持人西蒙·梅奥在访谈里数出，片中落在变脸者斯凯泰尔（罗伯特·帕丁森饰）身上的一段静默有九秒；维伦纽瓦在那次访谈里说，他在现场让演员停顿、“不着急”，再和沃克在剪辑室里把这段停顿剪成紧张。成片做了杜比全景声混录，另做了一版 IMAX 混录。</p>
+
+    <p>维伦纽瓦对静默说过两种用途。他对<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">《视与听》</a>说：“我最爱的声音是静默。当你唯一能听见的就是自己的心跳，沙漠里内省的力量是强烈的。”<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，他对声音团队说的是另一种：“沙漠里有一种大气压，一种空气流动的方式；关于这一点，我对声音设计师说得很具体：要在特定时刻用静默造出那种压迫，对人物的幽闭的压迫，并在声音与环境音里找到合适的密度。”</p>
+
+    <p>配乐的要求由导演提出。“我要观众在音乐上失去平衡，一个他们之前听过的音符也认不出来，”<a href="https://variety.com/2026/artisans/news/hans-zimmer-dune-part-three-harry-potter-scoring-1236953555/" target="_blank" rel="noopener">维伦纽瓦说</a>，“《沙丘3》发生在二十年后；厄拉科斯的世界已经完全不同，气氛彻底变了。这是一个恐惧、偏执与紧张的世界。”<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，他要求季默用前两部电影里没用过的乐器写一份全新的配乐，出发点是一个问题：“一支一万年后的乐团会是什么样子。”季默的回应是：“我们不躲在经过验证的、在过去管用的旧东西后面。”</p>
+
+    <div class="span">
+    <figure class="pull">
+      <p class="text">首先，把爱情主题拿掉。你只会在片尾字幕里听到它，由提莫西哼唱。画面转黑时，他给我们这一点爱的告别。这很重要。不用任何他的英雄音乐，只把所有的想法重写。让原作者弗兰克·赫伯特为这几本书烦恼的是，他觉得观众从未理解大权如何导致大残暴。他自认在第一本书里已经写得很清楚了，但正因为如此他才写了《沙丘救世主》。他想说清楚，这讲的不是西方叙事里光荣的英雄，而是权力如何腐蚀。……音乐绝不能把保罗画成英雄，这一点很重要。</p>
+      <figcaption><b>汉斯·季默</b>，谈这一部的配乐与《沙丘2》有何不同，<a href="https://variety.com/2026/artisans/news/hans-zimmer-dune-part-three-harry-potter-scoring-1236953555/" target="_blank" rel="noopener">《综艺》访谈</a>，2026 年 12 月 3 日</figcaption>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">By taking the love theme away, for starters. You only hear it in the end titles, and it’s hummed by Timothée. He gives us this little farewell of love when it turns to black. That was important. Not using any of his heroic music — just rewriting all the ideas I had. What bothered [author] Frank Herbert about the original books was that he felt the audience never understood how great power can lead to great brutality. He thought he was very clear about it in the first book, but that’s why he wrote ‘Dune: Messiah.’ He wanted to make it clear that this is not about the glorious hero of Western storytelling but about how power corrupts. … It was important that the music would not paint Paul in a heroic way at all.</p></details>
+    </figure>
+    </div>
+
+    <p>请来管弦乐团，与季默在前两部里的做法相反。他<a href="https://newsroom.spotify.com/2026-12-11/dune-three-hans-zimmer-interview/" target="_blank" rel="noopener">对 Spotify 新闻室说</a>：“整个《沙丘》系列我都有一个想法：配乐不该听起来像一支标准的欧洲管弦乐团。故事发生在一万年后的另一颗星球上。我们真的要有小提琴吗？”前两部的乐器多由查尔斯·史密斯为季默制造并演奏；“在《沙丘2》结束时，他去世了。我们仍在用他的乐器，我需要纪念他。”这一次的班底里还有巴黎 IRCAM 的一整支团队，那是由作曲家皮埃尔·布列兹创立、专门研究现代音乐与新乐器的机构。季默自己则造了一台新的合成器，“那是一次激进的尝试”。</p>
+
+    <p>动作戏的配乐重写了一遍。季默<a href="https://variety.com/2026/artisans/news/hans-zimmer-dune-part-three-harry-potter-scoring-1236953555/" target="_blank" rel="noopener">对《综艺》说</a>：“沙虫追逐写了两稿。第一稿我写了一段动作配乐，丹尼斯说，我顽皮一点，把他的话说出来，‘那听起来像随便哪个人的动作配乐。’我说，‘是的，因为人们一直在偷我的动作配乐风格。’所以花了点时间，因为想法是：去把动作配乐重新发明一遍。它精瘦得多，也更有攻击性。”同一篇访谈里，采访者问到那段“战歌”合唱。季默说，那是他与奥默·本雅明、维伦纽瓦三人合写的，歌词出自维伦纽瓦；这首歌“对我们有意义，不一定是战歌，而是关于弗雷曼人自由的歌。它是我们站在那一边的人们的歌”。</p>
+
+    <p>在影片最后四分之一，季默说自己的做法是：“我想回到故事的开头。我在试着提醒观众他们感受过什么、人物感受过什么。我的做法是放进一些他们没听过、但从前两部电影里隐约还认识的音乐。”他也说过，这一部的配乐受了摄影的影响：“本片如此出色，部分在于它的摄影。我们的摄影指导莱纳斯·桑德格伦做得非常好。他选择的光与胶片是他讲故事的媒介，真的影响了我最终为配乐写的东西。”</p>
+
+    <div class="span">
+    <figure class="figure">
+      <img src="assets/still-official-009g.jpg" width="1200" height="675" alt="昏暗的室内，削着光头的保罗披着褐色长袍，半边脸隐在阴影里，目光望向一旁。" loading="lazy">
+      <figcaption><span class="no">图 11</span><span class="cap">披着褐色长袍的保罗。季默说，桑德格伦选择的光与胶片“真的影响了我最终为配乐写的东西”。</span><span class="credit">剧照：华纳兄弟与传奇影业，版权归出品方，本刊仅作评论引用。</span></figcaption>
+    </figure>
+    </div>
+
+    <p>配乐之外，声音设计负责没有音乐的地方。<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">据 AWN 的制作特稿</a>，变脸者每一次变形的声音，由指关节与骨头的咔嚓声拼成；混录师道格·亨普希尔说：“每一次变形都像一段打击乐独奏。”</p>
+
+    <p>对配乐的保留意见来自 <a href="https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249" target="_blank" rel="noopener">IndieWire 的大卫·埃利希</a>。他认为季默的大部分新曲“在他为《沙丘2》写的那首爱情主题随风飘荡的壮丽面前显得苍白”，原因是影片“极度想念保罗与契妮那段注定失败的恋情带来的情感暗流”；他也承认配乐“至少提供了一段有趣的新吟唱”。</p>
+  </div>
+</section>
+
+<!-- ============ 伍 访谈节译（墨页） ============ -->
+<section class="ink" id="s5" aria-labelledby="h5">
+  <div class="chap">
+    <p class="kick" lang="en">Interview · 节译</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">伍</div>
+      <h2 id="h5">维伦纽瓦《视与听》<br class="wb">访谈节译</h2>
+      <p class="deck">原文题为《“电影之神与我们同在”：丹尼斯·维伦纽瓦谈〈沙丘3〉的制作》，刊于英国电影协会《视与听》2026 年 12 月 15 日，采访者贝卡·沃尔克（Becca Voelcker）。全文十六轮问答，此处节译十二轮，省略四轮：第一次去的沙漠、冰岛拍下的第一个镜头（答话只有几句，壹章已全文引出）、关于下一部影片的两轮。译文为本刊所译。前面几章引过的几句话，在这里会再出现一次：访谈按原序整轮译出、不摘句，读者能看到它们原本回答的是什么问题。</p>
+    </div>
+  </div>
+  <div class="prose">
+    <p class="note">访谈原文里的方括号是《视与听》编者所加的说明，译文以圆括号随文译出；本刊另加的说明以〔编辑部注〕标出。原文见<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">英国电影协会网站</a>。</p>
+
+    <figure class="figure">
+      <img src="assets/still-set-009a.jpg" width="1200" height="757" alt="维伦纽瓦穿着浅色衬衫，独自走在夕阳下的一道沙丘脊线上。" loading="lazy">
+      <figcaption><span class="no">图 12</span><span class="cap">维伦纽瓦在沙丘上。他说自己是“和地平线一起长大的”。</span><span class="credit">片场照：英国电影协会《视与听》刊发，版权归摄影者，本刊仅作评论引用。</span></figcaption>
+    </figure>
+
+    <div class="qa">
+      <p class="q">你在魁北克乡间长大，住在圣劳伦斯河边，望得见一座教堂和一座核电站。关于地方、风景与气候，你最早的记忆是什么？</p>
+      <p class="a">我是和地平线一起长大的。在城市里长大的人，和像我这样长大的人，有两种不同的生命经验。地平线一直在那里，给出极具歌剧感的天空，暴风雨时尤其如此。冬天的调色板也影响了我。那是一种无限的灰与白的谱系。我对这些低饱和的颜色的爱，是我在沙漠里觉得自在的原因——沙里有那么多棕色的层次。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Becca Voelcker: You grew up in rural Quebec, on the shore of the St Lawrence River, in sight of a church and a nuclear power plant. What are your earliest memories of place, landscape and climate?</p><p class="quote" lang="en">Denis Villeneuve: I was raised with the horizon. Someone who grows up in a city and someone who grows up like me have two different life experiences. Having the horizon constantly there offers extremely operatic skies, especially during storms. The colour palette of winter also had an impact on me. It’s an infinite spectrum of greys and whites. My love of those muted colours is why I feel at home in the desert, with all those nuances of brown in the sand.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">《沙丘》里的沙漠，是以细微的层次出现的。</p>
+      <p class="a">我确保我们拥抱的是这片风景的严酷，而不是它的美。我们瞄准天空发白或发灰的时刻拍摄。我们要让光看起来平淡，有一种日常感，这样科幻才更沉浸。在心理里，在潜意识里，你认出它是一个普通的星期二早晨，它让人觉得熟悉。如果我在完美的阳光下拍，影像会是异国的，日落完美。我正试图远离那个。</p>
+      <p class="a">出于这个原因，虽然《沙丘3》大部分用胶片拍，沙漠戏主要是数字。每拍一部电影，我都会用所有摄影机做一次胶片测试。模拟胶片让沙漠显得太浪漫。我折磨了我的摄影指导莱纳斯·桑德格伦，坚持在沙漠用数字，为了得到锐利、严酷、粗暴。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The desert in Dune appears in subtle shades.</p><p class="quote" lang="en">I made sure that we embraced the brutality of the landscape and not its beauty. We aimed to shoot at moments when the sky was whiteish or grey. We wanted the light to look mundane and have an everyday kind of feeling so that the sci-fi feels more immersive. In the psyche, in the subconscious, you recognise it as an ordinary Tuesday morning, it feels familiar. If I was shooting in the perfect sunlight, the image would be exotic, the sunset perfect. I was trying to move away from that.</p><p class="quote" lang="en">For this reason, although most of Dune: Part Three is shot on film, the desert scenes are mainly on digital. With each movie I make, I do a film test with all cameras. Analogue film made the desert look too romantic. I tortured my cinematographer, Linus Sandgren, by insisting that we used digital in the desert to get crispness, harshness, brutality.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">弗兰克·赫伯特第一次接触沙漠般的地貌，是在俄勒冈海岸的沙丘上，陪他同去的是原住民向导，他们教了他太平洋西北部的生态。这与你在加拿大的成长有共鸣吗——在采掘工业、守护土地的第一民族（加拿大对原住民的称呼）与定居殖民主义的历史遗产之间？</p>
+      <p class="a">你说得对，赫伯特的火花、他想法的诞生，来自他为报纸写的一篇报道，讲那个地区的一项实验：生物学家在播一种草的种子，它的根能控制沙丘的逐步扩张。这完全启发了他。赫伯特的书讲的是适应，讲人类如何在沙漠里发展技术与文化。如果你想了解弗雷曼人，你只需观察沙漠：寂静、节奏、沙的声音、颜色。这是让我着迷的东西。</p>
+      <p class="a">我年轻时也对生物学、人体、植物、生命的机制心怀敬畏。我喜欢赫伯特在《沙丘》系列里描述生态系统的方式，那么精确，又有诗意。我试着在电影里保留一点这个。</p>
+      <p class="a">赫伯特也受《智慧七柱》影响（那是英国军官 T.E.劳伦斯 1926 年的回忆录；他在 1916 至 1918 年反对奥斯曼帝国的阿拉伯起义中，担任贝都因部队的军事顾问）。“阿拉伯的劳伦斯”记述了他在一种不属于他的新文化里巩固自身身份的经历。然而，通过热爱那种文化、认同它并为它而战，他成了殖民主义的工具。这一悲剧与《沙丘》里保罗·厄崔迪的悲剧相同。对殖民主义、被异化的人口与宗教之力的探讨，在赫伯特的书里编排得非常好。</p>
+      <p class="a">这正是科幻的力量所在。我们可以在一个科幻世界里谈论殖民，谈论把宗教当作武器的危险，而不冒犯任何宗教。改编这些书让我喜爱的一点，就是能触碰一个原本可能敏感的题材，透过虚构感到自由。我觉得极化非常危险。世界此刻如此极化，而现实全是灰色地带。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Frank Herbert’s first experience in a desert-like landscape was in the dunes of the Oregon Coast, which he visited with Indigenous guides who taught him about ecology in the Pacific Northwest. Are there resonances here with your upbringing in Canada – amid extractive industries, First Nations stewards of the land and a historical legacy of settler colonialism?</p><p class="quote" lang="en">You’re right, the spark for Herbert, the birth of his idea, came when he was writing an article for a newspaper about an experiment in the region where biologists were planting seeds of a grass whose roots could control the progressive spread of sand dunes. That totally inspired him. Herbert’s books are about adaptation, how humans develop technologies and culture in the desert. If you want to know about the Fremen, you just have to observe the desert: the silence, the rhythm, the sound of the sand, the colours. It’s something that fascinated me.</p><p class="quote" lang="en">When I was young, I too was in awe of biology, the human body, plants, life mechanisms. I loved the way Herbert described ecosystems in his Dune books with such precision and poetry. I tried to keep a bit of that in the films.</p><p class="quote" lang="en">Herbert was also influenced by The Seven Pillars of Wisdom [the 1926 memoir by the British army officer T.E. Lawrence, who served as a military adviser to Bedouin forces during the Arab Revolt of 1916-18 against the Ottoman Empire]. ‘Lawrence of Arabia’ described his experiences as he consolidated his identity in a new culture that was not his own. By loving that culture, identifying with it and fighting for it, however, he became an instrument of colonialism. That tragedy is the same as that of Dune’s Paul Atreides. The explorations of colonialism, an alienated population and the power of religion were really well orchestrated in Herbert’s books.</p><p class="quote" lang="en">That’s where the power of science fiction comes in. We can talk about colonisation and the danger of using religion as a weapon in a sci-fi world without offending any religion. One of the things I love about adapting these books was being able to touch a subject matter that could otherwise be sensitive, feeling free through fiction. I feel that polarisation is very dangerous. The world is so polarised right now and reality is all about grey zones.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">就像你先前描述的沙与天的细微层次……</p>
+      <p class="a">正是。《沙丘》让我感兴趣的机会，是从移动的视角展示人物。作为观众，你不知道善或恶在哪里，谁是坏人。你被弄得失去平衡。我认为那就是现实。除了极端情况，大多数时候有许多现实与视角——而战争就从那里开始。</p>
+      <p class="a">我那时带着一台摄像机独自周游世界七个月，见了那么多人，我意识到我们都是一样的，而我们的想法又如此不同。你会遇到一家人，都是好人，受着一方的苦；然后你走到另一边，发现另一家人也是好人，受着另一方的苦。</p>
+      <p class="a">政治把我们极化得太厉害。我知道这听起来天真，但当你二十二岁，接触到伊斯兰教、佛教、印度教三大世界宗教——而我是天主教养大的——看到他们的视角，这是一堂重大的人生课：事情是灰色的，不是黑与白。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Just like the subtle shades of sand and sky you described earlier…</p><p class="quote" lang="en">Absolutely. What interested me in Dune is the opportunity to show characters from shifting perspectives. As an audience, you don’t know where good or evil is, who the bad guys are. You’re destabilised. I think that’s reality. Aside from extreme circumstances, most of the time there are many realities and perspectives – and that’s where war begins.</p><p class="quote" lang="en">As I was touring the world alone with a video camera for seven months, meeting so many people, I realised that we are all the same and we all think so differently. You’d meet a family of good people, suffering from one side, and then you’d go the other side and find a family of nice people suffering from that side too.</p><p class="quote" lang="en">Politics polarises us so much. I know it sounds naïve, but when you’re 22 and in contact with three major world religions, Islam, Buddhism and Hinduism – and I was raised Catholic – seeing their perspective, it’s a major life lesson in how things are grey, not black and white.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">《沙丘3》通过对视觉、失明以及能帮人看见的技术的强调，把不同的观看方式推到了前台。许多镜头像是透过望远镜、双筒望远镜或枪的取景器拍的——这让我想起保罗·维里利奥关于光学装置在战争与电影中同步发展的写作。能谈谈你在拍摄与后期里用了哪些效果来实现它吗？</p>
+      <p class="note">〔编辑部注：保罗·维里利奥（1932—2018），法国哲学家，著有《战争与电影：知觉的后勤学》（1984）。〕</p>
+      <p class="a">我乐于让一场戏里的视点清楚：技术就在这里进来。当你用一件装置——比如双筒望远镜——你知道是谁在透过它看。装置是平凡的，但对电影人非常有力，它聚焦于一个视角或细节。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Different ways of seeing are foregrounded in Dune: Part Three through an emphasis on vision, blindness and technologies that can help people see. Many shots are filmed as if through telescopes, binoculars or the viewfinders of guns – I was reminded of Paul Virilio’s writings on the simultaneous development of optical devices in warfare and cinema. Can you speak about the different effects that you used in shooting and post-production to achieve this?</p><p class="quote" lang="en">I embrace the opportunity to make the point of view clear in a scene: that’s where the technology comes in. When you use a device – binoculars, say – you know who is looking through them. The devices are banal but, for a filmmaker, very powerful, focusing on a perspective or detail.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">你还用不同的胶片来唤起不同的时间点。</p>
+      <p class="a">和莱纳斯·桑德格伦的想法是主要用模拟胶片，用不同的胶片对应不同的时间。拍保罗与契妮在帐篷里的那场戏时——它发生在过去——我们用了颗粒粗糙的 16 毫米胶片，唤起家用电影的感觉，影像的衰减造出一种距离感。</p>
+      <p class="a">实际上，我也用数字拍了那场戏的一部分；剪辑时我试了一件从未见过的事：我们进入一场用粗糙 16 毫米拍的记忆里的戏，然后我切到数字拍的特写。作为电影人，这是我第一次感到我可以时间旅行！那是一段记忆，突然我们就和人物一起处在现在，因为数字感觉如此即时、如此精确。那一刀，在电影语言里是从闪回到现在。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">And you used different film stocks to evoke different points in time.</p><p class="quote" lang="en">The idea with Linus [Sandgren] was to use analogue film mostly, and to use different kinds of film for different periods of time. As I was shooting the scene of Paul and Chani in the tent, which takes place in the past, we used grainy 16mm film to recall the feel of a home movie, the deterioration of the image creating a sense of distance.</p><p class="quote" lang="en">Actually, I also shot some of the scene in digital and, as I was editing, I tried something that I’d never seen before: we go into a scene that is a memory, shot in grainy 16mm, and then I cut to a close-up in digital. It’s the first time as a filmmaker that I feel I can time travel! It was a memory and suddenly we are in the present time with the characters because the digital feels so immediate, so precise. That cut was a shift from flashback to present time, in cinema language.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">建筑在三部《沙丘》电影里都重要。有阿尔伯特·斯佩尔的法西斯纪念碑式的回声——莱妮·里芬斯塔尔的电影把它捕捉了下来——也有戈弗雷·雷吉奥的《失衡生活》（1982）里记录的那些巨大的工业构造。什么样的真实或想象的建筑启发了你？</p>
+      <p class="a">苏联与巴西现代主义，以及粗野主义。我想象的是能存续几千年、扛得住风暴的力量的结构，或者有厚石墙挡住沙漠酷热的结构。我们下了很大功夫，设计一个从环境角度完全说得通的世界。美术指导帕特里斯·维梅特还痴迷于“墙有记忆”这个想法，所以很多墙上刻着图像与文字。</p>
+      <p class="a">我来自一个城市与建筑为环境而设计的地方。魁北克北部有座城叫费尔蒙特，被建成一堵墙，抵挡北面那些疯狂的风。我喜欢这类为保护人而设计的策略。你感到自然如此之大，人像蚂蚁。在《沙丘》里，要进入深空、要在厄拉科斯生存，你需要巨大而极强的机器或建筑。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Architecture is important in all three Dune movies. There are echoes of Albert Speer’s fascist monumentality, captured in Leni Riefenstahl’s films, and the gigantic industrial constructions documented in Godfrey Reggio’s Koyaanisqatsi (1982). What real or imaginary architecture inspired you?</p><p class="quote" lang="en">Soviet and Brazilian modernism, and brutalism. I was imagining structures that endure thousands of years and endure the strength of storms, or that have thick stone walls to protect from heat in the desert. We put a lot of work into designing a world that would make total sense from an environmental point of view. Patrice [Vermette, production designer] was also obsessed with the idea that walls have memories, so many walls are inscribed with images and words.</p><p class="quote" lang="en">I come from a place where cities and buildings are designed for the environment. In northern Quebec, there’s a city called Fermont that is built as a wall to protect from those crazy winds from the north. I love these kinds of strategies that are designed to protect humans. You feel that nature is so big and humans are like ants. In Dune, in order to go into deep space and to survive on Arrakis, you need machines or buildings that are huge and tremendously strong.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">这让我想到法语 le temps，它既指“时间”也指“天气”。你感兴趣的是经得起时间与气候事件的城市与建筑。</p>
+      <p class="a">是的！关于权力，这里也有话可说。为了《沙丘3》，我们认真思考了法西斯建筑——那种俯视民众、压迫民众的结构。我们造了一尊巨大的皇帝雕像俯瞰全城，像老大哥。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">This makes me think of the French word le temps, which means both ‘time’ and ‘weather’. You’re interested in buildings designed to weather time and climatic events.</p><p class="quote" lang="en">Yes! There’s also something to say here concerning power. For Dune: Part Three we thought a lot about fascist architecture, where you have structures looking down upon, and pressuring, the population. We made a gigantic statue of the emperor overlooking the city like Big Brother.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">这些设计也让人想起穆罕默德·本·萨勒曼王子在沙特规划的那些巨型结构的未来主义 CGI 图像。</p>
+      <p class="a">是的，它们疯了！不过我不确定它们还会不会建下去。它们动工了吗？</p>
+      <p class="q">动了，然后又停了。在卫星图像上能看到废弃的工地，像废墟。</p>
+      <p class="a">哇，真的吗？！沙漠非常暴力，一个残酷的环境。它毫不仁慈，它摧毁东西。你在那里，与尘土和沙在一起，仿佛在世界的开端与终结。那里什么都不生长。沙的环境，由这些细小的颗粒组成，同时唤起死亡与永恒。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The designs also recall the futuristic CGI images of Prince Mohammed bin Salman’s planned megastructures in Saudi Arabia.</p><p class="quote" lang="en">Yes, they’re mad! I am not sure they’re going ahead though. Have they even started?</p><p class="quote" lang="en">Yes, and then they stopped. You can see the abandoned construction sites on satellite images, like ruins.</p><p class="quote" lang="en">Wow, really?! The desert is very violent, a brutal environment. It’s without mercy, it destroys things. You’re there with the dust and sand, as if you’re at the beginning of the world and the end of the world. Nothing grows there. The environment of sand, made up of these tiny particles, evokes death and eternity at the same time.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">在影片里，静默捕捉到这种力量感。</p>
+      <p class="a">我最爱的声音是静默。当你唯一能听见的就是自己的心跳，沙漠里内省的力量是强烈的。这就是为什么所有先知都在沙漠里行走，回来时遇见了自己。我试着在剧本里、与声音团队一起重现这种感觉。当声音落下、连风也消失，你独自留在那里，感受自己在世界上无限小的位置，多么脆弱，又多么自由。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">In the film, silence captures this sense of power.</p><p class="quote" lang="en">My favourite sound is silence. The power of introspection in the desert is intense when the only sound you can hear is your own heartbeat. That’s why all the prophets walk in the desert and come back having met themselves. I tried to recreate this sense in the screenplay and with the sound team. When the sound drops and even the wind disappears, you’re left by yourself to feel your infinitesimally small place in the world, how vulnerable and free you are.</p></details>
+    </div>
+
+    <div class="qa">
+      <p class="q">拍摄中有没有什么意外发生，被你拍了下来？</p>
+      <p class="a">航拍是我自己和摄制组坐直升机拍的，常常一起飞就遇上意外的天气或光线状况。拍第二部时，我们飞进了浓雾，飞行员说必须中止——我说不，让雾成为电影里的一个角色。我把一整场戏改了，来拥抱这个想法。</p>
+      <p class="a">《沙丘3》是我一生技术上最有野心的电影，拍摄必须计划和受控，因为一切都太有野心。我能说的是，演员们——比如提莫西·查拉梅——有时会有出人意料的诠释或即兴，让我大吃一惊。</p>
+      <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Did anything unexpected happen during the shoot that you caught on camera?</p><p class="quote" lang="en">I do aerials myself with a film crew in a helicopter and very often, when you take off, there are unexpected weather events or light conditions. In Part Two, we flew into thick fog and the pilot said we must abort – but I said no, let the fog become a character in the movie. I changed a whole sequence to embrace that idea.</p><p class="quote" lang="en">Part Three was the most technically ambitious movie I have made in my life, and the shooting had to be planned and controlled because it was all so ambitious. What I will say is that the actors – Timothée [Chalamet] for example – sometimes interpreted or improvised in unexpected ways that blew my mind.</p></details>
+    </div>
+  </div>
+</section>
+<!-- ============ 陆 影评 ============ -->
+<section class="sec" id="s6" aria-labelledby="h6">
+  <div class="chap">
+    <p class="kick" lang="en">Reviews · 影评</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">陆</div>
+      <h2 id="h6">影评：<br class="wb">好评与保留各说了什么</h2>
+      <p class="deck">烂番茄新鲜度 77%，低于前两部，多数影评人仍给正面评价。十六则影评按立场分列，谈的并不都是同一件事。</p>
+    </div>
+  </div>
+  <div class="prose">
+    <div class="meter">
+      <div><div class="k">烂番茄</div><div class="num">77<small>%</small></div><div class="desc">新鲜度，即正面影评的占比；372 篇影评。截至 2027 年 1 月 1 日。</div></div>
+      <div><div class="k">Metacritic</div><div class="num">67</div><div class="desc">加权均分，满分 100；61 家：正面 38、混合 20、负面 3。截至 2027 年 1 月 1 日。</div></div>
+      <div><div class="k">IMDb</div><div class="num">7.7</div><div class="desc">用户评分，满分 10。截至 2026 年 12 月 31 日。</div></div>
+      <div><div class="k">豆瓣</div><div class="num">7.4</div><div class="desc">开分，约 2.76 万人评价，满分 10。截至 2026 年 12 月 31 日。</div></div>
+    </div>
+    <p>两部前作的烂番茄新鲜度分别是 83% 和 92%，本片是 77%，多数影评人仍给正面评价。Metacritic 上 61 家里有 38 家正面、20 家混合；分数很低的有《纽约时报》60，IndieWire 给的是 C。下面按立场分三组，每组先列三则，其余折叠。英文影评的中译为本刊所译，可展开英文原文对照；港台与新加坡作者的评语照录原文。</p>
+
+    <div class="critics">
+      <h3>好评<span class="cnt">4 则</span></h3>
+      <article class="critic">
+        <p class="who">贾斯廷·张<span class="when">，2026 年 12 月 11 日</span><span class="stance">好评</span></p>
+        <span class="outlet" lang="en">The New Yorker</span>
+        <p class="zh">“然而《沙丘3》是维伦纽瓦的‘沙丘’电影里最好的一部——最杂乱、最不优雅，但也是唯一一部没有让人感觉被防腐在沉闷的粗野主义里的，而且它变出了持续不断的惊奇段落。在维伦纽瓦对赫伯特小说采取的所有自由里，最精明的是抛弃书中大量内在的、思辨的东西，毫不抱歉地拥抱一种奇观与感官的电影。”他也留了一句批评：“影片以快进的方式略过保罗的暴行，把他的道德崩塌当成理所当然的必然，以致它从未获得令人信服的戏剧形态。”</p>
+        <p class="link"><a href="https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review" target="_blank" rel="noopener">原刊全文</a></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">And yet ‘Part Three’ is the finest of Villeneuve’s ‘Dune’ movies—the messiest, and most inelegant, but also the only one that doesn’t feel embalmed in dreary brutalism and that conjures sustained passages of wonder. Of all the liberties that Villeneuve has taken with Herbert’s novel, his shrewdest is to jettison much that was interior and cerebral in the book, and to embrace, without apology, a cinema of spectacle and sensation. … the movie speed-recaps its way through Paul’s atrocities, treating his moral collapse as such a matter-of-fact inevitability that it never takes convincing dramatic shape.</p></details>
+      </article>
+      <article class="critic">
+        <p class="who">罗比·柯林<span class="when">，2026 年 12 月 9 日，5／5</span><span class="stance">好评</span></p>
+        <span class="outlet" lang="en">The Daily Telegraph</span>
+        <p class="zh">“这里和别处一样，缺少直白的解释反而令人陶醉。三部电影之后，《沙丘》依然神秘得抓不住。上一次有哪个系列在谢幕时还让你想要更多，是什么时候的事？”</p>
+        <p class="link"><a href="https://www.telegraph.co.uk/films/2026/12/09/dune-part-three-review/" target="_blank" rel="noopener">原刊全文</a></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The lack of straight explanations, here and elsewhere, is intoxicating. After three films, Dune still feels ungraspably mysterious. When was the last time a franchise bowed out while leaving you hungry for more?</p></details>
+      </article>
+      <article class="critic">
+        <p class="who">马特·佐勒·塞茨<span class="when">，2026 年 12 月 17 日</span><span class="stance">好评</span></p>
+        <span class="outlet" lang="en">RogerEbert.com</span>
+        <p class="zh">“三部曲被呈现为一份发生过的事情的记录，实地拍摄，在压力之下。步兵战斗在焦虑的、身临其境的特写与从远处拍的颗粒粗糙的长焦镜头之间切换，热浪、沙与烟让影像变厚，上面还叠着视频字幕条。”</p>
+        <p class="link"><a href="https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026" target="_blank" rel="noopener">原刊全文</a></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The trilogy is presented as a record of things that happened, shot on location, under stress. The infantry battles switch between anxious you-are-there closeups and grainy telephoto shots taken from a great distance, with heatwaves, sand, and smoke thickening the image, and video chyrons laid over all.</p></details>
+      </article>
+      <details class="more">
+        <summary><span class="when-closed">展开另外 1 则好评</span><span class="when-open">收起</span></summary>
+        <div class="critics">
+          <article class="critic">
+            <p class="who">汉娜·斯特朗<span class="when">，2026 年 12 月 9 日，4.3／5</span><span class="stance">好评</span></p>
+            <span class="outlet" lang="en">Little White Lies</span>
+            <p class="zh">“自彼得·杰克逊的《指环王》以来，好莱坞还没有以这样的技巧与野心完成过多部电影叙事的壮举，尤其是《沙丘3》的动作段落，规模与编排都气势逼人。”</p>
+            <p class="link"><a href="https://www.lwlies.com/reviews/dune-part-three" target="_blank" rel="noopener">原刊全文</a></p>
+            <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Not since the likes of Peter Jackson’s Lord of the Rings has Hollywood managed to pull off a feat of multi-film storytelling with this level of skill and ambition, especially in Part Three’s action sequences which possess an imposing scale and choreography.</p></details>
+          </article>
+        </div>
+      </details>
+    </div>
+
+    <div class="critics">
+      <h3>保留与否定<span class="cnt">7 则</span></h3>
+      <article class="critic mix">
+        <p class="who">罗杰·拉克赫斯特<span class="when">，2026 年 12 月 15 日</span><span class="stance mix">褒贬互见</span></p>
+        <span class="outlet" lang="en">Sight and Sound</span>
+        <p class="zh">“影片以一段令人印象深刻的战役开场，令人想起斯皮尔伯格《拯救大兵瑞恩》（1998）里诺曼底登陆的动能。保罗的部队登上一片阴沉的海滩，随即爆发成一场枪战，把 IMAX 的沉浸感用到了极致。然而中段更安静……”谈到影片对宗教的态度，他写道：“影片里没有什么比得上赫伯特对救世主宗教之危险的尖锐抨击——他本意是让保罗·厄崔迪做一个不讨喜的反英雄；但我觉得一个贴切的隐喻是，最后那些壮观的场面里，人物扒在沙虫背上，渺小而绝望地试图驾驭这些巨兽。维伦纽瓦在这台庞大、笨重的制片厂战车上驾驭多年，却从这个三部曲里相当完好地走了出来，仍是一位醒目的电影人。”</p>
+        <p class="link"><a href="https://www.bfi.org.uk/sight-and-sound/reviews/dune-part-three-denis-villeneuve-brings-his-trilogy-spectacular-close" target="_blank" rel="noopener">原刊全文</a></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">The film opens with an impressive battle sequence that recalls the kinetic energy of Spielberg’s D-Day landing in Saving Private Ryan (1998). The arrival of Paul’s troops onto a dreary beach that dramatically explodes into a firefight exploits Imax immersion to the full. The middle sections, however, are quieter… … There is nothing in the films quite as spiky as Herbert’s attack on the dangers of messianic religion (he intended Paul Atreides to be an unlikeable anti-hero), but it struck me as an apt metaphor that the final spectacular scenes include figures clinging to the backs of sandworms, dwarfed and desperately trying to steer these monsters. Villeneuve has ridden on this vast, lumbering studio juggernaut for many years, yet comes out of this trilogy impressively intact as a striking filmmaker.</p></details>
+      </article>
+      <article class="critic neg">
+        <p class="who">曼诺拉·达吉斯<span class="when">，2026 年 12 月 16 日</span><span class="stance neg">偏负面</span></p>
+        <span class="outlet" lang="en">The New York Times</span>
+        <p class="zh">“如果《沙丘3》不连贯，那是因为电影人从未把赫伯特对英雄的批判与商业电影对英雄的迫切需要调和到一起。于是维伦纽瓦转而点燃动作，倾力投入夺人心魄的屠杀。最突出的表演来自泰勒-乔伊与帕丁森，他们演的是死亡的能手——这不是没有原因的。”</p>
+        <p class="link"><a href="https://www.metacritic.com/movie/dune-part-three/" target="_blank" rel="noopener">摘录页</a>（全文在付费墙后）</p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">If ‘Part Three’ doesn’t cohere, it’s because the filmmakers never square Herbert’s critique of heroes with commercial cinema’s imperative for them. So, instead, Villeneuve fires up the action and leans into showstopping carnage. It’s not for nothing that the most striking performances are from Taylor-Joy and Pattinson as virtuosos of death.</p></details>
+      </article>
+      <article class="critic neg">
+        <p class="who">大卫·埃利希<span class="when">，2026 年 12 月 9 日，C</span><span class="stance neg">偏负面</span></p>
+        <span class="outlet" lang="en">IndieWire</span>
+        <p class="zh">“维伦纽瓦继续把每一个笨重的场面戏搭得像一个沉溺于锤子、从不记得带钉子的木匠——全是蛮力，没有流动感或细腻的技巧把东西连在一起。”但同一段影评的结尾并不否定这个系列：“在好莱坞一个半永久性的时刻——大多数大片是丑陋的刺眼之物，出自把风格当作需要克服的障碍的人之手——‘沙丘’系列一直壮丽地反驳着这一点：大片电影可以远不止一台大画幅的剧情分发器，即便它们自己也常常不过是如此。”</p>
+        <p class="link"><a href="https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249" target="_blank" rel="noopener">原刊全文</a></p>
+        <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Villeneuve continues to construct every lumbering setpiece like a carpenter who’s so heavy with his hammer that he never remembers to bring along any nails — it’s all blunt force, with no flow or finesse to hold things together. … In a semi-permanent Hollywood moment when most blockbusters are hideous eyesores made by people who think of style as an obstacle to be overcome, the ‘Dune’ films have consistently and magnificently countered that blockbuster cinema can be so much more than a large-format plot-dispenser, even when they’ve amounted to something less than that.</p></details>
+      </article>
+      <details class="more">
+        <summary><span class="when-closed">展开另外 4 则</span><span class="when-open">收起</span></summary>
+        <div class="critics">
+          <article class="critic mix">
+            <p class="who">彼得·布拉德肖<span class="when">，2026 年 12 月 9 日，4／5</span><span class="stance mix">褒贬互见</span></p>
+            <span class="outlet" lang="en">The Guardian</span>
+            <p class="zh">“它是惊人的奇观，尽管叙事的冲动——在第二部令人困惑的仓促结尾之后，动作已经更有把握——也许并没有完全找回它讲故事的动量。”</p>
+            <p class="link"><a href="https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve" target="_blank" rel="noopener">原刊全文</a></p>
+            <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">It is an amazing spectacle, though perhaps the narrative impulse, despite moving with more assurance after the bafflingly rushed ending to Part Two, has not entirely regained its storytelling momentum.</p></details>
+          </article>
+          <article class="critic mix">
+            <p class="who">盖伊·洛奇<span class="when">，2026 年 12 月 9 日</span><span class="stance mix">褒贬互见</span></p>
+            <span class="outlet" lang="en">Variety</span>
+            <p class="zh">“这让这部新片——一个直面自己冷酷命运、螺旋下沉的故事——很难在心里被感觉到。但当它那巨大的、印花布质地的影像在 IMAX 银幕上铺开，放映厅随着汉斯·季默管弦与工业并存配乐的每一轮新的轰鸣而震颤时，你在几乎所有别的地方都感觉到了它。”</p>
+            <p class="link"><a href="https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/" target="_blank" rel="noopener">原刊全文</a></p>
+            <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">That makes the new film, a downwardly spiraling tale of confronting one’s grim destiny, hard to feel in your heart. But as its colossal, calico-textured images sprawl across the IMAX screen, and the room thrums with each renewed blast of Hans Zimmer’s orchestral-industrial score, you feel it just about everywhere else.</p></details>
+          </article>
+          <article class="critic mix">
+            <p class="who">大卫·鲁尼<span class="when">，2026 年 12 月 9 日</span><span class="stance mix">褒贬互见</span></p>
+            <span class="outlet" lang="en">The Hollywood Reporter</span>
+            <p class="zh">“沉浸在这部电影迷人的视觉与令人陶醉的异世氛围里，对大多数系列的忠实观众来说也许就够了。只是遗憾的是，给故事与人物的注意力，没有等于花在技术工艺上的时间与心血。”“结论：更大并不总是更好。”</p>
+            <p class="link"><a href="https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/" target="_blank" rel="noopener">原刊全文</a></p>
+            <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Immersion in the film’s mesmerizing visuals and heady other-worldly atmosphere will likely be enough for most of the franchise faithful. It’s just a shame the attention given to story and character wasn’t equal to the time and care spent on technical artistry. … The Bottom Line: Bigger is not always better.</p></details>
+          </article>
+          <article class="critic neg">
+            <p class="who">尼古拉斯·巴伯<span class="when">，2026 年 12 月</span><span class="stance neg">偏负面</span></p>
+            <span class="outlet" lang="en">BBC</span>
+            <p class="zh">“很像那些飞船、宫殿和鲸鱼那么大的虫子，他们看起来很惊人，但没有什么个性。结果是《沙丘3》最终显得和任何别的好莱坞大片一样肤浅。”</p>
+            <p class="link"><a href="https://www.vulture.com/article/dune-part-three-review-roundup.html" target="_blank" rel="noopener">摘录页</a></p>
+            <details class="orig"><summary>英文原文</summary><p class="quote" lang="en">Much like the spaceships, palaces and whale-sized worms, they look amazing, but they don’t have a lot of personality. The result is that Dune: Part Three ends up seeming as superficial as any other Hollywood blockbuster.</p></details>
+          </article>
+        </div>
+      </details>
+    </div>
+
+    <div class="critics">
+      <h3>中文影评<span class="cnt">5 则</span></h3>
+      <article class="critic">
+        <p class="who">徐逸珊<span class="when">，2026 年 12 月 10 日</span><span class="stance">好评</span></p>
+        <span class="outlet">香港《文汇报》</span>
+        <p class="zh">“第三章不是凱旋，而是漫長、冰冷、近乎窒息的清算。”“三部曲始於一個少年走進沙漠，終於一個帝王發現沙漠從未離開過他。”</p>
+        <p class="link"><a href="https://www.tkww.hk/epaper/view/newsDetail/2130714040891215872.html" target="_blank" rel="noopener">原刊全文</a></p>
+      </article>
+      <article class="critic mix">
+        <p class="who">联合早报<span class="when">，2026 年 12 月 10 日，三星半</span><span class="stance mix">褒贬互见</span></p>
+        <span class="outlet">《联合早报》（新加坡），经香港01 转载</span>
+        <p class="zh">“影片拍得極美，沙漠的荒涼與浪漫讓人入迷；構圖也震撼視覺，往往在極簡空間裏，通過幾何線條或明暗對比，映照出畫面中人物的各種處境與心情。”“頂着前兩部佳作的壓力推出終章，導演最大的挑戰就是超越自我。顯然，他這次打開格局，可惜故事卻不允許他‘走心’。”</p>
+        <p class="link"><a href="https://www.hk01.com/電影/60420359/" target="_blank" rel="noopener">转载页</a></p>
+      </article>
+      <article class="critic neg">
+        <p class="who">子颖<span class="when">，2026 年 12 月 16 日，67 分</span><span class="stance neg">偏负面</span></p>
+        <span class="outlet">方格子 vocus</span>
+        <p class="zh">“相比於前兩集的氣勢磅礴，《沙丘3》就顯得很‘收縮’，格局彷彿變得很小。”</p>
+        <p class="link"><a href="https://vocus.cc/article/6b228f8bfd89780001bf210c" target="_blank" rel="noopener">原刊全文</a></p>
+      </article>
+      <details class="more">
+        <summary><span class="when-closed">展开另外 2 则</span><span class="when-open">收起</span></summary>
+        <div class="critics">
+          <article class="critic">
+            <p class="who">黄以曦<span class="when">，2026 年 12 月 15 日，88 分</span><span class="stance">好评</span></p>
+            <span class="outlet">《镜周刊》</span>
+            <p class="zh">“前兩部電影已完成重臨史詩設定與畫面，但最困難的人內心動盪及其被反噬，則得賴這回來處理。”“儘管有點倉促、新登場人物不夠厚實，只要在過去兩集能充分浸淫保羅內心的迷惘與抗拒，這個終章仍是動人的。”</p>
+            <p class="link"><a href="https://www.mnews.tw/story/mm-20261211inf001" target="_blank" rel="noopener">原刊全文</a></p>
+          </article>
+          <article class="critic mix">
+            <p class="who">郭靖言<span class="when">，2026 年 12 月 24 日</span><span class="stance mix">褒贬互见</span></p>
+            <span class="outlet">Esquire HK</span>
+            <p class="zh">“《沙丘3》有齊上兩集的優點，電影的美術依舊美輪美奐，攝影和音響都好，依然有沙丘巨蟲出場，比前兩集更多，但最想看到的，卻沒有。”</p>
+            <p class="link"><a href="https://www.esquirehk.com/lifestyle/dune-iii-critic" target="_blank" rel="noopener">原刊全文</a></p>
+          </article>
+        </div>
+      </details>
+    </div>
+
+    <p>十六则影评谈的并不都是同一件事，其中六则落在画面够不够这一条线上。张称赞影片“毫不抱歉地拥抱一种奇观与感官的电影”；达吉斯认为电影人从未把赫伯特对英雄的批判与大片的英雄需要调和到一起；洛奇写这部新片“很难在心里被感觉到”，但“你在几乎所有别的地方都感觉到了它”；鲁尼遗憾给故事与人物的注意力没有等于花在技术工艺上的时间；布拉德肖说它“也许并没有完全找回它讲故事的动量”；联合早报说“故事卻不允許他‘走心’”。子颖的意见方向相反，他嫌的是格局变小、“壯闊不再”。至于联合早报写沙漠“荒涼與浪漫”，与子颖说的不是同一件事：前者说沙漠拍得美，后者说停在大沙漠上的镜头变少。导演说过他要的是沙漠的严酷而不是美（伍）；至少在联合早报的读法里，沙漠仍然是浪漫的。</p>
+  </div>
+</section>
+
+<!-- ============ 柒 观影指南 ============ -->
+<section class="sec" id="s7" aria-labelledby="h7">
+  <div class="chap">
+    <p class="kick" lang="en">Going In · 观影指南</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">柒</div>
+      <h2 id="h7">观影指南：选厅与观前须知</h2>
+      <p class="deck">片长 150 分钟，中国内地 2026 年 12 月 31 日起公映。建议选能放映 IMAX 的厅。</p>
+    </div>
+  </div>
+  <div class="prose">
+    <div class="tbl-wrap">
+    <table class="specs">
+      <caption>基本信息与选厅</caption>
+      <tbody>
+        <tr><th scope="row">片长</th><td>150 分钟，三部曲最短。</td></tr>
+        <tr><th scope="row">公映</th><td>北美 2026 年 12 月 18 日；中国内地 2026 年 12 月 31 日起。</td></tr>
+        <tr><th scope="row">厅的选择</th><td>全片以 2.20:1 构图；在 IMAX 影院里，动作段落展开为 1.43:1 或 1.90:1。<small>据剪辑师沃克，全球只有四十家左右的影院能放出 1.43 的画幅，其余 IMAX 厅是 1.90，普通厅是 2.20。能看到展开的厅最好；看不到，故事不受影响。本刊没有在普通厅和小屏幕上看过本片，这一条只按画幅的差别说。</small></td></tr>
+        <tr><th scope="row">声音</th><td>杜比全景声与 IMAX 各有一版混录。<small>开场约十五分钟没有配乐，片中另有一段九秒的静默；厅里越安静，这些段落越有效。</small></td></tr>
+        <tr><th scope="row">观前准备</th><td>先看过前两部。<small>故事跳到十七年后，人物关系不再重新交代；契妮、艾莉亚、伊如琅与斯蒂尔加都默认你认识，他们是前两部里保罗的爱人、妹妹、妻子与弗雷曼领袖。</small></td></tr>
+        <tr><th scope="row">提醒</th><td>有钉十字架的刑场与大规模屠杀的场面；美国分级 PG-13。</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>进场前可以知道的三件事</h3>
+    <ol>
+      <li><strong>天色。</strong>沙漠的戏多在灰白的天色下拍，是导演有意安排的（壹）。</li>
+      <li><strong>建筑。</strong>留意王座厅拱门围成的眼睛和老兵区一模一样的陶屋（贰）；墙上刻的图像与文字是维伦纽瓦特意要求的（伍）。</li>
+      <li><strong>静默。</strong>开场约十五分钟没有配乐，片中另有一段九秒的静默（肆）。</li>
+    </ol>
+
+    <figure class="poster-row">
+      <img src="assets/poster-009.jpg" width="480" height="711" alt="官方海报：披斗篷的保罗背对镜头立在沙丘上，远处沙虫破沙而起，片名 DUNE PART THREE。" loading="lazy">
+      <figcaption>《沙丘3》官方海报。<br>海报版权归华纳兄弟与传奇影业所有，本刊仅作介绍与评论之引用。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 尾 来源索引 ============ -->
+<section class="sec" id="s8" aria-labelledby="h8">
+  <div class="chap">
+    <p class="kick" lang="en">Sources · 来源索引</p>
+    <div class="row">
+      <div class="no" aria-hidden="true">尾</div>
+      <h2 id="h8">来源索引</h2>
+      <p class="deck">正文里的每一句引述都可以在这里找到出处。英文引文的中译为本刊所译，原刊措辞以链接为准。</p>
+    </div>
+  </div>
+  <div class="prose">
+    <div class="src-list">
+      <h3>影评</h3>
+      <ul>
+        <li>贾斯廷·张，The New Yorker，2026 年 12 月 11 日：<a href="https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review" target="_blank" rel="noopener">newyorker.com</a></li>
+        <li>罗比·柯林，The Daily Telegraph，2026 年 12 月 9 日：<a href="https://www.telegraph.co.uk/films/2026/12/09/dune-part-three-review/" target="_blank" rel="noopener">telegraph.co.uk</a></li>
+        <li>罗杰·拉克赫斯特，Sight and Sound，2026 年 12 月 15 日：<a href="https://www.bfi.org.uk/sight-and-sound/reviews/dune-part-three-denis-villeneuve-brings-his-trilogy-spectacular-close" target="_blank" rel="noopener">bfi.org.uk</a></li>
+        <li>彼得·布拉德肖，The Guardian，2026 年 12 月 9 日：<a href="https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve" target="_blank" rel="noopener">theguardian.com</a></li>
+        <li>盖伊·洛奇，Variety，2026 年 12 月 9 日：<a href="https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/" target="_blank" rel="noopener">variety.com</a></li>
+        <li>大卫·鲁尼，The Hollywood Reporter，2026 年 12 月 9 日：<a href="https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/" target="_blank" rel="noopener">hollywoodreporter.com</a></li>
+        <li>马特·佐勒·塞茨，RogerEbert.com，2026 年 12 月 17 日：<a href="https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026" target="_blank" rel="noopener">rogerebert.com</a></li>
+        <li>汉娜·斯特朗，Little White Lies，2026 年 12 月 9 日：<a href="https://www.lwlies.com/reviews/dune-part-three" target="_blank" rel="noopener">lwlies.com</a></li>
+        <li>大卫·埃利希，IndieWire，2026 年 12 月 9 日：<a href="https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249" target="_blank" rel="noopener">indiewire.com</a></li>
+        <li>布莱恩·埃格特，Deep Focus Review，2026 年 12 月 11 日：<a href="https://www.deepfocusreview.com/reviews/dune-part-three" target="_blank" rel="noopener">deepfocusreview.com</a></li>
+        <li>曼诺拉·达吉斯，The New York Times，2026 年 12 月 16 日（经 Metacritic 摘录）：<a href="https://www.metacritic.com/movie/dune-part-three/" target="_blank" rel="noopener">metacritic.com</a></li>
+        <li>尼古拉斯·巴伯，BBC，2026 年 12 月（经 Vulture 综述）：<a href="https://www.vulture.com/article/dune-part-three-review-roundup.html" target="_blank" rel="noopener">vulture.com</a></li>
+        <li>Lainey Gossip 影评，2026 年 12 月：<a href="https://www.laineygossip.com/review-dune-part-3-is-a-stunning-visual-spectacle-but-a-frustrating-even-tedious-watch" target="_blank" rel="noopener">laineygossip.com</a></li>
+        <li>《联合早报》影评，经香港01 转载，2026 年 12 月 10 日：<a href="https://www.hk01.com/電影/60420359/" target="_blank" rel="noopener">hk01.com</a></li>
+        <li>黄以曦，《镜周刊》，2026 年 12 月 15 日：<a href="https://www.mnews.tw/story/mm-20261211inf001" target="_blank" rel="noopener">mnews.tw</a></li>
+        <li>子颖，方格子 vocus，2026 年 12 月 16 日：<a href="https://vocus.cc/article/6b228f8bfd89780001bf210c" target="_blank" rel="noopener">vocus.cc</a></li>
+        <li>徐逸珊，香港《文汇报》，2026 年 12 月 10 日：<a href="https://www.tkww.hk/epaper/view/newsDetail/2130714040891215872.html" target="_blank" rel="noopener">tkww.hk</a></li>
+        <li>郭靖言，Esquire HK，2026 年 12 月 24 日：<a href="https://www.esquirehk.com/lifestyle/dune-iii-critic" target="_blank" rel="noopener">esquirehk.com</a></li>
+        <li>澎湃新闻转引新西兰 The Spinoff 读者影评，2026 年 12 月 16 日：<a href="https://www.thepaper.cn/newsDetail_forward_34710958" target="_blank" rel="noopener">thepaper.cn</a></li>
+      </ul>
+      <h3>评分与公映信息</h3>
+      <ul>
+        <li>烂番茄（新鲜度，截至 2027 年 1 月 1 日）：<a href="https://www.rottentomatoes.com/m/dune_part_three" target="_blank" rel="noopener">rottentomatoes.com</a></li>
+        <li>Metacritic（加权均分，截至 2027 年 1 月 1 日）：<a href="https://www.metacritic.com/movie/dune-part-three/" target="_blank" rel="noopener">metacritic.com</a></li>
+        <li>IMDb 与豆瓣评分，经 IT之家 2026 年 12 月 31 日转引：<a href="https://www.ithome.com/1/050/661.htm" target="_blank" rel="noopener">ithome.com</a></li>
+        <li>中国内地公映与开画情况，Variety，2026 年 12 月 31 日：<a href="https://variety.com/2026/film/asia/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/" target="_blank" rel="noopener">variety.com</a></li>
+      </ul>
+      <h3>主创访谈与制作特稿</h3>
+      <ul>
+        <li>丹尼斯·维伦纽瓦专访，Becca Voelcker，Sight and Sound，2026 年 12 月 15 日：<a href="https://www.bfi.org.uk/sight-and-sound/interviews/gods-cinema-were-with-us-denis-villeneuve-crafting-dune-part-three" target="_blank" rel="noopener">bfi.org.uk</a></li>
+        <li>维伦纽瓦与莱纳斯·桑德格伦，Panavision 官方访谈：<a href="https://www.panavision.com/highlights/highlights-detail/denis-villeneuve-linus-sandgren-asc-fsf-on-making-dune-part-three" target="_blank" rel="noopener">panavision.com</a></li>
+        <li>制作特稿（帕特里斯·维梅特、保罗·兰伯特、Mag Sarnowska、桑德格伦、沃克），AWN，2026 年 12 月 18 日：<a href="https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch" target="_blank" rel="noopener">awn.com</a></li>
+        <li>桑德格伦访谈，The Hollywood Reporter，2026 年 12 月 10 日：<a href="https://www.hollywoodreporter.com/movies/movie-features/dune-3-cinematography-film-imax-1236773351/" target="_blank" rel="noopener">hollywoodreporter.com</a></li>
+        <li>桑德格伦访谈，Collider，2026 年 12 月 19 日：<a href="https://collider.com/dune-part-3-cinematographer-linus-sandgren-new-imax-lenses-film-stock-interview/" target="_blank" rel="noopener">collider.com</a></li>
+        <li>桑德格伦与调色师马特·沃拉克，IndieWire，2026 年 12 月 21 日：<a href="https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/" target="_blank" rel="noopener">indiewire.com</a></li>
+        <li>桑德格伦谈开场战役，Variety，2026 年 12 月 21 日：<a href="https://variety.com/2026/artisans/awards/dune-3-cinematographer-linus-sandgren-opening-battle-scene-1236979354/" target="_blank" rel="noopener">variety.com</a></li>
+        <li>桑德格伦访谈，Gold Derby，2026 年 12 月 19 日：<a href="https://www.goldderby.com/film/2026/dune-part-three-cinematography-linus-sandgren-interview/" target="_blank" rel="noopener">goldderby.com</a></li>
+        <li>乔·沃克访谈，The Film Stage，2026 年 12 月 16 日：<a href="https://thefilmstage.com/dune-part-three-editor-joe-walker-on-editing-for-imax-denis-villeneuves-fearlessness-and-seeking-clarity/" target="_blank" rel="noopener">thefilmstage.com</a></li>
+        <li>乔·沃克访谈，IndieWire，2026 年 12 月 18 日：<a href="https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/" target="_blank" rel="noopener">indiewire.com</a></li>
+        <li>汉斯·季默访谈，Variety，2026 年 12 月 3 日：<a href="https://variety.com/2026/artisans/news/hans-zimmer-dune-part-three-harry-potter-scoring-1236953555/" target="_blank" rel="noopener">variety.com</a></li>
+        <li>汉斯·季默访谈，Spotify 新闻室，2026 年 12 月 11 日：<a href="https://newsroom.spotify.com/2026-12-11/dune-three-hans-zimmer-interview/" target="_blank" rel="noopener">newsroom.spotify.com</a></li>
+        <li>帕特里斯·维梅特访谈，The Credits（美国电影协会），2026 年 12 月 21 日：<a href="https://www.motionpictures.org/2026/12/a-monument-to-power-dune-part-three-production-designer-patrice-vermette-on-rebuilding-arrakis" target="_blank" rel="noopener">motionpictures.org</a></li>
+        <li>帕特里斯·维梅特访谈，Designboom，2026 年 12 月 5 日：<a href="https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three" target="_blank" rel="noopener">designboom.com</a></li>
+        <li>杰奎琳·韦斯特谈服装，Variety，2026 年 12 月 6 日：<a href="https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/" target="_blank" rel="noopener">variety.com</a></li>
+        <li>杰奎琳·韦斯特谈服装，W Magazine，2026 年 12 月 10 日：<a href="https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos" target="_blank" rel="noopener">wmagazine.com</a></li>
+      </ul>
+      <h3>图片</h3>
+      <ul>
+        <li>剧照与官方海报：华纳兄弟与传奇影业版权所有，经 Cinephilia、Collider、The Hollywood Reporter、IndieWire 等刊发，本刊仅作评论与介绍之引用。</li>
+        <li>片场照：维伦纽瓦工作照来自 Sight and Sound；桑德格伦与维伦纽瓦一张为片方物料（Collider 刊发）；剪辑室一张由 Javier Marcheselli 摄影（IndieWire 刊发）。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div>
+</div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <img src="assets/qr-009.png" width="370" height="370" alt="本期页面二维码，手机扫码直达" loading="lazy">
+    <div>
+      <p>场刊 · 第 009 期 ·《沙丘3》美学专题</p>
+      <ul>
+        <li><a href="https://ren1003497048-del.github.io/changkan/archive.html">往期总目</a></li>
+        <li><a href="https://ren1003497048-del.github.io/changkan/008.html">上一期：008《克里夫·布斯的惊险再冒险》</a></li>
+      </ul>
+      <p>文中剧照与海报版权归华纳兄弟与传奇影业所有，本刊仅作评论与介绍之引用。英文影评与访谈的中译为本刊所译。</p>
+      <p class="slogan">观影之前，先翻场刊</p>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">顶部</button>
+<nav class="pager" aria-label="页内导航">
+  <button class="pg-top" type="button">顶部</button>
+  <button class="pg-next" type="button"><span class="pg-lab">下一节</span><b id="next-sec"></b></button>
+</nav>
+
+<script>
+(function(){
+  var btn=document.querySelector('.to-top');
+  var pager=document.querySelector('.pager'), pgTop=document.querySelector('.pg-top'), pgNext=document.querySelector('.pg-next'), pgLab=document.querySelector('.pg-next .pg-lab'), pgName=document.getElementById('next-sec');
+  var toc=document.getElementById('toc');
+  var calm=function(){ return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; };
+  var behavior=function(){ return calm()?'auto':'smooth'; };
+  // 把某个元素放到置顶栏下方
+  function jump(el){
+    if(!el){ return; }
+    var t=document.querySelector('.topbar');
+    window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-(t?t.offsetHeight:0)-8,behavior:behavior()});
+  }
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side-toc a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var now=document.getElementById('now-sec');
+  var bar=document.getElementById('progress-bar');
+  var names={s0:'卷 · 开卷',s1:'壹 · 摄影',s2:'贰 · 建筑',s3:'叁 · 拍摄',s4:'肆 · 配乐与声音',s5:'伍 · 维伦纽瓦访谈',s6:'陆 · 影评',s7:'柒 · 观影指南',s8:'尾 · 来源索引'};
+  var ticking=false;
+  // 当前节：节头已越过视口四分之一高度线的最后一节。节名、目录高亮与进度线都按这一条线判定，
+  // 只此一处规则，避免两套判定在节头附近互相覆盖。
+  function current(){
+    var line=window.scrollY+window.innerHeight*0.25, found=-1;
+    for(var i=0;i<secs.length;i++){
+      var s=secs[i];
+      if(s && s.getBoundingClientRect().top+window.scrollY<=line){ found=i; }
+    }
+    return found;
+  }
+  function paint(){
+    ticking=false;
+    if(btn){ btn.classList.toggle('show', window.scrollY>600); }
+    if(bar){
+      var max=document.documentElement.scrollHeight-window.innerHeight;
+      bar.style.transform='scaleX('+(max>0?Math.min(1,window.scrollY/max):0)+')';
+    }
+    var i=current();
+    links.forEach(function(a,k){ a.classList.toggle('active', k===i); });
+    if(now){
+      var key=i>-1?secs[i].id:'';
+      if(names[key]){ now.textContent=names[key]; now.classList.add('show'); }
+      else { now.classList.remove('show'); }
+    }
+    if(pager){ pager.classList.toggle('show', window.scrollY>600); }
+    if(pgNext){
+      // 下一节：最后一节之后改为回到目录
+      var nx=(i>-1&&i+1<secs.length)?secs[i+1]:null;
+      pgNext.setAttribute('data-target', nx?nx.id:(toc?'toc':''));
+      pgLab.textContent=nx?'下一节':'回到';
+      pgName.textContent=nx?(names[nx.id]||''):'目录';
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking=true; window.requestAnimationFrame(paint); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  if(btn){ btn.addEventListener('click',function(){ window.scrollTo({top:0,behavior:behavior()}); }); }
+  if(pgTop){ pgTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:behavior()}); }); }
+  if(pgNext){ pgNext.addEventListener('click',function(){ jump(document.getElementById(pgNext.getAttribute('data-target'))); }); }
+  // 浏览器打印时放开全部折叠内容，印完恢复原状；导出 PDF 走的是 @media print 里的规则
+  window.addEventListener('beforeprint',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('details'),function(d){ d.setAttribute('data-open-before-print',d.open?'1':'0'); d.open=true; });
+  });
+  window.addEventListener('afterprint',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('details[data-open-before-print]'),function(d){ d.open=d.getAttribute('data-open-before-print')==='1'; d.removeAttribute('data-open-before-print'); });
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
